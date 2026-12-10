@@ -52,8 +52,10 @@ warlock-ai-arena/
 ├── bots/sparring/                # 额外开源的 C++ 陪练源码（分图专精陪练等）
 ├── contestants/<name>/           # 12 位选手的完整考卷与开发记录
 │   ├── submission/               # 最终锁盘交卷（bot.cpp + notes.md，逐字节原版）
+│   ├── dev_log.md                # 考场 75 分钟完整思考推理、工具调用与时间线实录
 │   ├── dev_history/              # 精简保留的迭代原型源码、实验脚本与汇总日志（已剔除数 GB 临时回放与中间 exe）
-│   └── workbuddy_v1/             # （仅 step5）旧版 Step-5（WorkBuddy 版）源码、笔记与调参脚本对照留档
+│   └── workbuddy_v1/             # （仅 step5）旧版 Step-5（WorkBuddy 版）源码、笔记、开发实录与调参脚本对照留档
+├── dev_logs/                     # 全员开发日志总索引 + 一键下载解压包（contestants_dev_logs_bundle.zip，1.58 MB）
 ├── tournament/                   # 12 人 27,720 场完整基准存档与复现脚本
 │   ├── FINAL_12P_LOCK.json       # 全 12 人最终 SHA-256 与严格终榜锁盘清单
 │   ├── 1v1/                      # 15,840 场 1v1 原始 JSONL、统计 JSON 与战报
@@ -134,6 +136,7 @@ python tournament/scripts/reproduce_replay.py --repo . --mode 0 --map glacier --
 
 原始考场中 12 位选手在 75 分钟内总共产生了约 **7.57 GB / 27,400+ 文件**（其中绝大部分是临时编译的 `.exe`、上千份单局 `.txt` 原始回放与零散单局 `.json`）。为了适合 Git 仓库托管并保持可审计性：
 - **`contestants/<name>/submission/`**：原封不动保留每位选手最终锁盘的 `bot.cpp` 与 `notes.md`（SHA-256 与 `tournament/FINAL_12P_LOCK.json` 逐字节一致）；
+- **`contestants/<name>/dev_log.md` 与 [`dev_logs/`](dev_logs/)**：完整导出并脱敏了 11 位正式选手 + Step-5 WorkBuddy 旧版的真实 Agent 会话日志（含实时思考推理、决策过程、踩坑翻车、工具调用、完工耗时及交卷后赛后访谈），外加 `gemini_hydrogen` 的真实磁盘时间轴与 14 KB 详尽笔记重建版；观众既可直接在线点开任意 `dev_log.md` 阅读，也可直接下载解压 [`dev_logs/contestants_dev_logs_bundle.zip`](dev_logs/contestants_dev_logs_bundle.zip)（仅 1.58 MB，同时含可读 Markdown 与脱敏结构化 JSONL）；
 - **`contestants/<name>/dev_history/`**：保留了全部有价值的**迭代原型源码（`.cpp`/`.hpp`/`.inc`）、自建评测与分析脚本（`.py`）、自定义练习图与汇总日志**（12 人合计约 14 MB），仅清除了编译产物 `.exe`、海量单局回放 `.txt` 与零散单局 `.json`；
 - **`contestants/step5/workbuddy_v1/`**：额外附带 **Step-5（WorkBuddy 版）** 旧版源码（回旋飞刃 + 熔岩重球 + 闪现）、参赛笔记与 5 个调参脚本，供读者做不同 Agent Harness 对比测试（不计入正式 12 人 27,720 场总榜）。
 
