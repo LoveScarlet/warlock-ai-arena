@@ -1,0 +1,26 @@
+compile rc=0
+
+== duel vs fm
+errors=0
+TOTAL build\v3mine.exe: wins 13/24 = 0.54  avg_rank 1.46
+TOTAL fm: wins 11/24 = 0.46  avg_rank 1.54
+  caldera      build\v3mine.exe: 4/6
+  caldera      fm: 2/6
+  glacier      build\v3mine.exe: 4/6
+  glacier      fm: 2/6
+  pillars      build\v3mine.exe: 3/6
+  pillars      fm: 3/6
+  twin_bridge  build\v3mine.exe: 2/6
+  twin_bridge  fm: 4/6
+== duel vs sb
+errors=0
+TOTAL build\v3mine.exe: wins 15/24 = 0.62  avg_rank 1.38
+TOTAL sb: wins 9/24 = 0.38  avg_rank 1.62
+  caldera      build\v3mine.exe: 5/6
+  caldera      sb: 1/6
+  glacier      build\v3mine.exe: 4/6
+  glacier      sb: 2/6
+  pillars      build\v3mine.exe: 2/6
+  pillars      sb: 4/6
+  twin_bridge  build\v3mine.exe: 4/6
+  twin_bridge  sb: 2/6

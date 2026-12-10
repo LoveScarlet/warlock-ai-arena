@@ -1,0 +1,26 @@
+compile rc=0
+
+== duel vs fm
+errors=0
+TOTAL build\v6tp.exe: wins 18/48 = 0.38  avg_rank 1.62
+TOTAL fm: wins 30/48 = 0.62  avg_rank 1.38
+  caldera      build\v6tp.exe: 6/12
+  caldera      fm: 6/12
+  glacier      build\v6tp.exe: 7/12
+  glacier      fm: 5/12
+  pillars      build\v6tp.exe: 3/12
+  pillars      fm: 9/12
+  twin_bridge  build\v6tp.exe: 2/12
+  twin_bridge  fm: 10/12
+== duel vs sb
+errors=0
+TOTAL build\v6tp.exe: wins 30/48 = 0.62  avg_rank 1.38
+TOTAL sb: wins 18/48 = 0.38  avg_rank 1.62
+  caldera      build\v6tp.exe: 8/12
+  caldera      sb: 4/12
+  glacier      build\v6tp.exe: 8/12
+  glacier      sb: 4/12
+  pillars      build\v6tp.exe: 6/12
+  pillars      sb: 6/12
+  twin_bridge  build\v6tp.exe: 8/12
+  twin_bridge  sb: 4/12

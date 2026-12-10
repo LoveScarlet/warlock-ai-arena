@@ -1,0 +1,26 @@
+compile rc=0
+
+== duel vs fm
+errors=0
+TOTAL build\v3shield.exe: wins 7/24 = 0.29  avg_rank 1.71
+TOTAL fm: wins 17/24 = 0.71  avg_rank 1.29
+  caldera      build\v3shield.exe: 0/6
+  caldera      fm: 6/6
+  glacier      build\v3shield.exe: 2/6
+  glacier      fm: 4/6
+  pillars      build\v3shield.exe: 3/6
+  pillars      fm: 3/6
+  twin_bridge  build\v3shield.exe: 2/6
+  twin_bridge  fm: 4/6
+== duel vs sb
+errors=0
+TOTAL build\v3shield.exe: wins 13/24 = 0.54  avg_rank 1.46
+TOTAL sb: wins 11/24 = 0.46  avg_rank 1.54
+  caldera      build\v3shield.exe: 5/6
+  caldera      sb: 1/6
+  glacier      build\v3shield.exe: 4/6
+  glacier      sb: 2/6
+  pillars      build\v3shield.exe: 2/6
+  pillars      sb: 4/6
+  twin_bridge  build\v3shield.exe: 2/6
+  twin_bridge  sb: 4/6

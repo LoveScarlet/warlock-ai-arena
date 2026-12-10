@@ -1,0 +1,10 @@
+WARLOCK_MAP 1
+name syn_gauntlet
+bounds 36
+wall -2.5 -2.5 1.1
+wall  2.5  2.5 1.1
+wall -2.5  2.5 1.1
+wall  2.5 -2.5 1.1
+wall -6.5  0.0 1.0
+wall  6.5  0.0 1.0
+ice  0.0  0.0 3.0

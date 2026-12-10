@@ -1,0 +1,6 @@
+workers=6
+S1             total W6 L26 | vs frost_magma: W2 L14 cald:0-4 glac:0-4 pill:0-4 twin:2-2 f0 || vs shield_barrage: W4 L12 cald:0-4 glac:0-4 pill:1-3 twin:3-1 f0  (40s)
+S2             total W11 L21 | vs frost_magma: W5 L11 cald:1-3 glac:2-2 pill:1-3 twin:1-3 f0 || vs shield_barrage: W6 L10 cald:1-3 glac:1-3 pill:1-3 twin:3-1 f0  (42s)
+S3             total W4 L28 | vs frost_magma: W3 L13 cald:0-4 glac:1-3 pill:1-3 twin:1-3 f0 || vs shield_barrage: W1 L15 cald:0-4 glac:1-3 pill:0-4 twin:0-4 f0  (41s)
+S4             total W11 L21 | vs frost_magma: W3 L13 cald:0-4 glac:2-2 pill:1-3 twin:0-4 f0 || vs shield_barrage: W8 L8 cald:2-2 glac:3-1 pill:1-3 twin:2-2 f0  (39s)
+DONE

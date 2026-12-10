@@ -1,0 +1,14 @@
+WARLOCK_MAP 1
+name syn_donut
+bounds 36
+# Ring of overlapping islands around a central lava pit + outer ice!
+ice_from 0.60
+island  6.0  0.0 4.8
+island -6.0  0.0 4.8
+island  0.0  6.0 4.8
+island  0.0 -6.0 4.8
+island  4.2  4.2 4.4
+island -4.2  4.2 4.4
+island  4.2 -4.2 4.4
+island -4.2 -4.2 4.4
+bridge 2.5 1.2 500

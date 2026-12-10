@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 术士角斗场 · 3D 观战台</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%; height: 100%; overflow: hidden;
+  background: #1a1016;
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+  user-select: none;
+}
+#canvas-wrap { position: fixed; inset: 0; }
+canvas { display: block; width: 100%; height: 100%; }
+
+/* 顶部悬浮纯白毛玻璃 HUD（1:1 对标回旋镖观战台） */
+#topHud {
+  position: fixed; top: 14px; left: 50%; transform: translateX(-50%);
+  width: min(94vw, 1140px); height: 64px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.28), 0 1px 0 rgba(255,255,255,0.6) inset;
+  display: grid; grid-template-columns: 1fr 1fr auto 1fr 1fr; align-items: center;
+  padding: 0 18px; gap: 10px; z-index: 10;
+}
+.p-slot {
+  display: flex; align-items: center; gap: 10px; min-width: 0;
+  transition: opacity 0.25s;
+}
+.p-slot.dead { opacity: 0.42; filter: grayscale(0.75); }
+.avatar-ring {
+  width: 44px; height: 44px; border-radius: 50%; padding: 2px; flex-shrink: 0;
+  background: #38bdf8; box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+.avatar-ring img {
+  width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: #fff; display: block;
+}
+.p-meta { min-width: 0; flex: 1; }
+.p-name { font-size: 14px; font-weight: 800; color: #1e293b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.p-sub { font-size: 11.5px; font-weight: 700; color: #64748b; display: flex; align-items: center; gap: 6px; margin-top: 1px; }
+.p-hpbar { height: 5px; background: #e2e8f0; border-radius: 99px; overflow: hidden; margin-top: 3px; }
+.p-hpfill { height: 100%; background: #22c55e; transition: width 0.08s; border-radius: 99px; }
+
+.center-clock {
+  text-align: center; padding: 0 14px; border-left: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0;
+}
+.clock-num { font-size: 23px; font-weight: 900; color: #0f172a; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.clock-mode { font-size: 11px; font-weight: 700; color: #64748b; margin-top: 2px; }
+
+/* 中上警报胶囊 */
+#alertPill {
+  position: fixed; top: 88px; left: 50%; transform: translateX(-50%);
+  background: rgba(255, 250, 245, 0.94); border: 1.5px solid #fb923c;
+  color: #9a3412; font-size: 12.5px; font-weight: 800;
+  padding: 5px 16px; border-radius: 99px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+  display: flex; align-items: center; gap: 6px; z-index: 10;
+}
+
+/* 左下角极简角标 */
+#bottomLeft {
+  position: fixed; left: 16px; bottom: 14px;
+  background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(8px);
+  color: #f8fafc; font-size: 12.5px; font-weight: 700;
+  padding: 6px 14px; border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25); z-index: 10;
+}
+
+/* 右下角隐藏控制微按钮（平时半透明，悬停操作） */
+#miniCtrl {
+  position: fixed; right: 16px; bottom: 14px;
+  display: flex; gap: 6px; opacity: 0.45; transition: opacity 0.2s; z-index: 10;
+}
+#miniCtrl:hover { opacity: 1; }
+#miniCtrl button, #miniCtrl label {
+  background: rgba(15, 23, 42, 0.8); color: #fff; border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 7px; padding: 5px 10px; font-size: 12px; font-weight: 700; cursor: pointer;
+}
+#fileIn { display: none; }
+
+[hidden] { display: none !important; }
+.p-slot.burning .p-hpfill { background: #ef6b33; }
+.avatar-ring img { object-position: center 25%; }
+#killFeed {
+  position: fixed; top: 90px; right: 16px; z-index: 10;
+  display: grid; gap: 5px; justify-items: end; pointer-events: none;
+}
+.feed-item {
+  color: #fff1e5; background: #21161eeb; border-left: 3px solid #ff854a;
+  padding: 6px 10px; border-radius: 6px; font-size: 12px;
+}
+.feed-item.pickup { border-left-color: #60ffc0; }
+#miniCtrl:focus-within { opacity: 1; }
+#seekReplay { width: clamp(65px, 13vw, 172px); accent-color: #fb923c; }
+#replayError {
+  position: fixed; bottom: 50px; left: 16px; z-index: 12;
+  max-width: 90vw; color: #fff; padding: 8px 12px; background: #802e30; border-radius: 7px;
+}
+@media (max-width: 700px) {
+  #topHud { padding: 0 8px; gap: 5px; width: 97vw; }
+  .avatar-ring { width: 32px; height: 32px; }
+  .p-slot { gap: 4px; }
+  .p-name { font-size: 11px; }
+  .center-clock { padding: 0 7px; }
+  #bottomLeft { bottom: 52px; }
+}
+
+.avatar-window {
+  width: 100%; height: 100%; display: block; overflow: hidden; border-radius: 50%; background: #fff;
+}
+.avatar-window.hd img { object-position: center top; transform: scale(3.25); transform-origin: center 7%; }
+</style>
+</head>
+<body>
+<div id="canvas-wrap"></div>
+
+<div id="topHud">
+  <div class="p-slot" id="slot-0"></div>
+  <div class="p-slot" id="slot-1"></div>
+  <div class="center-clock" id="centerClock">
+    <div class="clock-num" id="clockTxt">0:00</div>
+    <div class="clock-mode" id="modeTxt">四人混战</div>
+  </div>
+  <div class="p-slot" id="slot-2"></div>
+  <div class="p-slot" id="slot-3"></div>
+</div>
+
+<div id="alertPill" hidden></div><div id="killFeed" aria-live="polite"></div><div id="replayError" role="alert" hidden></div>
+<div id="bottomLeft">#01/06 · 四人混战 · 破碎浮冰 · 1.0x</div>
+
+<div id="miniCtrl"><input type="range" id="seekReplay" min="0" max="0" value="0" aria-label="回放进度">
+  <label>📂 加载回放 <input type="file" id="fileIn" accept=".txt,.jsonl"></label>
+  <button id="btnPlay">⏸ 暂停</button>
+  <button id="btnReset">⏮ 出生画面</button>
+</div>
+
+<script src="assets/three.min.js"></script>
+<script src="assets/sprites_data.js?v=nohat2"></script>
+<script src="demo_replay.js"></script>
+<script src="assets/viewer3d-effects.js"></script><script src="assets/viewer3d.js"></script>
+</body>
+</html>

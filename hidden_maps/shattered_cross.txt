@@ -1,0 +1,18 @@
+WARLOCK_MAP 1
+name shattered_cross
+bounds 36
+island -6.8  0.0 4.6
+island  6.8  0.0 4.6
+island  0.0  7.2 3.8
+island  0.0 -7.2 3.8
+bridge 3.0 1.4 640
+# Ice patches near bridgeheads
+ice -4.5  0.0 2.0
+ice  4.5  0.0 2.0
+# Outer island pillars only (inner 6 removed)
+wall -7.8  0.0 1.05
+wall  7.8  0.0 1.05
+wall -1.8  7.5 0.75
+wall  1.8  7.5 0.75
+wall -1.8 -7.5 0.75
+wall  1.8 -7.5 0.75

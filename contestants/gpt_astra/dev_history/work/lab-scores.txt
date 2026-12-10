@@ -1,0 +1,2880 @@
+glacier 122 hail_b guard_b | 2 1
+pillars 123 brawl_a speed_c | 1 2
+glacier 122 blaze_c bolt_b | 2 1
+pillars 123 push_b dart_c ring_b ring_c | 4 2 3 1
+pillars 123 guard_b dart_b | 2 1
+twin_bridge 124 flash_c ring_a | 2 1
+caldera 121 guard_b echo_a | 1 2
+glacier 122 wing_b punch_b | 2 1
+glacier 122 flash_b bolt_a | 2 1
+pillars 123 echo_a blaze_a | 2 1
+twin_bridge 124 ritual_a dart_b | 2 1
+caldera 121 bolt_a wing_b | 2 1
+caldera 121 flash_c dart_a | 2 1
+caldera 121 cinder_b flash_a | 1 2
+glacier 122 echo_b brawl_b brawl_a dart_a | 4 2 3 1
+pillars 123 rushmine_c hail_b | 2 1
+pillars 123 punch_a trap_c boulder_a bolt_c | 2 1 3 4
+caldera 121 dart_c blaze_c | 1 2
+glacier 122 boulder_c hail_c blaze_a push_c | 1 4 2 3
+pillars 123 trap_a cinder_a | 2 1
+pillars 123 rushmine_c flash_a rushmine_a ritual_a | 1 2 4 3
+glacier 122 cinder_c trap_a | 2 1
+glacier 122 push_a brawl_c | 1 2
+glacier 122 ring_b blaze_b | 2 1
+twin_bridge 124 dart_c blaze_c echo_c push_a | 2 1 4 3
+twin_bridge 124 rushmine_a tide_a speed_b guard_b | 1 2 4 3
+caldera 121 hail_c punch_a tide_b bolt_a | 2 3 1 4
+pillars 123 wing_b trap_b cinder_b guard_b | 2 1 3 4
+caldera 121 hail_b echo_a wing_b speed_c | 3 2 1 4
+pillars 123 ritual_c push_b | 1 2
+twin_bridge 124 speed_a dart_c | 1 2
+glacier 122 ritual_b quill_a | 1 2
+glacier 122 hail_b ritual_b trap_c trap_b | 3 2 4 1
+caldera 121 guard_a echo_c brawl_b wing_c | 3 1 4 2
+glacier 122 speed_c tide_c quill_c rushmine_a | 1 2 4 3
+glacier 122 speed_a trap_b | 2 1
+twin_bridge 124 quill_a boulder_a rushmine_c boulder_b | 4 3 1 2
+glacier 122 ritual_c brawl_b | 2 1
+pillars 123 cinder_b dart_a | 1 2
+pillars 123 push_c trap_c | 1 2
+pillars 123 wing_b bolt_a | 1 2
+glacier 122 dart_a echo_b | 2 1
+caldera 121 cinder_a speed_b | 1 2
+twin_bridge 124 flash_a cinder_b | 2 1
+twin_bridge 124 boulder_b ritual_b | 1 2
+pillars 123 bolt_b blaze_c | 1 2
+twin_bridge 124 bolt_b rushmine_b | 2 1
+twin_bridge 124 push_c trap_b | 2 1
+twin_bridge 124 cinder_c echo_c | 2 1
+glacier 122 hail_a wing_c | 2 1
+twin_bridge 124 echo_b dart_a punch_b cinder_b | 1 3 4 2
+caldera 121 punch_b guard_c | 1 2
+caldera 121 bolt_b dart_c flash_b quill_a | 2 1 4 3
+glacier 122 punch_c tide_c | 2 1
+caldera 121 rushmine_c speed_a guard_b flash_a | 4 1 3 2
+twin_bridge 124 guard_a speed_b | 2 1
+glacier 122 quill_b dart_c ring_b dart_b | 4 2 3 1
+caldera 121 flash_b brawl_c | 2 1
+glacier 122 guard_c speed_b | 2 1
+caldera 121 blaze_b ritual_c | 1 2
+pillars 123 ritual_a rushmine_b | 1 2
+twin_bridge 124 wing_b hail_a blaze_a ritual_a | 1 3 4 2
+caldera 121 ring_b brawl_c dart_a quill_c | 2 3 1 4
+twin_bridge 124 tide_b echo_a | 1 2
+twin_bridge 124 ring_b ring_c | 1 2
+caldera 121 hail_c ring_b | 1 2
+twin_bridge 124 cinder_c trap_b push_c guard_a | 2 1 3 4
+twin_bridge 124 rushmine_a punch_a | 1 2
+glacier 122 trap_c blaze_a | 2 1
+caldera 121 speed_a wing_c | 1 2
+pillars 123 cinder_c quill_c | 2 1
+twin_bridge 124 hail_b dart_b bolt_b flash_a | 4 1 3 2
+twin_bridge 124 flash_b punch_c hail_c trap_a | 3 4 1 2
+pillars 123 bolt_c tide_b | 2 1
+glacier 122 guard_a bolt_c ring_a cinder_b | 2 3 1 4
+glacier 122 flash_c blaze_b blaze_c wing_b | 1 3 4 2
+glacier 122 flash_c ring_a | 2 1
+twin_bridge 124 rushmine_c bolt_c | 2 1
+pillars 123 brawl_b blaze_c flash_b blaze_a | 4 2 1 3
+pillars 123 quill_a ring_a | 1 2
+twin_bridge 124 ritual_c trap_a | 2 1
+caldera 121 ritual_b quill_a | 1 2
+pillars 123 push_c flash_c guard_a quill_b | 4 2 3 1
+caldera 121 ring_c hail_a | 1 2
+pillars 123 ritual_b guard_c dart_a speed_c | 1 3 2 4
+caldera 121 rushmine_a boulder_b | 2 1
+caldera 121 boulder_a rushmine_c | 2 1
+twin_bridge 124 punch_a brawl_a rushmine_b trap_c | 4 3 2 1
+caldera 121 tide_c trap_b ritual_c rushmine_a | 2 4 1 3
+pillars 123 quill_b push_a | 1 2
+caldera 121 rushmine_b dart_b | 2 1
+caldera 121 boulder_c tide_b | 2 1
+glacier 122 cinder_a push_a flash_a wing_a | 1 4 3 2
+pillars 123 echo_c boulder_b | 1 2
+pillars 123 hail_c wing_a | 2 1
+caldera 121 speed_c trap_c | 1 2
+caldera 121 quill_c quill_b | 2 1
+twin_bridge 124 flash_c ring_c brawl_c echo_a | 3 4 1 2
+glacier 122 punch_a tide_a quill_a punch_b | 3 1 2 4
+pillars 123 rushmine_a wing_c | 2 1
+caldera 121 trap_a bolt_c | 2 1
+twin_bridge 124 brawl_a blaze_b | 1 2
+glacier 122 wing_c ring_c trap_a cinder_c | 1 4 3 2
+pillars 123 brawl_a wing_a tide_a tide_c | 3 4 2 1
+twin_bridge 124 brawl_c blaze_a | 2 1
+caldera 121 ring_c push_b ritual_a dart_b | 4 3 2 1
+glacier 122 cinder_a hail_c | 1 2
+twin_bridge 124 echo_b speed_c | 2 1
+glacier 122 ritual_a cinder_b | 2 1
+twin_bridge 124 guard_b brawl_b | 1 2
+twin_bridge 124 push_b wing_c quill_b tide_b | 4 3 2 1
+caldera 121 tide_c punch_a | 1 2
+caldera 121 hail_a flash_c punch_c tide_a | 1 2 4 3
+caldera 121 ritual_a guard_a | 1 2
+glacier 122 push_c dart_b | 1 2
+pillars 123 punch_c echo_a boulder_c echo_b | 3 1 4 2
+pillars 123 quill_a tide_b brawl_c dart_b | 4 2 3 1
+glacier 122 wing_a boulder_a | 2 1
+caldera 121 boulder_c trap_a push_a trap_c | 2 1 3 4
+caldera 121 push_c guard_c cinder_c quill_b | 4 1 3 2
+caldera 121 cinder_c hail_b | 1 2
+pillars 123 punch_b push_a ritual_c wing_c | 4 2 1 3
+caldera 121 brawl_b wing_a | 1 2
+glacier 122 speed_b tide_b punch_c push_b | 3 4 1 2
+caldera 121 brawl_a cinder_a blaze_b echo_b | 4 1 3 2
+pillars 123 brawl_b speed_a | 1 2
+twin_bridge 124 hail_a flash_b | 1 2
+twin_bridge 124 wing_a ring_b brawl_b tide_c | 1 3 4 2
+caldera 121 ring_a echo_c | 1 2
+glacier 122 brawl_c rushmine_c speed_a echo_a | 3 2 4 1
+glacier 122 speed_c brawl_a | 1 2
+glacier 122 rushmine_b tide_b | 1 2
+pillars 123 punch_a guard_a | 2 1
+caldera 121 tide_a push_b | 2 1
+pillars 123 hail_c bolt_b bolt_a blaze_b | 4 1 2 3
+glacier 122 flash_b guard_c bolt_b boulder_b | 4 1 2 3
+glacier 122 tide_a echo_a | 2 1
+caldera 121 cinder_b ritual_b rushmine_b ring_a | 2 3 4 1
+pillars 123 speed_b echo_b | 1 2
+twin_bridge 124 bolt_a tide_c | 1 2
+twin_bridge 124 hail_c wing_b | 1 2
+glacier 122 boulder_b rushmine_c | 2 1
+pillars 123 speed_a cinder_a rushmine_b boulder_b | 2 4 3 1
+glacier 122 punch_a ring_c | 2 1
+caldera 121 blaze_a speed_b bolt_c boulder_a | 1 3 4 2
+glacier 122 rushmine_b ritual_c ritual_a boulder_a | 3 1 4 2
+pillars 123 flash_c punch_c | 2 1
+caldera 121 push_c bolt_b | 1 2
+glacier 122 quill_c guard_a | 1 2
+pillars 123 tide_a punch_b | 2 1
+glacier 122 boulder_c bolt_c | 2 1
+pillars 123 guard_c flash_a | 2 1
+twin_bridge 124 guard_c blaze_b speed_c speed_a | 4 1 3 2
+pillars 123 ritual_b ring_b | 2 1
+twin_bridge 124 push_a quill_b | 1 2
+pillars 123 trap_a echo_c speed_b hail_b | 2 4 1 3
+twin_bridge 124 ring_a boulder_c bolt_a cinder_a | 1 4 2 3
+caldera 121 trap_b push_a | 2 1
+twin_bridge 124 cinder_a guard_c | 1 2
+caldera 121 blaze_a echo_b | 1 2
+glacier 122 echo_c dart_c | 2 1
+twin_bridge 124 trap_c quill_a | 2 1
+pillars 123 flash_b ring_c | 2 1
+twin_bridge 124 push_b wing_a | 1 2
+glacier 122 flash_a quill_b | 2 1
+glacier 122 rushmine_a push_b | 1 2
+pillars 123 tide_c boulder_a | 1 2
+pillars 123 hail_a blaze_b | 2 1
+glacier 122 echo_c bolt_a guard_b hail_a | 2 1 3 4
+twin_bridge 124 dart_a punch_c | 1 2
+twin_bridge 124 blaze_c punch_b | 2 1
+pillars 123 dart_c trap_b | 1 2
+twin_bridge 124 ritual_c ritual_b bolt_c quill_c | 3 4 2 1
+pillars 123 quill_c ring_a hail_a cinder_c | 2 4 1 3
+twin_bridge 124 wing_c boulder_a | 1 2
+pillars 123 boulder_c brawl_c | 1 2
+twin_bridge 124 boulder_c hail_b | 1 2
+caldera 121 punch_b wing_a blaze_c boulder_b | 3 2 1 4
+twin_bridge 124 quill_c tide_a | 2 1
+caldera 121 punch_c brawl_a | 1 2
+pillars 127 bolt_b wing_a | 2 1
+twin_bridge 128 cinder_c trap_a | 2 1
+pillars 127 ring_b wing_a ring_a flash_b | 1 3 2 4
+twin_bridge 128 cinder_b dart_a | 2 1
+glacier 126 speed_c ritual_a | 2 1
+glacier 126 echo_a boulder_a | 1 2
+twin_bridge 128 echo_b punch_a | 1 2
+pillars 127 push_b dart_a | 2 1
+pillars 127 blaze_b speed_b | 2 1
+twin_bridge 128 blaze_b brawl_a | 1 2
+caldera 125 ring_a flash_b | 1 2
+pillars 127 echo_b bolt_b tide_b brawl_a | 1 4 2 3
+glacier 126 flash_c ritual_c | 2 1
+twin_bridge 128 echo_a bolt_c | 1 2
+caldera 125 echo_a ritual_b cinder_b speed_a | 2 3 4 1
+pillars 127 ritual_b punch_a | 2 1
+pillars 127 flash_a rushmine_a | 2 1
+glacier 126 ring_c trap_c | 2 1
+twin_bridge 128 hail_b rushmine_b blaze_a speed_a | 4 3 1 2
+glacier 126 brawl_b flash_c hail_c ring_a | 3 2 4 1
+glacier 126 push_b dart_b quill_b cinder_a | 4 2 3 1
+glacier 126 wing_c cinder_c blaze_c blaze_b | 1 4 2 3
+glacier 126 punch_c hail_c | 2 1
+pillars 127 ring_b cinder_a | 1 2
+caldera 125 speed_c hail_a | 2 1
+pillars 127 blaze_b ritual_b bolt_a trap_a | 4 1 2 3
+pillars 127 quill_c trap_b | 2 1
+pillars 127 bolt_c boulder_b | 1 2
+pillars 127 echo_a trap_a | 2 1
+glacier 126 blaze_a guard_a | 1 2
+caldera 125 quill_b dart_b | 2 1
+pillars 127 rushmine_b bolt_a | 2 1
+glacier 126 dart_c boulder_b | 1 2
+glacier 126 flash_a blaze_a quill_a punch_b | 1 2 4 3
+caldera 125 ring_c dart_a | 1 2
+glacier 126 wing_a cinder_a | 1 2
+twin_bridge 128 ring_a cinder_a | 2 1
+pillars 127 ring_a guard_b | 1 2
+twin_bridge 128 punch_b boulder_c | 1 2
+pillars 127 punch_b tide_c bolt_c tide_a | 4 2 3 1
+twin_bridge 128 boulder_c push_a guard_c tide_b | 3 2 1 4
+twin_bridge 128 flash_a rushmine_b | 2 1
+caldera 125 blaze_b echo_c | 1 2
+twin_bridge 128 hail_c speed_a | 2 1
+caldera 125 wing_c flash_a | 1 2
+pillars 127 brawl_b echo_c blaze_c speed_a | 2 1 4 3
+twin_bridge 128 hail_a tide_b | 2 1
+caldera 125 bolt_b cinder_a blaze_a flash_a | 4 3 2 1
+caldera 125 guard_a boulder_a | 2 1
+pillars 127 hail_b push_a | 2 1
+twin_bridge 128 ring_a boulder_a bolt_b push_c | 1 2 3 4
+caldera 125 guard_b tide_c | 2 1
+twin_bridge 128 flash_a ritual_c echo_c trap_a | 3 2 1 4
+caldera 125 bolt_c ritual_c hail_a brawl_b | 2 1 3 4
+twin_bridge 128 ritual_a blaze_c | 2 1
+twin_bridge 128 wing_b rushmine_a | 2 1
+caldera 125 speed_b push_a | 1 2
+twin_bridge 128 push_c bolt_a | 2 1
+twin_bridge 128 ritual_c hail_b | 2 1
+caldera 125 push_a ring_c dart_b quill_c | 2 1 4 3
+glacier 126 trap_a echo_b | 1 2
+pillars 127 trap_c cinder_c | 2 1
+glacier 126 boulder_c rushmine_c | 2 1
+glacier 126 quill_b speed_b | 2 1
+glacier 126 ring_c ritual_a tide_b cinder_b | 1 2 4 3
+glacier 126 speed_a guard_b | 2 1
+glacier 126 hail_b dart_b | 2 1
+pillars 127 blaze_a wing_b dart_b boulder_a | 1 4 2 3
+glacier 126 push_a ring_b | 1 2
+caldera 125 wing_b brawl_c | 2 1
+twin_bridge 128 punch_c trap_c | 2 1
+twin_bridge 128 brawl_b blaze_a | 2 1
+pillars 127 blaze_c punch_b | 1 2
+caldera 125 hail_b wing_a | 1 2
+twin_bridge 128 quill_b guard_a rushmine_a echo_b | 3 1 2 4
+glacier 126 quill_c brawl_b | 2 1
+pillars 127 dart_c rushmine_b speed_c brawl_c | 3 4 1 2
+twin_bridge 128 quill_b ring_c | 2 1
+caldera 125 rushmine_b dart_c trap_b guard_a | 3 1 2 4
+glacier 126 guard_c guard_b echo_c boulder_b | 1 2 3 4
+caldera 125 brawl_a ritual_a | 2 1
+caldera 125 push_c tide_a | 2 1
+glacier 126 blaze_b quill_a | 2 1
+twin_bridge 128 guard_b rushmine_c | 1 2
+glacier 126 dart_a cinder_b | 2 1
+twin_bridge 128 guard_b push_b blaze_b dart_b | 3 1 2 4
+pillars 127 quill_a ritual_c | 1 2
+twin_bridge 128 tide_a ritual_b | 1 2
+pillars 127 flash_b punch_c | 2 1
+glacier 126 blaze_c cinder_c | 1 2
+caldera 125 echo_c blaze_b dart_a trap_c | 1 3 2 4
+caldera 125 trap_c cinder_c | 1 2
+glacier 126 trap_b quill_c flash_b bolt_c | 2 4 3 1
+pillars 127 echo_a guard_c punch_c quill_b | 2 1 4 3
+caldera 125 boulder_b guard_c | 1 2
+glacier 126 echo_a echo_b punch_a dart_a | 3 4 1 2
+pillars 127 rushmine_a guard_b cinder_a cinder_c | 4 3 1 2
+twin_bridge 128 quill_c ritual_a blaze_c hail_a | 1 4 3 2
+glacier 126 push_b bolt_a | 1 2
+pillars 127 quill_c ring_c flash_a hail_b | 4 2 3 1
+caldera 125 quill_a dart_c | 2 1
+pillars 127 tide_b guard_a | 1 2
+caldera 125 punch_c cinder_a | 1 2
+twin_bridge 128 boulder_b echo_c | 2 1
+caldera 125 rushmine_a bolt_c | 1 2
+caldera 125 bolt_b ritual_c | 2 1
+glacier 126 flash_b wing_b | 2 1
+pillars 127 tide_a guard_c | 1 2
+pillars 127 hail_c trap_b ritual_c hail_a | 3 4 2 1
+twin_bridge 128 tide_c quill_c | 1 2
+caldera 125 punch_b flash_b speed_c ritual_a | 4 3 2 1
+twin_bridge 128 wing_a wing_c | 2 1
+twin_bridge 128 ritual_b wing_c punch_a wing_a | 4 3 2 1
+twin_bridge 128 speed_c dart_a wing_b brawl_a | 2 3 1 4
+caldera 125 push_b punch_b | 1 2
+pillars 127 blaze_a dart_b | 2 1
+caldera 125 quill_b rushmine_c wing_b ring_b | 1 2 3 4
+twin_bridge 128 guard_a flash_c | 1 2
+glacier 126 push_c hail_a | 1 2
+glacier 126 bolt_c bolt_b | 1 2
+caldera 125 trap_b flash_c | 2 1
+twin_bridge 128 bolt_b speed_c | 1 2
+twin_bridge 128 quill_a dart_c | 1 2
+glacier 126 boulder_c speed_b rushmine_b wing_b | 4 1 2 3
+glacier 126 speed_a hail_b speed_c guard_a | 1 4 2 3
+pillars 127 ritual_a wing_c | 1 2
+caldera 125 ring_b hail_c | 1 2
+caldera 125 cinder_c quill_a bolt_a tide_a | 1 2 4 3
+twin_bridge 128 cinder_a dart_c cinder_c ring_b | 3 1 2 4
+glacier 126 punch_a echo_c | 2 1
+glacier 126 punch_b wing_c | 1 2
+twin_bridge 128 brawl_c push_a | 2 1
+twin_bridge 128 speed_b ring_c bolt_a trap_c | 3 4 2 1
+caldera 125 guard_b tide_b push_b boulder_c | 4 3 1 2
+twin_bridge 128 tide_a boulder_b brawl_c quill_a | 3 4 2 1
+twin_bridge 128 ring_b trap_b | 2 1
+caldera 125 echo_a echo_b | 1 2
+caldera 125 speed_a quill_c | 2 1
+caldera 125 brawl_a guard_c hail_b ring_a | 1 3 4 2
+glacier 126 brawl_c tide_b | 2 1
+pillars 127 brawl_c rushmine_c | 2 1
+caldera 125 boulder_b push_c brawl_c rushmine_a | 4 1 2 3
+caldera 125 punch_a blaze_a | 1 2
+twin_bridge 128 flash_c brawl_b tide_c trap_b | 2 4 3 1
+pillars 127 ring_c echo_b | 2 1
+caldera 125 punch_c blaze_c hail_c tide_c | 3 2 1 4
+pillars 127 trap_c push_c push_b boulder_b | 1 4 3 2
+caldera 125 wing_a punch_a flash_c boulder_a | 2 1 3 4
+glacier 126 tide_c tide_a | 2 1
+glacier 126 boulder_a ritual_c hail_a bolt_b | 3 2 1 4
+pillars 127 wing_b flash_c | 2 1
+twin_bridge 128 boulder_a speed_b | 1 2
+caldera 125 brawl_b rushmine_b | 2 1
+pillars 127 speed_c tide_c | 2 1
+pillars 127 punch_a quill_a rushmine_c cinder_b | 1 4 2 3
+twin_bridge 128 punch_c flash_b cinder_b bolt_c | 4 2 1 3
+pillars 127 speed_a echo_c | 1 2
+twin_bridge 128 hail_c rushmine_c echo_a punch_b | 3 2 4 1
+glacier 126 push_c brawl_c punch_c rushmine_a | 4 2 3 1
+caldera 125 cinder_b rushmine_c | 2 1
+caldera 125 echo_b trap_a speed_b wing_c | 4 1 3 2
+twin_bridge 128 push_b guard_c | 1 2
+glacier 126 tide_a ritual_b brawl_a wing_a | 3 4 1 2
+caldera 125 trap_a bolt_a | 1 2
+glacier 126 ring_b trap_c push_a tide_c | 4 1 3 2
+pillars 127 dart_c cinder_b | 1 2
+caldera 125 tide_b ritual_b | 2 1
+caldera 125 blaze_c boulder_c | 1 2
+pillars 127 boulder_c hail_c | 2 1
+glacier 126 dart_c bolt_a trap_a rushmine_c | 2 1 3 4
+pillars 127 push_c brawl_a | 1 2
+glacier 126 ring_a brawl_a | 2 1
+pillars 127 boulder_c dart_a wing_c speed_b | 3 1 4 2
+pillars 127 ritual_a flash_c guard_a push_a | 2 3 1 4
+glacier 126 ritual_b guard_c | 2 1
+pillars 127 boulder_a quill_b | 2 1
+twin_bridge 128 dart_b flash_b | 1 2
+glacier 126 rushmine_b flash_a | 1 2
+pillars 127 hail_a brawl_b | 1 2
+glacier 126 trap_b rushmine_a | 2 1
+twin_bridge 132 wing_a wing_b | 2 1
+pillars 131 rushmine_c ritual_a | 2 1
+glacier 130 punch_c speed_c guard_b ritual_b | 3 4 1 2
+glacier 130 dart_a hail_c rushmine_c echo_b | 2 4 1 3
+caldera 129 hail_a push_b | 1 2
+pillars 131 blaze_a speed_a tide_b bolt_b | 2 3 1 4
+caldera 129 blaze_b tide_b | 2 1
+twin_bridge 132 brawl_a dart_b | 2 1
+twin_bridge 132 ritual_b punch_c trap_a cinder_c | 1 4 3 2
+pillars 131 hail_a wing_c | 1 2
+glacier 130 brawl_b guard_a | 2 1
+pillars 131 bolt_b blaze_b | 1 2
+twin_bridge 132 quill_c guard_b | 2 1
+caldera 129 wing_b flash_a | 1 2
+twin_bridge 132 bolt_c tide_a | 2 1
+glacier 130 trap_a bolt_a | 1 2
+pillars 131 rushmine_b quill_b hail_b cinder_b | 3 4 2 1
+twin_bridge 132 echo_c blaze_b | 1 2
+glacier 130 guard_b ring_b | 2 1
+caldera 129 rushmine_a rushmine_b | 1 2
+twin_bridge 132 trap_a ritual_b | 1 2
+glacier 130 tide_c wing_a guard_a blaze_c | 2 3 1 4
+pillars 131 rushmine_a boulder_c | 1 2
+pillars 131 push_b boulder_a | 1 2
+twin_bridge 132 flash_c ritual_a | 1 2
+twin_bridge 132 brawl_b speed_a | 1 2
+caldera 129 rushmine_c hail_c flash_a punch_c | 1 2 4 3
+twin_bridge 132 push_c dart_c | 2 1
+glacier 130 tide_a flash_b | 1 2
+twin_bridge 132 bolt_b tide_c | 1 2
+twin_bridge 132 punch_c blaze_c | 2 1
+glacier 130 tide_b punch_c | 1 2
+pillars 131 trap_a echo_b boulder_c ring_a | 3 2 1 4
+caldera 129 blaze_b boulder_b ritual_a ritual_b | 2 3 1 4
+twin_bridge 132 ritual_a bolt_c tide_a speed_c | 4 2 1 3
+pillars 131 ritual_c trap_a | 2 1
+twin_bridge 132 push_b flash_b | 2 1
+pillars 131 dart_a tide_b | 2 1
+pillars 131 wing_b brawl_c | 1 2
+glacier 130 push_a trap_c | 2 1
+twin_bridge 132 wing_c ring_b | 2 1
+glacier 130 ring_a ring_b rushmine_b brawl_a | 1 4 2 3
+twin_bridge 132 trap_c quill_b | 1 2
+twin_bridge 132 blaze_b dart_c hail_b boulder_a | 4 2 1 3
+pillars 131 flash_c wing_a quill_c punch_b | 1 3 2 4
+twin_bridge 132 echo_a speed_c | 1 2
+pillars 131 hail_c push_c | 1 2
+caldera 129 boulder_b echo_b | 2 1
+twin_bridge 132 blaze_a hail_b | 1 2
+caldera 129 blaze_c tide_c | 2 1
+twin_bridge 132 echo_b cinder_a ring_c echo_a | 2 4 3 1
+caldera 129 hail_c quill_b | 2 1
+twin_bridge 132 quill_b flash_b ring_b flash_a | 2 4 3 1
+twin_bridge 132 hail_c cinder_a | 2 1
+twin_bridge 132 push_a tide_b | 2 1
+caldera 129 ritual_a ritual_c | 2 1
+glacier 130 quill_b boulder_b bolt_b blaze_b | 1 4 2 3
+pillars 131 guard_b trap_c | 1 2
+pillars 131 blaze_c trap_b | 2 1
+pillars 131 blaze_b trap_c push_b echo_c | 4 3 2 1
+caldera 129 speed_b trap_c | 2 1
+caldera 129 hail_b trap_b | 1 2
+caldera 129 trap_b wing_c blaze_c brawl_b | 2 3 1 4
+glacier 130 brawl_c push_c | 2 1
+caldera 129 blaze_a dart_c | 2 1
+pillars 131 flash_a ritual_c tide_c brawl_b | 2 1 3 4
+caldera 129 echo_c trap_a | 2 1
+caldera 129 speed_a dart_a | 2 1
+caldera 129 quill_a bolt_a | 1 2
+twin_bridge 132 wing_b trap_c bolt_b rushmine_b | 2 4 3 1
+glacier 130 quill_c quill_b | 1 2
+caldera 129 speed_a dart_b bolt_c boulder_c | 1 4 3 2
+twin_bridge 132 speed_b bolt_a | 1 2
+glacier 130 ritual_c ritual_b | 2 1
+pillars 131 dart_c cinder_a | 1 2
+caldera 129 bolt_c flash_b | 1 2
+pillars 131 punch_b punch_a | 1 2
+glacier 130 cinder_a echo_b | 2 1
+glacier 130 wing_c dart_c punch_b flash_c | 1 2 4 3
+pillars 131 ritual_b tide_a trap_b boulder_a | 4 3 2 1
+twin_bridge 132 tide_c cinder_b quill_a push_a | 3 1 4 2
+glacier 130 flash_c cinder_c | 2 1
+twin_bridge 132 speed_a wing_a ring_a quill_c | 2 1 3 4
+pillars 131 brawl_a echo_a | 2 1
+caldera 129 wing_a guard_b wing_b dart_c | 2 1 3 4
+twin_bridge 132 guard_a guard_c | 2 1
+glacier 130 blaze_a hail_b | 1 2
+pillars 131 flash_b ring_b | 1 2
+caldera 129 brawl_b push_c | 2 1
+caldera 129 push_b flash_c ring_c flash_b | 2 4 1 3
+twin_bridge 132 rushmine_b quill_a | 1 2
+caldera 129 punch_b tide_c speed_c push_a | 3 2 1 4
+pillars 131 speed_b hail_c dart_c flash_b | 2 1 4 3
+caldera 129 cinder_a tide_b ring_b echo_c | 3 2 4 1
+glacier 130 ritual_a bolt_b | 1 2
+pillars 131 echo_b quill_c | 1 2
+glacier 130 hail_b hail_a cinder_c quill_a | 4 3 2 1
+glacier 130 rushmine_a tide_b boulder_a echo_a | 3 2 4 1
+twin_bridge 132 hail_a rushmine_c | 2 1
+twin_bridge 132 dart_b boulder_b hail_c brawl_c | 2 1 3 4
+glacier 130 guard_c dart_b cinder_a boulder_c | 3 4 1 2
+glacier 130 blaze_c cinder_b | 1 2
+twin_bridge 132 dart_a push_c brawl_b rushmine_c | 1 3 4 2
+twin_bridge 132 punch_b boulder_c | 1 2
+pillars 131 ritual_b tide_c | 2 1
+glacier 130 rushmine_a flash_a | 1 2
+twin_bridge 132 blaze_a hail_a echo_c flash_c | 1 3 4 2
+pillars 131 echo_a wing_c dart_b ring_c | 2 3 1 4
+twin_bridge 132 trap_b blaze_c wing_c speed_b | 4 1 2 3
+pillars 131 cinder_b bolt_c | 2 1
+glacier 130 guard_c boulder_b | 1 2
+pillars 131 ring_c hail_b | 2 1
+twin_bridge 132 tide_b boulder_c punch_b brawl_a | 2 1 4 3
+pillars 131 rushmine_b cinder_c | 2 1
+twin_bridge 132 cinder_c boulder_b | 1 2
+pillars 131 speed_b quill_b | 2 1
+glacier 130 punch_a blaze_a speed_a brawl_c | 4 3 2 1
+pillars 131 bolt_a rushmine_c brawl_c rushmine_a | 4 1 2 3
+glacier 130 ring_c rushmine_c | 1 2
+twin_bridge 132 cinder_b dart_a | 2 1
+glacier 130 brawl_b push_c ritual_a ritual_c | 4 2 3 1
+twin_bridge 132 rushmine_a punch_a | 2 1
+glacier 130 punch_a boulder_a | 1 2
+pillars 131 ritual_a guard_b boulder_b brawl_a | 2 3 1 4
+caldera 129 cinder_c ring_a bolt_a trap_c | 3 4 2 1
+caldera 129 guard_c dart_a quill_b blaze_a | 2 3 4 1
+pillars 131 wing_b speed_c bolt_c hail_a | 3 2 1 4
+twin_bridge 132 brawl_c ring_a | 2 1
+twin_bridge 132 punch_a guard_a ritual_c bolt_a | 4 1 2 3
+glacier 130 quill_a echo_a | 2 1
+caldera 129 echo_b punch_a boulder_a guard_a | 1 2 3 4
+caldera 129 punch_b ring_c | 1 2
+caldera 129 ring_a flash_c | 1 2
+caldera 129 speed_b trap_a quill_a ritual_c | 4 2 1 3
+glacier 130 boulder_c echo_c | 1 2
+caldera 129 echo_a wing_c | 1 2
+pillars 131 cinder_a punch_c cinder_c ring_b | 2 1 3 4
+pillars 131 blaze_a brawl_b | 2 1
+glacier 130 dart_c wing_a | 1 2
+glacier 130 bolt_c trap_a tide_a flash_a | 3 2 1 4
+twin_bridge 132 echo_b ring_c | 1 2
+caldera 129 bolt_b guard_a | 1 2
+pillars 131 punch_a guard_c quill_a guard_a | 4 1 3 2
+pillars 131 push_a dart_b | 1 2
+caldera 129 ritual_b dart_b | 1 2
+caldera 129 hail_a cinder_b brawl_a tide_a | 2 4 1 3
+glacier 130 hail_a dart_a | 2 1
+pillars 131 punch_c guard_a | 2 1
+glacier 130 dart_b wing_c | 2 1
+pillars 131 echo_c flash_a | 1 2
+caldera 129 brawl_a quill_c | 1 2
+glacier 130 push_b tide_c | 1 2
+glacier 130 push_a trap_b push_b cinder_b | 3 1 4 2
+caldera 129 hail_b quill_c echo_a rushmine_b | 2 4 1 3
+glacier 130 speed_b trap_b | 1 2
+pillars 131 boulder_b flash_c | 2 1
+twin_bridge 132 boulder_a trap_b | 2 1
+pillars 131 push_c dart_a push_a blaze_c | 4 3 1 2
+glacier 130 wing_b trap_c flash_b bolt_a | 1 2 4 3
+pillars 131 bolt_a speed_c | 2 1
+glacier 130 speed_c punch_b | 2 1
+glacier 130 blaze_b speed_a | 1 2
+caldera 129 rushmine_c boulder_c | 1 2
+glacier 130 ring_a rushmine_b | 1 2
+pillars 131 speed_a tide_a | 2 1
+caldera 129 push_a cinder_c | 2 1
+caldera 129 ring_b cinder_b | 2 1
+glacier 130 hail_c bolt_c | 2 1
+twin_bridge 132 push_b rushmine_a guard_b guard_c | 3 2 1 4
+caldera 129 brawl_c boulder_a | 1 2
+pillars 131 quill_a guard_c | 1 2
+caldera 129 punch_c guard_c | 1 2
+caldera 129 cinder_a guard_b | 1 2
+glacier 130 brawl_a wing_b | 2 1
+caldera 129 punch_a speed_c | 1 2
+glacier 130 quill_c speed_b echo_c ring_c | 3 4 1 2
+caldera 129 tide_a wing_a | 1 2
+caldera 129 bolt_b push_c rushmine_a brawl_c | 4 2 3 1
+pillars 131 ring_a wing_a | 1 2
+twin_bridge 132 flash_a ritual_c | 2 1
+pillars 135 trap_a brawl_c | 2 1
+caldera 133 push_a bolt_c | 2 1
+glacier 134 dart_a push_b brawl_a blaze_a | 3 1 2 4
+pillars 135 speed_b hail_c | 1 2
+glacier 134 echo_c hail_a | 2 1
+glacier 134 cinder_c speed_b | 1 2
+glacier 134 wing_a wing_c | 2 1
+twin_bridge 136 trap_a punch_b | 1 2
+caldera 133 ritual_b brawl_b push_b flash_c | 3 4 1 2
+caldera 133 tide_c wing_b cinder_c dart_a | 4 2 3 1
+glacier 134 punch_b brawl_b rushmine_c boulder_c | 4 1 3 2
+caldera 133 rushmine_b rushmine_a | 1 2
+pillars 135 bolt_c guard_a | 2 1
+caldera 133 rushmine_b quill_a trap_c wing_a | 4 1 3 2
+glacier 134 blaze_c boulder_b | 1 2
+pillars 135 blaze_a ring_c quill_a flash_a | 2 4 3 1
+twin_bridge 136 tide_a speed_c rushmine_b punch_a | 4 1 2 3
+glacier 134 hail_b punch_b | 1 2
+pillars 135 flash_a wing_a | 2 1
+glacier 134 bolt_a blaze_b ritual_b guard_c | 3 4 2 1
+pillars 135 guard_a guard_b tide_a punch_a | 3 4 1 2
+glacier 134 quill_a rushmine_b | 2 1
+caldera 133 hail_b tide_a | 2 1
+caldera 133 dart_b rushmine_c | 2 1
+pillars 135 ritual_a hail_b | 1 2
+twin_bridge 136 ritual_c push_b | 1 2
+pillars 135 speed_c tide_c flash_c rushmine_b | 4 3 2 1
+twin_bridge 136 guard_c dart_b | 2 1
+caldera 133 push_a brawl_a boulder_c echo_a | 4 2 3 1
+twin_bridge 136 brawl_c flash_c echo_c wing_a | 4 3 2 1
+twin_bridge 136 flash_a rushmine_a | 2 1
+caldera 133 hail_a quill_c | 1 2
+glacier 134 ritual_c punch_a | 1 2
+twin_bridge 136 guard_a bolt_c | 1 2
+glacier 134 push_a ring_b | 1 2
+pillars 135 speed_a rushmine_a brawl_c hail_a | 2 1 4 3
+glacier 134 guard_c push_c | 2 1
+pillars 135 ritual_a ritual_c bolt_b quill_c | 2 1 4 3
+twin_bridge 136 flash_b quill_b | 2 1
+pillars 135 brawl_a cinder_a | 1 2
+pillars 135 punch_a cinder_b | 2 1
+pillars 135 punch_b guard_c | 2 1
+glacier 134 trap_b trap_a | 1 2
+caldera 133 push_c ritual_c | 2 1
+pillars 135 speed_a trap_c | 1 2
+glacier 134 bolt_b blaze_b | 2 1
+glacier 134 flash_a quill_b | 2 1
+pillars 135 speed_c ritual_c | 1 2
+twin_bridge 136 cinder_b punch_a | 1 2
+glacier 134 trap_b wing_b guard_b trap_a | 3 1 2 4
+pillars 135 ritual_b cinder_b flash_b speed_b | 3 4 2 1
+twin_bridge 136 ring_b hail_c guard_a hail_a | 1 3 4 2
+glacier 134 boulder_a push_b | 1 2
+caldera 133 blaze_b dart_a | 2 1
+pillars 135 bolt_a ring_a | 1 2
+pillars 135 dart_a trap_a boulder_c trap_c | 1 2 4 3
+caldera 133 blaze_b ring_c hail_c speed_c | 3 1 2 4
+pillars 135 ring_c echo_b | 1 2
+glacier 134 tide_b brawl_a | 1 2
+caldera 133 speed_b cinder_c | 2 1
+twin_bridge 136 ritual_c trap_c dart_c push_b | 4 1 2 3
+caldera 133 guard_a ritual_b | 2 1
+pillars 135 punch_c quill_c | 1 2
+caldera 133 hail_a guard_c trap_b blaze_c | 3 1 4 2
+twin_bridge 136 push_a brawl_a ring_c guard_c | 1 4 3 2
+glacier 134 ring_a brawl_b | 2 1
+glacier 134 bolt_c bolt_a | 1 2
+caldera 133 tide_b flash_a | 1 2
+glacier 134 trap_c blaze_a | 1 2
+glacier 134 ritual_a quill_c speed_b hail_b | 1 2 3 4
+caldera 133 cinder_b dart_b hail_b tide_a | 3 4 2 1
+caldera 133 guard_b punch_a | 2 1
+caldera 133 wing_a blaze_a | 1 2
+glacier 134 brawl_c echo_b | 1 2
+twin_bridge 136 flash_b boulder_a quill_b flash_a | 1 4 2 3
+caldera 133 boulder_b punch_a rushmine_a trap_a | 3 1 4 2
+pillars 135 ritual_b push_a | 1 2
+glacier 134 flash_c cinder_a tide_c boulder_a | 3 4 1 2
+caldera 133 quill_c echo_b blaze_a punch_b | 2 4 3 1
+twin_bridge 136 quill_a echo_b bolt_a cinder_b | 3 1 2 4
+twin_bridge 136 dart_b ritual_a dart_a blaze_a | 3 4 2 1
+twin_bridge 136 ritual_b wing_b | 1 2
+glacier 134 ring_b dart_b ring_a rushmine_a | 3 2 1 4
+twin_bridge 136 brawl_b cinder_a punch_c boulder_b | 3 4 1 2
+twin_bridge 136 speed_b echo_b | 2 1
+twin_bridge 136 echo_a trap_b | 2 1
+twin_bridge 136 quill_c bolt_c blaze_b ring_a | 2 4 1 3
+glacier 134 boulder_c ritual_a | 2 1
+pillars 135 cinder_c quill_a | 1 2
+pillars 135 wing_c dart_c | 2 1
+pillars 135 blaze_b guard_b | 2 1
+glacier 134 wing_b hail_c | 1 2
+caldera 133 boulder_a echo_c ritual_a bolt_b | 3 2 1 4
+caldera 133 wing_c bolt_a | 1 2
+pillars 135 brawl_b rushmine_b | 1 2
+twin_bridge 136 speed_a boulder_c | 1 2
+caldera 133 bolt_b flash_c | 2 1
+pillars 135 bolt_a push_a bolt_c boulder_b | 3 4 1 2
+twin_bridge 136 trap_c push_a | 1 2
+caldera 133 wing_c flash_b tide_b ring_b | 2 4 3 1
+twin_bridge 136 trap_a bolt_b rushmine_a blaze_c | 3 4 1 2
+pillars 135 bolt_b boulder_c | 2 1
+caldera 133 punch_b ring_a | 1 2
+caldera 133 blaze_c punch_c | 2 1
+glacier 134 quill_b rushmine_b dart_c ring_c | 2 4 3 1
+pillars 135 rushmine_a wing_b | 2 1
+glacier 134 ritual_c brawl_c hail_a speed_a | 4 1 2 3
+twin_bridge 136 hail_b quill_a | 2 1
+glacier 134 cinder_a tide_c | 1 2
+twin_bridge 136 boulder_b tide_c | 2 1
+pillars 135 push_b quill_b hail_b ring_b | 3 2 1 4
+caldera 133 flash_b boulder_a | 1 2
+glacier 134 speed_a cinder_b | 2 1
+twin_bridge 136 ritual_a rushmine_c | 1 2
+pillars 135 tide_a boulder_b | 1 2
+glacier 134 echo_b push_c flash_b cinder_c | 2 1 3 4
+twin_bridge 136 bolt_b brawl_c | 1 2
+caldera 133 quill_b cinder_a | 2 1
+pillars 135 blaze_a quill_b | 1 2
+twin_bridge 136 brawl_b blaze_c | 2 1
+twin_bridge 136 speed_a trap_b tide_b wing_c | 2 1 4 3
+glacier 134 dart_a rushmine_c | 2 1
+twin_bridge 136 wing_c blaze_a | 2 1
+caldera 133 ritual_a echo_c | 2 1
+pillars 135 push_c boulder_a | 1 2
+pillars 135 push_b hail_a | 2 1
+twin_bridge 136 guard_b speed_b rushmine_c cinder_c | 4 3 2 1
+twin_bridge 136 hail_a flash_c | 1 2
+caldera 133 ring_c brawl_b | 2 1
+pillars 135 trap_b ring_b | 1 2
+caldera 133 cinder_a quill_b bolt_a bolt_c | 1 4 3 2
+twin_bridge 136 push_c rushmine_b | 2 1
+glacier 134 boulder_b bolt_c bolt_b wing_c | 4 1 3 2
+twin_bridge 136 cinder_c speed_c | 1 2
+pillars 135 hail_c brawl_a cinder_c cinder_a | 3 1 2 4
+glacier 134 rushmine_a echo_a | 2 1
+glacier 134 dart_b guard_b | 2 1
+glacier 134 flash_b speed_c | 2 1
+caldera 133 trap_a dart_c | 1 2
+twin_bridge 136 cinder_a ring_c | 1 2
+pillars 135 tide_c flash_b | 1 2
+twin_bridge 136 boulder_c push_c punch_b echo_a | 2 4 3 1
+twin_bridge 136 blaze_b dart_c | 1 2
+caldera 133 hail_c trap_c | 2 1
+pillars 135 rushmine_c blaze_c | 1 2
+caldera 133 brawl_c brawl_a | 1 2
+caldera 133 ring_b quill_a | 1 2
+pillars 135 flash_c tide_b | 2 1
+twin_bridge 136 echo_c punch_c | 1 2
+glacier 134 ritual_b ring_c | 1 2
+twin_bridge 136 boulder_a tide_b | 2 1
+twin_bridge 136 hail_b tide_c ritual_b wing_b | 4 3 2 1
+twin_bridge 136 wing_a quill_c | 1 2
+glacier 134 tide_a quill_c | 1 2
+pillars 135 wing_c punch_b rushmine_c blaze_b | 1 2 4 3
+caldera 133 ring_a brawl_c rushmine_c guard_a | 4 3 2 1
+pillars 135 dart_a dart_b | 1 2
+caldera 133 wing_b cinder_b | 1 2
+twin_bridge 136 guard_b tide_a | 2 1
+caldera 133 echo_a echo_b | 1 2
+caldera 133 speed_b punch_c speed_a dart_c | 3 1 4 2
+glacier 134 guard_a punch_c | 2 1
+pillars 135 ring_a echo_b tide_b punch_c | 1 4 2 3
+caldera 133 flash_a guard_b push_c ritual_c | 2 4 3 1
+glacier 134 trap_c push_a tide_a guard_a | 1 4 3 2
+caldera 133 tide_c boulder_c | 2 1
+twin_bridge 136 brawl_a hail_c | 1 2
+pillars 135 echo_c echo_a | 1 2
+pillars 135 boulder_a wing_a push_c blaze_c | 2 1 4 3
+glacier 134 dart_c flash_c | 1 2
+twin_bridge 136 ring_a dart_a | 2 1
+pillars 135 echo_c trap_b echo_a guard_c | 3 4 1 2
+caldera 133 guard_c boulder_b | 1 2
+glacier 134 quill_a hail_c tide_b speed_c | 4 3 2 1
+caldera 133 speed_c trap_b | 2 1
+glacier 134 echo_a wing_a echo_c blaze_c | 3 4 2 1
+caldera 133 push_b speed_a | 2 1
+pillars 135 dart_c brawl_b dart_b wing_b | 2 4 3 1
+glacier 134 punch_a flash_a punch_c cinder_b | 3 2 1 4
+twin_bridge 136 ring_b bolt_a | 1 2
+caldera 137 trap_c dart_b | 1 2
+caldera 137 guard_b wing_a | 2 1
+twin_bridge 140 hail_c ritual_a | 2 1
+caldera 137 speed_b ring_b | 2 1
+caldera 137 punch_c flash_b quill_b dart_a | 4 3 1 2
+twin_bridge 140 guard_a brawl_c | 1 2
+twin_bridge 140 quill_c quill_b trap_b rushmine_c | 2 3 4 1
+twin_bridge 140 hail_c push_a speed_a flash_c | 3 1 2 4
+caldera 137 boulder_a cinder_b guard_b blaze_a | 3 1 3 2
+pillars 139 punch_a brawl_a | 1 2
+twin_bridge 140 quill_c rushmine_a | 2 1
+twin_bridge 140 rushmine_c cinder_a | 2 1
+twin_bridge 140 speed_b echo_b push_b blaze_c | 3 2 4 1
+twin_bridge 140 echo_c wing_b rushmine_b ring_b | 4 2 1 3
+pillars 139 flash_c wing_b flash_b guard_b | 2 3 4 1
+pillars 139 rushmine_c push_a | 1 2
+caldera 137 ritual_c tide_b | 2 1
+caldera 137 speed_c ring_a | 2 1
+pillars 139 trap_b wing_c | 1 2
+glacier 138 wing_c bolt_c ring_c trap_b | 4 2 3 1
+pillars 139 bolt_c flash_c | 2 1
+caldera 137 wing_b rushmine_a | 2 1
+pillars 139 rushmine_a dart_b | 1 2
+glacier 138 ring_c hail_c | 2 1
+pillars 139 ritual_c dart_c brawl_a speed_b | 3 1 2 4
+pillars 139 cinder_b push_b | 1 2
+glacier 138 push_c speed_c | 1 2
+glacier 138 push_b brawl_b | 2 1
+pillars 139 punch_c quill_b | 2 1
+pillars 139 blaze_a brawl_b punch_c wing_a | 1 2 4 3
+pillars 139 cinder_a dart_b hail_a echo_b | 3 1 4 2
+glacier 138 trap_c dart_c push_a wing_b | 1 4 3 2
+pillars 139 brawl_b ring_a | 2 1
+glacier 138 trap_a brawl_b hail_b blaze_c | 4 1 2 3
+twin_bridge 140 tide_b tide_a quill_a punch_b | 1 3 4 2
+caldera 137 dart_a boulder_b | 2 1
+twin_bridge 140 speed_a hail_a | 1 2
+caldera 137 brawl_c quill_c | 1 2
+caldera 137 guard_c ring_c | 2 1
+caldera 137 boulder_c dart_c wing_b speed_a | 3 2 4 1
+caldera 137 push_c push_b | 2 1
+caldera 137 boulder_c push_a | 1 2
+glacier 138 brawl_a guard_c | 1 2
+twin_bridge 140 ring_a brawl_c push_c boulder_a | 1 3 4 2
+pillars 139 wing_b quill_c | 1 2
+caldera 137 trap_b hail_a | 2 1
+pillars 139 hail_a flash_b | 2 1
+twin_bridge 140 cinder_b quill_a | 1 2
+twin_bridge 140 wing_c flash_b | 1 2
+pillars 139 trap_b bolt_c trap_a echo_c | 2 1 3 4
+glacier 138 ritual_a punch_a boulder_a ring_a | 1 2 4 3
+twin_bridge 140 quill_b tide_b | 2 1
+glacier 138 ritual_b rushmine_b | 2 1
+pillars 139 push_c ring_c | 2 1
+pillars 139 boulder_b cinder_a | 2 1
+caldera 137 punch_a bolt_a tide_c trap_a | 1 3 4 2
+glacier 138 quill_b cinder_a | 1 2
+twin_bridge 140 cinder_c trap_b | 2 1
+glacier 138 wing_a dart_b | 1 2
+caldera 137 brawl_a punch_a | 2 1
+glacier 138 bolt_c trap_a | 2 1
+twin_bridge 140 boulder_c ritual_b | 2 1
+pillars 139 dart_a echo_a quill_b quill_a | 4 1 3 2
+pillars 139 hail_c tide_b punch_a bolt_a | 3 4 1 2
+twin_bridge 140 punch_b dart_a | 1 2
+twin_bridge 140 tide_a brawl_a | 1 2
+pillars 139 boulder_a ritual_b | 2 1
+twin_bridge 140 bolt_a ring_a | 2 1
+caldera 137 guard_a flash_c | 1 2
+glacier 138 guard_b dart_c | 1 2
+glacier 138 hail_a guard_b quill_b ritual_c | 2 3 4 1
+glacier 138 flash_a tide_b | 2 1
+caldera 137 speed_a hail_b | 2 1
+twin_bridge 140 guard_c ring_c ritual_a wing_a | 3 1 4 2
+pillars 139 brawl_c blaze_c | 2 1
+twin_bridge 140 flash_a trap_c speed_c cinder_b | 2 3 1 4
+twin_bridge 140 ritual_b brawl_b boulder_c cinder_c | 3 4 1 2
+caldera 137 cinder_c hail_c | 1 2
+caldera 137 ritual_c hail_b ritual_b trap_b | 1 3 2 4
+caldera 137 rushmine_b cinder_b | 1 2
+pillars 139 flash_a guard_b | 2 1
+glacier 138 tide_c boulder_c | 1 2
+glacier 138 rushmine_a cinder_b | 1 2
+pillars 139 speed_b quill_a | 1 2
+glacier 138 tide_a cinder_c | 2 1
+twin_bridge 140 dart_b ring_c | 1 2
+twin_bridge 140 ring_b push_c | 1 2
+caldera 137 blaze_b rushmine_c | 1 2
+caldera 137 hail_a push_a brawl_c guard_c | 3 4 2 1
+caldera 137 rushmine_a quill_a ring_a rushmine_c | 1 3 2 4
+caldera 137 ring_b dart_b brawl_b blaze_c | 4 2 3 1
+glacier 138 dart_a echo_c cinder_b rushmine_c | 4 1 3 2
+glacier 138 cinder_a guard_a flash_c hail_c | 2 1 4 3
+twin_bridge 140 wing_c dart_b flash_b guard_b | 2 3 1 4
+twin_bridge 140 blaze_c echo_a | 2 1
+caldera 137 blaze_b guard_a echo_c brawl_a | 4 1 2 3
+caldera 137 tide_a punch_b | 1 2
+caldera 137 tide_c ritual_a | 2 1
+twin_bridge 140 wing_b wing_a | 2 1
+caldera 137 cinder_a speed_b push_b flash_c | 1 4 3 2
+twin_bridge 140 punch_a speed_c | 1 2
+pillars 139 trap_c blaze_c boulder_a guard_a | 2 3 4 1
+glacier 138 hail_b rushmine_c | 2 1
+glacier 138 speed_b boulder_b | 1 2
+twin_bridge 140 flash_c echo_c | 2 1
+twin_bridge 140 flash_a echo_b | 2 1
+glacier 138 punch_a ritual_a | 1 2
+caldera 137 brawl_b flash_a | 1 2
+caldera 137 tide_a echo_b punch_b push_c | 1 3 2 4
+pillars 139 tide_b hail_c | 1 2
+glacier 138 echo_b hail_a | 1 2
+pillars 139 rushmine_a speed_a rushmine_b cinder_b | 3 2 1 4
+twin_bridge 140 guard_b rushmine_b | 2 1
+pillars 139 boulder_c bolt_b brawl_c tide_a | 1 4 3 2
+twin_bridge 140 boulder_b tide_c | 2 1
+glacier 138 dart_a ring_a | 1 2
+twin_bridge 140 blaze_b bolt_a hail_a hail_b | 4 3 1 2
+twin_bridge 140 brawl_b push_b | 2 1
+twin_bridge 140 guard_c ritual_c | 1 2
+caldera 137 quill_a bolt_b | 1 2
+glacier 138 echo_a punch_c | 2 1
+pillars 139 tide_c echo_a | 1 2
+pillars 139 guard_a echo_b | 1 2
+pillars 139 bolt_a speed_c | 2 1
+twin_bridge 140 cinder_a ritual_c brawl_a echo_a | 3 1 4 2
+glacier 138 dart_b speed_a tide_a tide_c | 2 4 1 3
+glacier 138 quill_c boulder_c blaze_a rushmine_b | 1 4 3 2
+caldera 137 hail_c tide_b bolt_c echo_a | 2 3 4 1
+pillars 139 echo_c tide_a | 2 1
+caldera 137 punch_c bolt_a | 1 2
+pillars 139 push_c ring_b ritual_a ring_a | 2 3 1 4
+glacier 138 blaze_a guard_a | 2 1
+pillars 139 speed_a blaze_a | 1 2
+caldera 137 dart_c blaze_c | 1 2
+twin_bridge 140 trap_c trap_a | 1 2
+glacier 138 tide_b speed_b boulder_b quill_a | 1 3 2 4
+caldera 137 blaze_a trap_a | 2 1
+pillars 139 guard_c rushmine_b | 1 2
+glacier 138 brawl_c bolt_b | 1 2
+pillars 139 boulder_b quill_c punch_b cinder_c | 3 2 4 1
+pillars 139 trap_c ritual_c | 2 1
+pillars 139 dart_a wing_a | 1 2
+caldera 137 wing_c wing_a bolt_b speed_c | 3 1 4 2
+caldera 137 wing_c boulder_a | 1 2
+pillars 139 trap_a cinder_c | 1 2
+twin_bridge 140 push_a blaze_b | 2 1
+twin_bridge 140 blaze_a bolt_b | 1 2
+pillars 139 wing_c rushmine_c ring_c speed_c | 2 4 3 1
+glacier 138 blaze_c quill_c | 2 1
+pillars 139 dart_c blaze_b | 1 2
+glacier 138 ring_b punch_c ritual_b guard_c | 2 3 4 1
+glacier 138 wing_b quill_a | 1 2
+glacier 138 trap_c ring_b | 1 2
+glacier 138 bolt_a echo_a punch_b brawl_c | 4 1 2 3
+glacier 138 rushmine_a brawl_a wing_a cinder_c | 1 3 2 4
+glacier 138 wing_c flash_c | 1 2
+caldera 137 flash_a ritual_a rushmine_b ring_c | 3 2 4 1
+pillars 139 push_a ritual_b flash_a tide_c | 4 1 3 2
+glacier 138 blaze_b bolt_a | 1 2
+pillars 139 blaze_b hail_b push_b guard_c | 3 4 1 2
+glacier 138 ritual_c push_a | 1 2
+caldera 137 echo_c cinder_a | 1 2
+pillars 139 ring_b punch_b | 1 2
+glacier 138 flash_a speed_c echo_b bolt_b | 4 2 3 1
+caldera 137 cinder_c trap_c quill_c boulder_b | 4 1 2 3
+twin_bridge 140 blaze_a punch_a tide_c dart_c | 2 3 4 1
+pillars 139 ritual_a boulder_c | 2 1
+twin_bridge 140 dart_c bolt_c | 2 1
+twin_bridge 140 hail_b speed_b | 2 1
+glacier 138 push_b flash_b push_c blaze_b | 2 1 4 3
+caldera 137 echo_a ritual_b | 2 1
+caldera 137 flash_b quill_b | 2 1
+glacier 138 punch_b trap_b | 1 2
+caldera 137 echo_b bolt_c | 2 1
+twin_bridge 140 punch_c boulder_a | 1 2
+twin_bridge 140 dart_a guard_a bolt_c rushmine_a | 1 3 2 4
+pillars 139 bolt_b hail_b | 1 2
+glacier 138 boulder_a speed_a | 2 1
+twin_bridge 140 trap_a boulder_b punch_c bolt_b | 1 2 3 4
+glacier 138 echo_c flash_b | 1 2
+twin_bridge 144 cinder_b hail_c | 1 2
+glacier 142 flash_c brawl_b | 2 1
+pillars 143 trap_a tide_b ritual_c punch_a | 3 4 2 1
+glacier 142 blaze_b cinder_c | 1 2
+caldera 141 boulder_b rushmine_a | 2 1
+pillars 143 punch_b push_b echo_a tide_c | 4 1 3 2
+pillars 143 guard_c hail_c wing_a boulder_a | 3 2 1 4
+glacier 142 echo_c trap_a | 2 1
+pillars 143 quill_a tide_c | 2 1
+caldera 141 flash_a speed_a | 1 2
+twin_bridge 144 hail_b flash_c | 1 2
+caldera 141 quill_a trap_c tide_a guard_a | 2 4 1 3
+caldera 141 quill_b tide_c push_b boulder_a | 3 1 4 2
+caldera 141 flash_a speed_a hail_a push_a | 1 2 4 3
+pillars 143 brawl_a tide_a | 2 1
+glacier 142 dart_a brawl_a | 2 1
+twin_bridge 144 guard_c tide_c | 2 1
+pillars 143 trap_b quill_c | 1 2
+pillars 143 echo_c rushmine_a | 2 1
+twin_bridge 144 flash_a dart_c | 1 2
+glacier 142 push_c dart_c | 1 2
+twin_bridge 144 echo_b guard_b | 1 2
+twin_bridge 144 rushmine_b tide_b | 2 1
+pillars 143 quill_b brawl_c | 1 2
+caldera 141 ritual_b guard_b | 1 2
+caldera 141 blaze_b dart_a cinder_c punch_c | 3 1 4 2
+glacier 142 flash_b hail_a | 2 1
+twin_bridge 144 punch_c blaze_c | 2 1
+twin_bridge 144 ritual_b echo_a | 2 1
+twin_bridge 144 boulder_b ring_b | 2 1
+twin_bridge 144 dart_b blaze_b | 2 1
+caldera 141 wing_c punch_c | 2 1
+twin_bridge 144 wing_a bolt_a | 1 2
+pillars 143 dart_b cinder_c | 1 2
+glacier 142 ring_c hail_c | 2 1
+caldera 141 ritual_c guard_a | 1 2
+caldera 141 punch_b speed_b | 1 2
+caldera 141 rushmine_a boulder_b quill_c guard_c | 1 4 2 3
+caldera 141 trap_b push_b | 1 2
+glacier 142 rushmine_c ritual_a wing_a punch_c | 3 1 4 2
+pillars 143 ritual_c blaze_b | 1 2
+caldera 141 dart_c tide_b bolt_c dart_b | 4 3 1 2
+twin_bridge 144 bolt_c ring_c | 1 2
+glacier 142 trap_b dart_b | 2 1
+glacier 142 bolt_b wing_b | 1 2
+glacier 142 flash_a guard_c | 2 1
+twin_bridge 144 trap_b bolt_a ring_c tide_a | 1 4 3 2
+caldera 141 ring_a hail_c speed_b cinder_b | 3 4 2 1
+twin_bridge 144 punch_a trap_a | 2 1
+caldera 141 flash_c echo_b | 2 1
+caldera 141 trap_b cinder_a wing_c ritual_c | 4 1 3 2
+pillars 143 wing_c echo_b push_a blaze_c | 2 4 1 3
+caldera 141 cinder_a bolt_c | 1 2
+caldera 141 cinder_c blaze_c | 2 1
+caldera 141 quill_a blaze_b | 1 2
+glacier 142 punch_a quill_c | 1 2
+caldera 141 ring_a push_a | 1 2
+pillars 143 push_b cinder_a | 2 1
+glacier 142 ring_b rushmine_a | 1 2
+caldera 141 hail_a blaze_a | 2 1
+caldera 141 echo_c brawl_a | 1 2
+glacier 142 cinder_a push_b | 1 2
+twin_bridge 144 speed_c hail_b blaze_a cinder_a | 4 2 3 1
+glacier 142 bolt_a tide_a | 2 1
+pillars 143 flash_b blaze_a bolt_a trap_c | 2 1 4 3
+twin_bridge 144 push_c trap_c echo_c ring_b | 3 1 2 4
+pillars 143 wing_b boulder_b | 2 1
+pillars 143 guard_a hail_a ritual_a ring_b | 2 3 4 1
+pillars 143 ritual_a boulder_a | 1 2
+caldera 141 blaze_a echo_a ritual_a flash_c | 3 4 1 2
+pillars 143 echo_a cinder_b | 1 2
+twin_bridge 144 speed_a brawl_c | 1 2
+twin_bridge 144 push_c quill_a | 1 2
+pillars 143 wing_a flash_c | 1 2
+glacier 142 ring_a tide_b ritual_b guard_a | 3 1 4 2
+glacier 142 hail_b boulder_b | 1 2
+glacier 142 ritual_c cinder_c ring_b rushmine_a | 1 2 4 3
+twin_bridge 144 tide_b boulder_a speed_b rushmine_b | 1 3 4 2
+caldera 141 wing_b ring_b brawl_a flash_b | 1 4 2 3
+pillars 143 punch_c ritual_b | 2 1
+caldera 141 echo_b guard_b punch_b brawl_c | 3 1 2 4
+glacier 142 echo_a ritual_b | 2 1
+twin_bridge 144 echo_c flash_b | 1 2
+glacier 142 ritual_a speed_b | 1 2
+glacier 142 echo_b ritual_c | 2 1
+glacier 142 bolt_a quill_b trap_c trap_b | 3 2 1 4
+glacier 142 boulder_b dart_a blaze_c push_a | 4 1 2 3
+pillars 143 quill_c boulder_b tide_a ring_a | 3 2 1 4
+glacier 142 boulder_c hail_a tide_c push_c | 3 4 2 1
+twin_bridge 144 flash_b bolt_b ritual_c hail_a | 3 1 2 4
+pillars 143 push_c speed_b quill_b bolt_b | 4 1 3 2
+twin_bridge 144 ring_a boulder_a | 1 2
+twin_bridge 144 ritual_b rushmine_a push_a cinder_b | 4 1 2 3
+caldera 141 quill_c wing_a | 1 2
+glacier 142 tide_b boulder_c | 1 2
+glacier 142 bolt_c flash_b trap_a ring_c | 2 3 1 4
+pillars 143 rushmine_c echo_b | 1 2
+caldera 141 brawl_c ritual_a | 2 1
+twin_bridge 144 rushmine_a wing_b | 1 2
+caldera 141 dart_c tide_c | 2 1
+glacier 142 cinder_b speed_b dart_b quill_a | 1 2 3 4
+glacier 142 brawl_c guard_b | 1 2
+twin_bridge 144 cinder_c rushmine_c | 1 2
+twin_bridge 144 punch_b quill_c dart_c bolt_c | 2 4 1 3
+glacier 142 blaze_a rushmine_c | 2 1
+pillars 143 wing_b cinder_b guard_b ritual_b | 4 3 2 1
+twin_bridge 144 speed_a blaze_c brawl_b brawl_a | 4 3 2 1
+pillars 143 brawl_c rushmine_a speed_c brawl_b | 2 4 3 1
+pillars 143 trap_c guard_b | 1 2
+caldera 141 speed_c trap_a | 2 1
+glacier 142 hail_b bolt_b quill_c guard_c | 1 3 4 2
+twin_bridge 144 guard_c push_b echo_b dart_b | 3 1 2 4
+caldera 141 blaze_c boulder_c trap_a hail_b | 1 2 4 3
+caldera 141 bolt_b hail_b | 2 1
+pillars 143 cinder_a brawl_a speed_a ring_c | 3 4 2 1
+pillars 143 trap_a wing_c | 1 2
+caldera 141 flash_b tide_b | 2 1
+twin_bridge 144 tide_c guard_b wing_c cinder_c | 2 4 3 1
+caldera 141 bolt_b push_c ritual_b wing_a | 4 2 3 1
+twin_bridge 144 ritual_c bolt_b | 2 1
+pillars 143 ring_a blaze_a | 2 1
+twin_bridge 144 hail_a blaze_a | 2 1
+pillars 143 flash_a bolt_a | 2 1
+twin_bridge 144 push_a boulder_c | 1 2
+glacier 142 punch_c rushmine_b | 1 2
+glacier 142 boulder_a bolt_c | 2 1
+caldera 141 ring_b quill_b | 1 2
+caldera 141 rushmine_b echo_c ring_c punch_a | 1 2 3 4
+pillars 143 ring_b bolt_b | 1 2
+twin_bridge 144 cinder_a trap_b | 1 2
+pillars 143 flash_c rushmine_c blaze_b dart_b | 1 2 3 4
+pillars 143 boulder_c speed_c | 2 1
+twin_bridge 144 wing_c guard_a | 2 1
+twin_bridge 144 echo_a boulder_b punch_a wing_a | 3 2 4 1
+twin_bridge 144 speed_b trap_c | 2 1
+pillars 143 dart_c push_c | 1 2
+pillars 143 dart_a brawl_b | 1 2
+pillars 143 cinder_c boulder_c bolt_c quill_a | 4 2 3 1
+glacier 142 speed_a brawl_c wing_c blaze_b | 4 1 2 3
+pillars 143 speed_b guard_a | 2 1
+twin_bridge 144 quill_b dart_a | 2 1
+caldera 141 punch_a hail_c | 1 2
+caldera 141 guard_c bolt_a | 1 2
+pillars 143 trap_b flash_a dart_a dart_c | 3 4 2 1
+glacier 142 cinder_b push_a | 1 2
+glacier 142 punch_b speed_a | 1 2
+pillars 143 flash_b hail_c | 2 1
+glacier 142 guard_a quill_a | 1 2
+pillars 143 punch_a push_a | 1 2
+caldera 141 dart_b cinder_b | 2 1
+twin_bridge 144 ring_a boulder_c quill_b blaze_b | 1 4 2 3
+glacier 142 speed_c guard_b rushmine_b cinder_a | 1 3 4 2
+pillars 143 guard_c hail_b | 1 2
+caldera 141 boulder_c boulder_a | 1 2
+glacier 142 ring_a wing_c | 1 2
+pillars 143 blaze_c punch_b | 2 1
+glacier 142 flash_c punch_a blaze_a boulder_a | 2 4 1 3
+caldera 141 speed_c bolt_a rushmine_c brawl_b | 3 4 2 1
+twin_bridge 144 speed_c push_b | 1 2
+pillars 143 speed_a rushmine_b | 1 2
+twin_bridge 144 tide_a brawl_a | 1 2
+twin_bridge 144 rushmine_c brawl_c hail_c flash_a | 1 3 4 2
+caldera 141 tide_a trap_c | 2 1
+glacier 142 trap_c quill_b | 1 2
+glacier 142 dart_c tide_a hail_c echo_b | 1 2 4 3
+twin_bridge 144 wing_b flash_c trap_a dart_a | 3 1 2 4
+pillars 143 punch_c rushmine_b echo_c hail_b | 2 1 3 4
+pillars 143 tide_b ring_c | 1 2
+glacier 142 blaze_c wing_a | 2 1
+glacier 142 push_b echo_c brawl_b echo_a | 1 3 4 2
+twin_bridge 144 ritual_a punch_c quill_a guard_a | 4 2 1 3
+caldera 141 wing_b push_c | 2 1
+glacier 142 tide_c speed_c | 2 1
+caldera 141 brawl_b ring_c | 2 1
+pillars 143 bolt_c hail_a | 1 2
+twin_bridge 144 quill_c brawl_b | 1 2
+caldera 141 echo_a rushmine_b | 2 1
+caldera 141 rushmine_c dart_a | 1 2
+glacier 142 wing_b flash_a punch_b brawl_a | 2 3 4 1
+twin_bridge 144 punch_b ritual_a | 1 2
+glacier 146 hail_c push_b | 1 2
+caldera 145 brawl_a quill_c | 2 1
+pillars 147 blaze_a boulder_a | 1 2
+glacier 146 brawl_b bolt_b | 1 2
+caldera 145 tide_b echo_b boulder_b ring_c | 1 2 3 4
+twin_bridge 148 bolt_c ring_c | 2 1
+caldera 145 rushmine_c punch_b | 1 2
+glacier 146 echo_a ritual_b wing_b ring_a | 1 2 4 3
+caldera 145 echo_a bolt_b quill_a rushmine_b | 1 4 2 3
+caldera 145 ritual_c push_b push_c brawl_b | 1 4 2 3
+twin_bridge 148 blaze_a guard_a flash_c rushmine_a | 3 4 2 1
+caldera 145 hail_a dart_c | 2 1
+caldera 145 flash_c blaze_c | 1 2
+pillars 147 guard_b flash_a | 1 2
+glacier 146 cinder_b speed_c | 2 1
+pillars 147 dart_a cinder_a | 2 1
+twin_bridge 148 ring_c rushmine_c trap_c punch_c | 3 2 1 4
+twin_bridge 148 wing_c push_b bolt_b wing_a | 3 2 4 1
+pillars 147 quill_b echo_a | 2 1
+twin_bridge 148 brawl_c tide_b | 2 1
+twin_bridge 148 cinder_a boulder_a | 1 2
+twin_bridge 148 trap_a cinder_c | 1 2
+pillars 147 hail_a flash_b rushmine_b cinder_b | 3 2 4 1
+glacier 146 cinder_a brawl_b rushmine_a wing_c | 1 3 4 2
+twin_bridge 148 speed_c tide_c | 1 2
+glacier 146 punch_a ritual_c guard_a ring_c | 1 2 4 3
+glacier 146 boulder_b boulder_c flash_b rushmine_b | 3 4 2 1
+twin_bridge 148 guard_c rushmine_c | 2 1
+glacier 146 wing_b boulder_a | 2 1
+pillars 147 trap_a ritual_b | 2 1
+caldera 145 echo_a blaze_b | 1 2
+caldera 145 punch_b tide_c guard_b guard_a | 4 2 3 1
+glacier 146 quill_b push_a | 2 1
+twin_bridge 148 tide_a ritual_c | 1 2
+pillars 147 quill_a ring_a | 2 1
+twin_bridge 148 quill_a punch_a push_a boulder_c | 4 1 2 3
+glacier 146 ring_a trap_a | 2 1
+glacier 146 quill_c echo_a | 2 1
+twin_bridge 148 speed_c push_c ring_b guard_c | 3 4 2 1
+caldera 145 speed_a hail_b | 2 1
+glacier 146 trap_c flash_c speed_b guard_c | 4 1 2 3
+pillars 147 push_b rushmine_a | 2 1
+glacier 146 quill_a ring_b rushmine_c guard_b | 3 4 2 1
+caldera 145 rushmine_a ring_a wing_c quill_b | 2 1 4 3
+caldera 145 cinder_c brawl_c trap_c dart_c | 4 2 3 1
+caldera 145 push_b bolt_b | 1 2
+glacier 146 echo_c punch_c tide_a blaze_a | 1 3 4 2
+caldera 145 speed_b hail_b echo_c cinder_a | 4 3 1 2
+twin_bridge 148 brawl_a flash_a echo_b hail_a | 4 1 3 2
+twin_bridge 148 hail_b dart_a | 2 1
+twin_bridge 148 push_a wing_a | 2 1
+caldera 145 push_a bolt_c | 1 2
+glacier 146 tide_c boulder_c | 2 1
+glacier 146 brawl_c ring_c | 1 2
+twin_bridge 148 wing_b speed_b dart_a dart_c | 4 2 3 1
+glacier 146 ritual_c cinder_c | 1 2
+pillars 147 blaze_b tide_a | 2 1
+twin_bridge 148 blaze_b trap_b bolt_a dart_b | 3 4 2 1
+pillars 147 wing_c push_a | 1 2
+twin_bridge 148 quill_b punch_a | 1 2
+glacier 146 cinder_c dart_a blaze_b flash_a | 3 1 4 2
+caldera 145 tide_b rushmine_a | 1 2
+glacier 146 ritual_a tide_b tide_c echo_b | 1 4 2 3
+caldera 145 rushmine_c ritual_b blaze_c boulder_a | 1 3 2 4
+glacier 146 tide_a dart_c | 2 1
+glacier 146 speed_b push_c | 1 2
+twin_bridge 148 wing_c bolt_b | 1 2
+twin_bridge 148 ring_a rushmine_b | 2 1
+caldera 145 tide_c tide_a | 1 2
+pillars 147 brawl_b hail_b rushmine_c quill_b | 2 3 1 4
+pillars 147 rushmine_b guard_c | 1 2
+glacier 146 rushmine_a guard_a | 1 2
+glacier 146 brawl_a tide_b | 2 1
+pillars 147 speed_c dart_a bolt_a ritual_a | 3 1 4 2
+caldera 145 punch_a trap_a | 1 2
+pillars 147 rushmine_a ring_a tide_b ring_c | 3 4 2 1
+glacier 146 quill_b dart_b brawl_a boulder_a | 2 1 3 4
+pillars 147 hail_c trap_b | 2 1
+twin_bridge 148 flash_a punch_c | 2 1
+twin_bridge 148 ritual_a blaze_c tide_a boulder_b | 3 2 1 4
+pillars 147 cinder_a punch_c echo_a ritual_b | 3 4 2 1
+caldera 145 bolt_a trap_b punch_c push_a | 2 4 3 1
+twin_bridge 148 bolt_a blaze_a | 2 1
+pillars 147 cinder_c blaze_c | 1 2
+caldera 145 guard_b flash_a | 2 1
+caldera 145 flash_c flash_a flash_b wing_b | 2 1 4 3
+pillars 147 tide_b trap_c | 2 1
+twin_bridge 148 quill_b ritual_c brawl_b punch_b | 2 4 1 3
+twin_bridge 148 brawl_b trap_c | 1 2
+glacier 146 bolt_a speed_a | 1 2
+twin_bridge 148 cinder_b guard_b | 2 1
+twin_bridge 148 punch_b ritual_a | 1 2
+caldera 145 dart_a ring_c | 2 1
+caldera 145 hail_a bolt_c dart_b punch_a | 3 1 4 2
+pillars 147 punch_c ritual_a | 2 1
+pillars 147 flash_c brawl_a blaze_a quill_c | 2 4 3 1
+pillars 147 tide_c punch_b push_b guard_c | 1 4 2 3
+pillars 147 ring_c speed_b | 1 2
+pillars 147 brawl_b guard_a | 1 2
+glacier 146 blaze_c wing_c | 2 1
+caldera 145 push_c wing_c | 2 1
+twin_bridge 148 guard_b flash_b boulder_a ring_a | 1 2 3 4
+twin_bridge 148 blaze_b guard_a | 1 2
+caldera 145 ritual_a rushmine_b | 1 2
+pillars 147 wing_b punch_a | 2 1
+caldera 145 wing_b cinder_c | 2 1
+caldera 145 echo_c quill_b | 2 1
+pillars 147 boulder_c bolt_c | 2 1
+pillars 147 rushmine_c brawl_a | 1 2
+caldera 145 guard_a guard_c | 2 1
+caldera 145 brawl_c echo_b | 2 1
+pillars 147 hail_c guard_b ritual_c cinder_c | 1 3 4 2
+caldera 145 brawl_a boulder_c cinder_b ring_b | 3 4 1 2
+glacier 146 punch_a cinder_a | 2 1
+twin_bridge 148 ring_b echo_c | 1 2
+glacier 146 echo_c flash_c | 2 1
+twin_bridge 148 flash_c echo_a | 2 1
+twin_bridge 148 tide_b hail_b speed_a ritual_b | 3 4 2 1
+pillars 147 dart_b brawl_c | 1 2
+caldera 145 speed_c dart_a speed_a hail_c | 1 4 3 2
+twin_bridge 148 blaze_c dart_c | 1 2
+pillars 147 echo_b hail_a | 1 2
+twin_bridge 148 quill_a dart_b | 2 1
+caldera 145 boulder_c wing_a | 2 1
+pillars 147 guard_a ring_b dart_b boulder_a | 4 2 1 3
+glacier 146 push_c trap_a punch_b dart_c | 3 2 4 1
+pillars 147 push_c flash_b | 1 2
+glacier 146 hail_b ritual_b | 2 1
+pillars 147 quill_a flash_a trap_b tide_a | 3 4 1 2
+twin_bridge 148 boulder_b push_b | 1 2
+twin_bridge 148 rushmine_a wing_b | 1 2
+twin_bridge 148 cinder_b brawl_c echo_c tide_c | 4 1 3 2
+glacier 146 bolt_c boulder_b | 2 1
+caldera 145 ring_b speed_b | 2 1
+glacier 146 ritual_a wing_a | 2 1
+glacier 146 quill_a rushmine_b | 2 1
+caldera 145 speed_c brawl_b | 1 2
+glacier 146 blaze_a flash_b | 1 2
+caldera 145 flash_b ring_a | 2 1
+pillars 147 blaze_b echo_c wing_c boulder_c | 4 3 2 1
+caldera 145 tide_a blaze_a quill_c ritual_a | 2 1 3 4
+pillars 147 cinder_b echo_c | 2 1
+pillars 147 ring_b ritual_c | 1 2
+caldera 145 boulder_a ritual_b | 1 2
+caldera 145 blaze_a cinder_b | 1 2
+caldera 145 hail_c trap_b | 2 1
+caldera 145 ritual_c quill_a | 2 1
+caldera 145 blaze_b trap_a wing_a guard_c | 2 3 4 1
+glacier 146 hail_a punch_b | 2 1
+twin_bridge 148 speed_a brawl_a | 1 2
+pillars 147 speed_a quill_c | 1 2
+pillars 147 wing_a dart_c boulder_b push_c | 4 2 3 1
+glacier 146 blaze_b rushmine_c | 2 1
+glacier 146 bolt_c wing_a cinder_b bolt_a | 1 4 2 3
+pillars 147 hail_b dart_c | 2 1
+twin_bridge 148 quill_c speed_b | 1 2
+glacier 146 echo_b ring_b | 2 1
+glacier 146 dart_a guard_c | 1 2
+pillars 147 bolt_a bolt_b | 1 2
+twin_bridge 148 bolt_c hail_c rushmine_b echo_a | 4 3 1 2
+twin_bridge 148 cinder_c trap_a quill_c cinder_a | 1 2 3 4
+caldera 145 punch_c dart_b | 2 1
+caldera 145 boulder_b bolt_a | 2 1
+twin_bridge 148 hail_a hail_c | 1 2
+twin_bridge 148 trap_b boulder_c | 1 2
+pillars 147 speed_c punch_b | 2 1
+glacier 146 trap_b punch_c | 1 2
+caldera 145 trap_c cinder_a | 1 2
+glacier 146 guard_b flash_a | 2 1
+pillars 147 push_a speed_b trap_c brawl_c | 3 1 2 4
+twin_bridge 148 push_c echo_b | 2 1
+pillars 147 speed_a wing_b blaze_c echo_b | 2 3 4 1
+glacier 146 trap_c dart_b | 2 1
+twin_bridge 148 flash_b ritual_b | 2 1
+pillars 147 trap_a bolt_c punch_a bolt_b | 1 4 3 2
+pillars 147 tide_c flash_c | 1 2
+glacier 146 hail_a speed_c hail_b brawl_c | 2 1 4 3
+glacier 146 hail_c speed_a quill_c bolt_b | 2 4 1 3
+pillars 147 boulder_b wing_a | 2 1
+glacier 146 trap_b blaze_c push_a push_b | 3 4 1 2
+caldera 149 punch_a dart_a ritual_a bolt_c | 2 4 3 1
+twin_bridge 152 hail_c ring_c | 2 1
+caldera 149 push_c bolt_b | 1 2
+glacier 150 guard_b cinder_a | 1 2
+glacier 150 hail_b speed_c | 2 1
+caldera 149 flash_c punch_b guard_b bolt_a | 1 3 4 2
+pillars 151 rushmine_c blaze_c | 1 2
+twin_bridge 152 quill_b trap_c | 2 1
+caldera 149 dart_b push_b | 1 2
+glacier 150 dart_c quill_a ring_b trap_a | 2 4 3 1
+pillars 151 rushmine_a wing_a trap_a ring_b | 3 2 1 4
+twin_bridge 152 brawl_a dart_b | 2 1
+twin_bridge 152 rushmine_b brawl_b | 1 2
+caldera 149 cinder_a brawl_a speed_a trap_b | 2 3 1 4
+twin_bridge 152 dart_c ritual_a | 1 2
+glacier 150 trap_c brawl_b boulder_a quill_c | 1 4 3 2
+caldera 149 ritual_b push_b speed_b guard_c | 4 3 2 1
+caldera 149 ring_c punch_c | 1 2
+caldera 149 trap_b blaze_a | 2 1
+pillars 151 rushmine_a echo_c | 2 1
+twin_bridge 152 quill_b ritual_c hail_c hail_b | 1 2 3 4
+caldera 149 punch_b trap_c | 2 1
+twin_bridge 152 rushmine_b speed_c boulder_a echo_b | 4 2 1 3
+pillars 151 hail_c flash_a | 1 2
+caldera 149 rushmine_c blaze_c | 2 1
+twin_bridge 152 blaze_a boulder_b guard_b ritual_b | 2 4 1 3
+pillars 151 flash_b dart_c | 1 2
+glacier 150 hail_a tide_b | 2 1
+glacier 150 guard_c wing_b | 1 2
+twin_bridge 152 brawl_c blaze_c trap_b speed_a | 3 4 1 2
+twin_bridge 152 flash_c blaze_c | 2 1
+pillars 151 trap_b boulder_c | 1 2
+pillars 151 brawl_a trap_a | 1 2
+pillars 151 hail_a ritual_a | 2 1
+glacier 150 punch_c echo_b | 2 1
+caldera 149 quill_c ring_a flash_a guard_a | 1 2 4 3
+twin_bridge 152 punch_b brawl_c | 1 2
+glacier 150 speed_a ritual_b | 2 1
+glacier 150 push_b flash_b | 1 2
+pillars 151 cinder_b push_c | 1 2
+glacier 150 ring_c tide_b flash_c boulder_b | 4 1 3 2
+glacier 150 echo_b echo_a wing_b blaze_b | 4 2 3 1
+pillars 151 speed_c rushmine_b | 2 1
+twin_bridge 152 cinder_a ring_b | 1 2
+pillars 151 cinder_a tide_b | 1 2
+pillars 151 blaze_b quill_a | 1 2
+twin_bridge 152 tide_c boulder_c ring_b brawl_b | 2 4 3 1
+caldera 149 hail_a blaze_b | 2 1
+caldera 149 flash_b tide_c | 2 1
+twin_bridge 152 wing_a guard_c | 1 2
+glacier 150 wing_c cinder_c | 2 1
+twin_bridge 152 bolt_b push_b | 2 1
+pillars 151 cinder_c dart_c punch_a speed_b | 4 2 3 1
+twin_bridge 152 trap_a blaze_a | 2 1
+pillars 151 dart_b hail_a bolt_a ritual_a | 2 1 3 4
+twin_bridge 152 bolt_c hail_b | 2 1
+caldera 149 rushmine_a echo_b | 1 2
+glacier 150 push_a flash_a bolt_a hail_a | 1 3 4 2
+glacier 150 wing_a punch_c flash_b bolt_b | 4 1 2 3
+caldera 149 echo_c wing_c | 1 2
+pillars 151 flash_a push_b cinder_b push_c | 3 4 2 1
+glacier 150 blaze_c brawl_c | 2 1
+pillars 151 guard_b dart_a | 2 1
+caldera 149 dart_c quill_b | 2 1
+pillars 151 flash_c wing_b | 2 1
+glacier 150 echo_a blaze_a | 1 2
+pillars 151 blaze_a brawl_c trap_b brawl_a | 4 2 1 3
+pillars 151 punch_b tide_a | 2 1
+caldera 149 bolt_a boulder_c | 1 2
+glacier 150 quill_a ritual_a | 2 1
+glacier 150 brawl_b flash_c | 1 2
+glacier 150 speed_b dart_b | 2 1
+pillars 151 bolt_c quill_a guard_a ring_c | 3 4 2 1
+caldera 149 bolt_b echo_b blaze_a brawl_b | 1 2 4 3
+caldera 149 bolt_c hail_c | 2 1
+pillars 151 push_a ritual_c | 2 1
+caldera 149 rushmine_b quill_a tide_a wing_a | 3 4 2 1
+glacier 150 push_b push_c punch_a ring_a | 3 2 4 1
+twin_bridge 152 hail_a quill_a | 2 1
+caldera 149 hail_b dart_c echo_c boulder_b | 4 1 2 3
+caldera 149 push_a guard_a | 2 1
+glacier 150 bolt_a boulder_a | 1 2
+twin_bridge 152 ring_c punch_a flash_b flash_c | 3 2 1 4
+glacier 150 guard_a tide_c | 1 2
+caldera 149 ring_a quill_c | 1 2
+glacier 150 blaze_b cinder_b | 1 2
+caldera 149 dart_b wing_b flash_b echo_a | 3 4 2 1
+twin_bridge 152 flash_b push_a | 2 1
+twin_bridge 152 cinder_c wing_c | 1 2
+pillars 151 wing_a quill_b | 2 1
+twin_bridge 152 echo_c dart_a | 2 1
+twin_bridge 152 guard_b rushmine_a | 2 1
+pillars 151 bolt_b punch_a | 2 1
+caldera 149 speed_a punch_a | 2 1
+twin_bridge 152 blaze_b ritual_b | 1 2
+caldera 149 ritual_b ritual_c | 1 2
+glacier 150 wing_c ritual_a blaze_a ritual_c | 3 2 4 1
+glacier 150 boulder_b ring_a | 2 1
+glacier 150 rushmine_b tide_c ritual_b guard_c | 4 3 2 1
+pillars 151 ritual_b ring_b | 2 1
+caldera 149 guard_b wing_b | 2 1
+glacier 150 punch_b hail_b brawl_c bolt_c | 4 3 2 1
+twin_bridge 152 tide_a blaze_b guard_c trap_a | 2 4 3 1
+twin_bridge 152 ritual_c boulder_b | 1 2
+glacier 150 hail_c trap_b | 2 1
+glacier 150 punch_a ring_c | 2 1
+caldera 149 flash_a tide_b | 2 1
+pillars 151 boulder_b tide_a quill_c speed_c | 3 2 1 4
+twin_bridge 152 punch_b speed_b push_a rushmine_a | 3 2 4 1
+twin_bridge 152 echo_a speed_c | 1 2
+pillars 151 punch_c tide_b echo_a guard_c | 1 2 4 3
+glacier 150 dart_a tide_a | 2 1
+twin_bridge 152 punch_c dart_b quill_c bolt_b | 4 1 3 2
+pillars 151 push_b ring_c | 2 1
+glacier 150 rushmine_a bolt_c | 1 2
+caldera 149 ring_b echo_a | 1 2
+glacier 150 push_c rushmine_c | 2 1
+caldera 149 cinder_b rushmine_b | 2 1
+glacier 150 wing_a trap_a | 1 2
+pillars 151 speed_a tide_c | 2 1
+caldera 149 blaze_b trap_a speed_c rushmine_a | 3 1 2 4
+twin_bridge 152 brawl_a push_b hail_a echo_a | 3 2 1 4
+pillars 151 rushmine_b cinder_a guard_b ring_a | 1 2 4 3
+pillars 151 speed_b guard_a | 2 1
+caldera 149 boulder_a dart_a | 1 2
+glacier 150 cinder_c cinder_b boulder_c speed_c | 1 4 3 2
+glacier 150 echo_c rushmine_b | 2 1
+pillars 151 punch_c cinder_c | 1 2
+twin_bridge 152 trap_c bolt_c rushmine_c wing_b | 4 3 1 2
+twin_bridge 152 wing_b echo_b | 2 1
+caldera 149 hail_a boulder_a cinder_c tide_c | 3 4 2 1
+pillars 151 dart_a boulder_a brawl_b punch_b | 3 4 1 2
+twin_bridge 152 boulder_c tide_a | 1 2
+pillars 151 trap_c wing_c | 1 2
+twin_bridge 152 tide_b punch_c | 2 1
+twin_bridge 152 boulder_a cinder_b | 2 1
+pillars 151 echo_a ring_a | 2 1
+pillars 151 brawl_c brawl_b | 1 2
+glacier 150 quill_b speed_a guard_b trap_b | 4 1 3 2
+twin_bridge 152 dart_a dart_c echo_c cinder_a | 1 2 3 4
+glacier 150 push_a dart_c | 1 2
+twin_bridge 152 quill_a wing_c cinder_c ritual_a | 4 2 1 3
+glacier 150 punch_b flash_a | 1 2
+twin_bridge 152 bolt_a push_c | 1 2
+caldera 149 flash_c tide_a | 2 1
+glacier 150 tide_a dart_a hail_c rushmine_a | 3 2 4 1
+twin_bridge 152 tide_c trap_b | 1 2
+pillars 151 ritual_b boulder_c push_a wing_c | 3 2 4 1
+caldera 149 trap_c ring_b brawl_c push_a | 1 4 2 3
+twin_bridge 152 guard_a rushmine_c | 2 1
+caldera 149 speed_c brawl_c | 1 2
+glacier 150 bolt_b ring_b | 2 1
+caldera 149 wing_a speed_b | 1 2
+glacier 150 quill_c trap_c | 2 1
+pillars 151 hail_b bolt_c | 1 2
+twin_bridge 152 ring_a punch_a | 2 1
+glacier 150 quill_b brawl_a | 1 2
+twin_bridge 152 guard_a ring_a cinder_b flash_a | 2 4 1 3
+caldera 149 ritual_c wing_c tide_b boulder_c | 1 4 2 3
+caldera 149 ring_c quill_b hail_c rushmine_c | 2 4 1 3
+caldera 149 boulder_b cinder_c | 2 1
+pillars 151 quill_c boulder_b | 1 2
+caldera 149 punch_c cinder_b push_c blaze_c | 1 3 4 2
+glacier 150 echo_c cinder_a blaze_c guard_a | 1 4 3 2
+glacier 150 ritual_c boulder_c | 1 2
+pillars 151 flash_c blaze_c blaze_b echo_c | 2 3 4 1
+caldera 149 brawl_b brawl_a | 1 2
+pillars 151 quill_b tide_c hail_c echo_b | 4 1 3 2
+caldera 149 ritual_a hail_b | 2 1
+pillars 151 echo_b guard_c | 2 1
+twin_bridge 152 speed_a speed_b | 2 1
+caldera 149 cinder_a guard_c | 1 2
+pillars 151 bolt_a dart_b | 1 2
+pillars 151 boulder_a blaze_a | 2 1
+twin_bridge 152 wing_a push_c tide_b bolt_a | 4 2 1 3
+glacier 150 brawl_a speed_b rushmine_c dart_b | 2 4 1 3
+pillars 151 speed_a bolt_b trap_c wing_b | 4 2 1 3
+pillars 151 rushmine_c flash_b ritual_c hail_b | 3 4 1 2
+twin_bridge 152 flash_a quill_c | 2 1
+caldera 149 quill_a trap_a | 1 2
+caldera 153 ritual_a tide_c | 1 2
+glacier 154 ritual_c tide_b | 2 1
+twin_bridge 156 trap_b cinder_c | 1 2
+glacier 154 echo_b quill_c | 1 2
+caldera 153 flash_a speed_c | 1 2
+caldera 153 trap_b hail_c | 1 2
+caldera 153 cinder_c bolt_a | 1 2
+caldera 153 push_c bolt_c | 2 1
+glacier 154 wing_b bolt_b | 2 1
+caldera 153 push_a wing_a | 1 2
+twin_bridge 156 ring_a punch_c | 2 1
+twin_bridge 156 quill_b wing_b | 2 1
+twin_bridge 156 bolt_a cinder_c ring_b boulder_a | 2 1 4 3
+pillars 155 tide_b boulder_b | 1 2
+twin_bridge 156 quill_a blaze_c trap_b brawl_c | 2 1 4 3
+twin_bridge 156 brawl_b cinder_b | 2 1
+caldera 153 blaze_a ring_a | 1 2
+twin_bridge 156 trap_c quill_c | 1 2
+twin_bridge 156 dart_c cinder_b guard_a ritual_a | 1 4 3 2
+twin_bridge 156 speed_b bolt_c | 1 2
+glacier 154 ring_c boulder_b boulder_c punch_b | 2 4 1 3
+glacier 154 flash_b wing_a | 2 1
+caldera 153 boulder_a quill_a blaze_a ring_a | 3 2 1 4
+twin_bridge 156 brawl_c boulder_c | 2 1
+pillars 155 hail_a ritual_a | 2 1
+twin_bridge 156 ring_b push_c | 2 1
+pillars 155 ritual_c dart_b | 1 2
+caldera 153 hail_a dart_a | 1 2
+glacier 154 quill_a flash_c | 1 2
+twin_bridge 156 tide_c dart_b brawl_b wing_c | 1 4 3 2
+twin_bridge 156 trap_a echo_b trap_c brawl_a | 4 3 1 2
+glacier 154 guard_b quill_b | 1 2
+twin_bridge 156 rushmine_a guard_b flash_b hail_a | 1 3 2 4
+twin_bridge 156 ritual_b echo_a punch_c blaze_b | 4 3 2 1
+glacier 154 ring_b punch_a | 2 1
+caldera 153 boulder_c guard_b | 2 1
+glacier 154 cinder_a echo_a | 2 1
+glacier 154 punch_b hail_a | 1 2
+glacier 154 brawl_a guard_c | 1 2
+caldera 153 punch_a rushmine_a | 2 1
+twin_bridge 156 ritual_b cinder_a | 2 1
+twin_bridge 156 boulder_b push_a | 2 1
+pillars 155 echo_b trap_a ring_c rushmine_b | 4 2 1 3
+glacier 154 hail_c trap_b quill_a rushmine_b | 3 4 1 2
+caldera 153 ring_b speed_b | 1 2
+pillars 155 speed_c tide_c hail_a bolt_a | 2 3 4 1
+twin_bridge 156 cinder_a guard_c quill_b ritual_c | 1 2 4 3
+pillars 155 quill_a blaze_c | 1 2
+pillars 155 ring_c guard_c | 1 2
+pillars 155 boulder_a hail_b | 1 2
+caldera 153 rushmine_a speed_a quill_c tide_c | 4 1 3 2
+glacier 154 speed_a bolt_c | 1 2
+glacier 154 brawl_b push_a | 1 2
+glacier 154 rushmine_b blaze_b | 1 2
+pillars 155 rushmine_c cinder_b hail_b dart_b | 3 1 4 2
+pillars 155 trap_a ring_b | 1 2
+twin_bridge 156 echo_c ring_c dart_a quill_c | 3 4 2 1
+pillars 155 rushmine_c quill_c | 1 2
+twin_bridge 156 guard_c dart_c | 2 1
+pillars 155 ring_a push_a | 1 2
+glacier 154 dart_c cinder_b | 1 2
+glacier 154 blaze_a ritual_b ritual_c flash_b | 1 3 4 2
+twin_bridge 156 echo_c push_b | 2 1
+pillars 155 brawl_a punch_a | 2 1
+pillars 155 flash_b punch_b | 2 1
+caldera 153 wing_b echo_b | 1 2
+pillars 155 cinder_b dart_c | 2 1
+twin_bridge 156 flash_c rushmine_b tide_a hail_b | 2 4 3 1
+glacier 154 punch_c blaze_c hail_a quill_b | 1 2 3 4
+caldera 153 quill_b brawl_c push_c guard_a | 3 4 1 2
+caldera 153 wing_a hail_a punch_a boulder_b | 3 1 2 4
+caldera 153 boulder_b bolt_b | 1 2
+caldera 153 quill_b trap_c | 2 1
+glacier 154 hail_b boulder_a | 2 1
+twin_bridge 156 hail_c guard_b | 2 1
+glacier 154 boulder_b flash_a | 1 2
+pillars 155 speed_b push_c | 2 1
+pillars 155 guard_a punch_a hail_c blaze_a | 1 4 3 2
+glacier 154 echo_c wing_c | 2 1
+twin_bridge 156 speed_a echo_b | 2 1
+twin_bridge 156 rushmine_b brawl_a | 1 2
+twin_bridge 156 blaze_a echo_a | 1 2
+pillars 155 blaze_b push_b | 1 2
+glacier 154 bolt_b dart_b echo_c wing_a | 4 3 2 1
+caldera 153 quill_c rushmine_c | 2 1
+twin_bridge 156 punch_a guard_a | 1 2
+twin_bridge 156 wing_c flash_c | 1 2
+caldera 153 wing_c guard_c | 1 2
+pillars 155 punch_c flash_a boulder_b speed_b | 2 1 4 3
+twin_bridge 156 quill_a rushmine_a | 2 1
+caldera 153 tide_a blaze_c rushmine_b blaze_b | 2 1 4 3
+pillars 155 ritual_b tide_a wing_a brawl_b | 1 2 3 4
+pillars 155 speed_c wing_c | 2 1
+glacier 154 brawl_c ring_a | 1 2
+glacier 154 rushmine_a dart_b | 2 1
+caldera 153 cinder_c brawl_b wing_c wing_b | 2 3 1 4
+caldera 153 echo_a dart_b | 2 1
+pillars 155 quill_c ring_b flash_b quill_a | 3 2 4 1
+caldera 153 speed_a hail_b | 2 1
+glacier 154 speed_b guard_a | 2 1
+glacier 154 tide_b guard_a cinder_b hail_b | 3 2 1 4
+glacier 154 boulder_c ritual_a | 1 2
+twin_bridge 156 ritual_a blaze_b | 1 2
+glacier 154 tide_c hail_c | 1 2
+pillars 155 brawl_a bolt_c dart_c ritual_a | 4 1 2 3
+glacier 154 dart_a speed_c | 1 2
+twin_bridge 156 speed_c hail_c speed_b push_a | 2 1 4 3
+pillars 155 speed_a cinder_a | 1 2
+glacier 154 push_b tide_a | 2 1
+caldera 153 flash_c guard_c bolt_b flash_b | 2 1 3 4
+pillars 155 dart_a brawl_c cinder_c blaze_c | 4 1 2 3
+glacier 154 brawl_b flash_a guard_c speed_c | 2 3 1 4
+caldera 153 boulder_c ring_b dart_c trap_c | 1 4 2 3
+pillars 155 bolt_a brawl_b | 2 1
+caldera 153 rushmine_b boulder_a | 1 2
+pillars 155 dart_a quill_b | 1 2
+caldera 153 echo_a speed_b echo_b rushmine_c | 1 2 3 4
+caldera 153 brawl_a push_b cinder_b speed_c | 1 3 4 2
+pillars 155 flash_c punch_b ritual_c wing_c | 1 4 2 3
+glacier 154 bolt_a quill_c echo_a boulder_a | 4 3 1 2
+glacier 154 bolt_a blaze_c | 1 2
+pillars 155 echo_b echo_c | 2 1
+twin_bridge 156 boulder_a blaze_c | 1 2
+pillars 155 rushmine_a speed_a guard_c guard_b | 2 4 3 1
+twin_bridge 156 hail_a tide_c | 2 1
+twin_bridge 156 dart_b punch_b | 1 2
+caldera 153 tide_b guard_b hail_c flash_a | 3 4 1 2
+glacier 154 punch_a wing_c tide_a dart_a | 3 4 1 2
+pillars 155 echo_c echo_a push_a quill_b | 1 3 4 2
+pillars 155 bolt_c flash_c | 1 2
+glacier 154 trap_c push_c | 1 2
+pillars 155 tide_b blaze_b boulder_a push_b | 3 4 1 2
+caldera 153 tide_b brawl_b | 2 1
+caldera 153 ring_c ritual_c | 2 1
+caldera 153 dart_c echo_c | 1 2
+twin_bridge 156 flash_a wing_a | 2 1
+twin_bridge 156 tide_a flash_b | 1 2
+caldera 153 flash_c punch_c | 2 1
+twin_bridge 156 bolt_b ritual_c | 2 1
+caldera 153 ritual_c push_a punch_c dart_b | 2 4 1 3
+caldera 153 ring_c ritual_a trap_b hail_b | 1 4 2 3
+pillars 155 rushmine_a tide_a | 2 1
+twin_bridge 156 wing_b punch_b rushmine_c push_c | 4 2 1 3
+caldera 153 ritual_b brawl_c | 2 1
+twin_bridge 156 punch_a tide_b boulder_b blaze_a | 3 1 2 4
+twin_bridge 156 speed_c rushmine_c | 2 1
+caldera 153 cinder_b flash_b | 1 2
+glacier 154 ritual_a ring_a brawl_c bolt_c | 1 4 3 2
+caldera 153 brawl_a push_b | 2 1
+caldera 153 ritual_b dart_a bolt_a echo_c | 4 1 3 2
+glacier 154 trap_c ring_b push_a blaze_b | 4 1 2 3
+pillars 155 guard_b tide_c | 2 1
+caldera 153 blaze_b quill_a | 1 2
+twin_bridge 156 tide_b bolt_a | 1 2
+twin_bridge 156 trap_a hail_b | 1 2
+twin_bridge 156 ring_c dart_a | 2 1
+pillars 155 wing_b hail_c | 2 1
+caldera 153 guard_a trap_a | 2 1
+twin_bridge 156 speed_a wing_a flash_a bolt_b | 2 1 3 4
+glacier 154 rushmine_c cinder_c | 2 1
+pillars 155 rushmine_b echo_a | 1 2
+glacier 154 rushmine_c flash_c cinder_a brawl_a | 2 3 1 4
+caldera 153 blaze_c cinder_a | 2 1
+pillars 155 bolt_b boulder_c ring_a wing_b | 1 2 4 3
+pillars 155 wing_a trap_b | 2 1
+glacier 154 echo_b tide_c cinder_c trap_a | 2 3 4 1
+pillars 155 bolt_b flash_a | 2 1
+pillars 155 cinder_c guard_a | 1 2
+pillars 155 punch_c ritual_b | 1 2
+glacier 154 rushmine_a push_b speed_b guard_b | 1 3 2 4
+twin_bridge 156 ring_a push_b bolt_c boulder_c | 4 3 1 2
+pillars 155 trap_c blaze_a | 1 2
+caldera 153 tide_a punch_b | 1 2
+glacier 154 ring_c trap_a | 2 1
+glacier 154 trap_b ritual_b | 2 1
+caldera 153 punch_b trap_a bolt_c cinder_a | 3 4 1 2
+pillars 155 boulder_c brawl_c | 2 1
+pillars 155 trap_b cinder_a push_c trap_c | 4 3 2 1
+glacier 154 speed_a dart_c push_c wing_b | 2 1 4 3
+glacier 154 punch_c blaze_a | 2 1
+twin_bridge 160 hail_c ritual_c | 2 1
+twin_bridge 160 echo_c boulder_c | 1 2
+pillars 159 punch_a speed_c | 1 2
+pillars 159 echo_c guard_b | 2 1
+caldera 157 echo_a bolt_a flash_b rushmine_a | 1 3 4 2
+caldera 157 guard_c trap_c | 1 2
+twin_bridge 160 boulder_b trap_c | 2 1
+pillars 159 dart_b tide_c boulder_c ritual_a | 4 2 3 1
+twin_bridge 160 brawl_a trap_a | 2 1
+caldera 157 trap_b wing_c wing_a quill_b | 2 1 3 4
+glacier 158 cinder_c trap_b | 2 1
+caldera 157 quill_b tide_c | 2 1
+twin_bridge 160 blaze_b tide_b | 2 1
+glacier 158 tide_c echo_a | 2 1
+twin_bridge 160 trap_b speed_b | 1 2
+pillars 159 wing_a bolt_a | 1 2
+glacier 158 hail_b hail_a | 2 1
+glacier 158 ring_b quill_a | 1 2
+caldera 157 bolt_c echo_b | 1 2
+pillars 159 rushmine_c ritual_a | 2 1
+glacier 158 quill_c trap_c push_a quill_b | 1 4 2 3
+twin_bridge 160 cinder_a speed_a | 1 2
+caldera 157 hail_a quill_a | 1 2
+caldera 157 ring_a trap_a | 1 2
+glacier 158 tide_a trap_c | 1 2
+pillars 159 quill_b cinder_a | 2 1
+glacier 158 boulder_b boulder_c push_b boulder_a | 3 1 4 2
+glacier 158 flash_c ring_a | 2 1
+glacier 158 ritual_a brawl_c | 2 1
+glacier 158 dart_b guard_c | 2 1
+caldera 157 boulder_c brawl_c | 2 1
+pillars 159 quill_c boulder_b | 2 1
+twin_bridge 160 hail_a ritual_b | 1 2
+pillars 159 brawl_c dart_a cinder_c hail_a | 3 2 4 1
+caldera 157 brawl_b cinder_a cinder_b hail_a | 4 3 1 2
+caldera 157 wing_a ritual_b | 1 2
+glacier 158 tide_b rushmine_a | 1 2
+twin_bridge 160 bolt_a ring_a | 1 2
+glacier 158 flash_c dart_b wing_b ring_a | 2 4 3 1
+twin_bridge 160 cinder_c wing_a | 1 2
+twin_bridge 160 dart_a echo_b bolt_b ritual_c | 1 3 4 2
+caldera 157 blaze_b quill_c ring_c boulder_b | 2 3 1 4
+twin_bridge 160 guard_c bolt_c quill_b ritual_a | 1 4 2 3
+twin_bridge 160 flash_b punch_a | 1 2
+pillars 159 ring_c tide_b | 1 2
+caldera 157 ritual_b guard_b hail_c blaze_c | 4 3 2 1
+caldera 157 quill_c bolt_b | 1 2
+twin_bridge 160 speed_c rushmine_c hail_b quill_c | 2 1 3 4
+glacier 158 punch_c ring_b guard_a punch_a | 2 1 3 4
+caldera 157 blaze_b speed_c | 2 1
+pillars 159 echo_a ritual_b | 2 1
+twin_bridge 160 hail_b blaze_a | 2 1
+twin_bridge 160 trap_a push_c speed_a speed_b | 4 2 3 1
+glacier 158 brawl_a tide_c echo_b dart_a | 4 2 3 1
+caldera 157 ring_a cinder_c ritual_a punch_a | 3 2 1 4
+glacier 158 bolt_b guard_c blaze_b tide_a | 3 2 4 1
+twin_bridge 160 quill_b bolt_b | 1 2
+twin_bridge 160 ring_a punch_c wing_b trap_b | 4 1 2 3
+caldera 157 flash_a tide_b | 2 1
+glacier 158 flash_b wing_c | 1 2
+pillars 159 hail_b trap_c | 2 1
+caldera 157 flash_b ring_c | 2 1
+pillars 159 boulder_c speed_a | 2 1
+caldera 157 wing_c bolt_a | 2 1
+glacier 158 brawl_c rushmine_c tide_b cinder_c | 4 3 2 1
+caldera 157 guard_a speed_b | 2 1
+twin_bridge 160 boulder_c tide_a ritual_b dart_c | 3 2 4 1
+twin_bridge 160 blaze_a brawl_c hail_a rushmine_b | 2 4 1 3
+pillars 159 echo_c ring_c ring_a wing_c | 2 1 3 4
+caldera 157 guard_b boulder_a | 2 1
+pillars 159 push_b ring_b | 2 1
+pillars 159 blaze_b blaze_c | 2 1
+pillars 159 wing_c blaze_a | 2 1
+twin_bridge 160 flash_b echo_a blaze_b boulder_b | 3 1 2 4
+twin_bridge 160 trap_c guard_b blaze_c push_b | 2 1 3 4
+caldera 157 blaze_a tide_b push_b hail_b | 4 1 3 2
+caldera 157 ritual_c push_a echo_b trap_a | 2 1 4 3
+caldera 157 brawl_b trap_b | 2 1
+pillars 159 ritual_c rushmine_a | 1 2
+pillars 159 flash_c quill_b brawl_b boulder_a | 4 1 2 3
+pillars 159 punch_c push_a | 2 1
+pillars 159 trap_c blaze_c quill_a speed_c | 4 3 1 2
+glacier 158 blaze_a push_a | 2 1
+glacier 158 trap_a echo_c punch_b wing_c | 3 2 4 1
+twin_bridge 160 punch_b punch_a boulder_a tide_c | 3 4 1 2
+pillars 159 cinder_c tide_a | 2 1
+caldera 157 dart_a ring_b | 1 2
+pillars 159 wing_b ring_a | 2 1
+pillars 159 dart_c trap_a | 1 2
+pillars 159 ritual_b trap_b echo_a bolt_c | 1 4 2 3
+caldera 157 echo_c dart_b | 2 1
+caldera 157 bolt_b dart_b rushmine_b ring_b | 3 2 4 1
+glacier 158 dart_a guard_b | 1 2
+caldera 157 cinder_b hail_c | 1 2
+twin_bridge 160 dart_c rushmine_b | 1 2
+caldera 157 flash_c punch_c | 2 1
+pillars 159 bolt_b hail_a | 1 2
+glacier 158 rushmine_c punch_a | 1 2
+glacier 158 speed_a wing_a trap_b hail_b | 1 4 2 3
+caldera 157 speed_a ritual_c | 2 1
+glacier 158 boulder_b quill_b | 2 1
+glacier 158 bolt_c rushmine_b echo_a quill_a | 1 3 2 4
+twin_bridge 160 dart_b rushmine_a | 1 2
+glacier 158 wing_b speed_b | 1 2
+pillars 159 rushmine_b trap_b | 1 2
+glacier 158 boulder_c flash_a | 1 2
+twin_bridge 160 rushmine_c push_a | 1 2
+pillars 159 blaze_b guard_a boulder_b hail_c | 2 1 3 4
+glacier 158 flash_a hail_c speed_b dart_c | 2 4 1 3
+pillars 159 echo_b brawl_c | 1 2
+pillars 159 flash_c punch_b | 2 1
+pillars 159 guard_a cinder_b | 2 1
+twin_bridge 160 echo_a blaze_c | 2 1
+glacier 158 ritual_b trap_a | 2 1
+glacier 158 bolt_b blaze_c | 2 1
+glacier 158 quill_c hail_c | 1 2
+caldera 157 dart_c tide_a | 1 2
+pillars 159 punch_c echo_b flash_a rushmine_a | 4 2 3 1
+glacier 158 speed_c rushmine_a flash_b push_c | 2 1 4 3
+twin_bridge 160 bolt_c echo_b | 2 1
+caldera 157 rushmine_c wing_b | 1 2
+pillars 159 hail_c guard_c | 2 1
+pillars 159 push_c cinder_a bolt_a bolt_b | 1 2 4 3
+pillars 159 flash_b speed_b tide_a tide_b | 3 1 4 2
+pillars 159 bolt_c flash_b | 1 2
+pillars 159 speed_b boulder_a | 1 2
+twin_bridge 160 guard_a guard_c | 2 1
+twin_bridge 160 quill_c push_c | 2 1
+pillars 159 dart_b tide_c | 2 1
+glacier 158 push_b echo_b | 1 2
+twin_bridge 160 flash_a brawl_a tide_b wing_c | 4 3 1 2
+glacier 158 blaze_b bolt_a | 2 1
+pillars 159 hail_b push_b dart_c punch_a | 3 4 1 2
+glacier 158 punch_c cinder_a | 1 2
+pillars 159 push_c flash_a | 2 1
+glacier 158 guard_a punch_b | 1 2
+twin_bridge 160 bolt_a guard_a push_a cinder_b | 2 4 1 3
+caldera 157 brawl_a echo_c punch_c tide_a | 3 1 4 2
+pillars 159 ring_b blaze_a brawl_a punch_b | 4 3 2 1
+caldera 157 blaze_a push_b | 2 1
+glacier 158 ritual_c echo_c | 2 1
+caldera 157 rushmine_c flash_c speed_c speed_b | 2 4 1 3
+twin_bridge 160 ring_c flash_a | 1 2
+caldera 157 cinder_a blaze_c | 1 2
+caldera 157 hail_b push_c | 2 1
+caldera 157 dart_c dart_a brawl_c guard_c | 2 4 3 1
+pillars 159 trap_a cinder_b rushmine_c guard_c | 3 2 1 4
+twin_bridge 160 boulder_a punch_b | 2 1
+caldera 157 punch_b boulder_b | 2 1
+caldera 157 push_a cinder_c | 2 1
+glacier 158 dart_c rushmine_b | 2 1
+caldera 157 boulder_a guard_a bolt_c tide_c | 4 1 3 2
+pillars 159 brawl_a dart_a | 2 1
+twin_bridge 160 punch_c speed_c | 2 1
+glacier 158 brawl_a push_c | 1 2
+twin_bridge 160 hail_c ring_c echo_c flash_c | 4 3 1 2
+twin_bridge 160 cinder_c brawl_b cinder_a rushmine_a | 3 2 1 4
+twin_bridge 160 dart_a wing_c | 1 2
+glacier 158 wing_a ring_c | 2 1
+twin_bridge 160 ring_b brawl_c | 1 2
+caldera 157 ritual_a punch_a | 1 2
+glacier 158 cinder_b bolt_c | 1 2
+twin_bridge 160 quill_a tide_c | 1 2
+glacier 158 cinder_a cinder_b guard_b blaze_c | 4 3 1 2
+pillars 159 push_a wing_b quill_c speed_a | 2 3 1 4
+caldera 157 brawl_a rushmine_a | 1 2
+twin_bridge 160 dart_b quill_a ring_b wing_a | 2 4 1 3
+glacier 158 brawl_b speed_a | 2 1
+glacier 158 speed_c boulder_a | 1 2
+twin_bridge 160 cinder_b push_b | 1 2
+glacier 158 hail_a ring_c ritual_a bolt_a | 4 3 1 2
+twin_bridge 160 brawl_b guard_b | 1 2
+caldera 157 echo_a rushmine_b | 2 1
+caldera 157 push_c quill_a trap_c wing_b | 3 2 1 4
+twin_bridge 160 wing_b flash_c | 2 1
+caldera 157 punch_b boulder_c flash_a speed_a | 4 3 2 1
+twin_bridge 160 ritual_a tide_a | 2 1
+pillars 159 rushmine_b wing_a guard_b ritual_c | 3 4 1 2
+glacier 158 ritual_c brawl_b blaze_a ritual_b | 1 4 3 2
+pillars 159 quill_a brawl_b | 2 1
+glacier 162 boulder_a push_a | 1 2
+twin_bridge 164 punch_c tide_a | 1 2
+caldera 161 quill_a dart_b | 1 2
+caldera 161 wing_b guard_a | 1 2
+glacier 162 speed_c quill_a | 2 1
+caldera 161 dart_c tide_b | 2 1
+glacier 162 hail_a brawl_a push_b cinder_c | 4 3 2 1
+glacier 162 dart_b push_c | 1 2
+glacier 162 quill_c trap_b | 1 2
+twin_bridge 164 ring_b ritual_c | 1 2
+twin_bridge 164 brawl_a punch_a | 2 1
+pillars 163 guard_c ring_b | 2 1
+caldera 161 cinder_c rushmine_a | 1 2
+caldera 161 wing_c quill_b | 2 1
+pillars 163 boulder_c wing_c | 1 2
+twin_bridge 164 speed_a bolt_a quill_a hail_c | 3 1 4 2
+glacier 162 echo_a brawl_a | 2 1
+twin_bridge 164 wing_c blaze_a | 1 2
+pillars 163 dart_b cinder_a | 2 1
+glacier 162 blaze_b hail_c | 1 2
+pillars 163 ritual_b rushmine_a | 2 1
+glacier 162 push_c wing_a guard_a tide_a | 4 3 2 1
+twin_bridge 164 rushmine_c guard_b trap_b quill_c | 3 2 4 1
+twin_bridge 164 dart_a blaze_c | 1 2
+pillars 163 hail_b brawl_a | 2 1
+pillars 163 cinder_b push_a speed_c tide_b | 1 4 2 3
+glacier 162 echo_a boulder_a blaze_b ritual_a | 3 2 4 1
+twin_bridge 164 blaze_b bolt_b | 2 1
+glacier 162 ring_a ritual_a | 2 1
+glacier 162 ring_a ring_b blaze_a rushmine_a | 4 2 3 1
+pillars 163 hail_a ring_a | 2 1
+caldera 161 boulder_b trap_b | 2 1
+twin_bridge 164 echo_b wing_c boulder_b ring_a | 2 4 1 3
+twin_bridge 164 bolt_c echo_c | 2 1
+twin_bridge 164 rushmine_a echo_b | 2 1
+caldera 161 boulder_c bolt_c | 2 1
+caldera 161 ring_c echo_a rushmine_a boulder_a | 3 1 2 4
+glacier 162 quill_c flash_c echo_b brawl_b | 1 3 2 4
+twin_bridge 164 wing_a rushmine_c | 2 1
+pillars 163 quill_a punch_b trap_c echo_c | 3 2 1 4
+twin_bridge 164 dart_c quill_b echo_c punch_b | 4 2 1 3
+twin_bridge 164 trap_c boulder_c | 1 2
+twin_bridge 164 flash_b dart_c | 2 1
+glacier 162 boulder_c wing_c | 2 1
+pillars 163 flash_b guard_c ritual_b tide_a | 4 3 1 2
+twin_bridge 164 trap_c tide_b cinder_b trap_a | 3 2 4 1
+caldera 161 hail_a punch_c | 1 2
+twin_bridge 164 echo_a cinder_a | 2 1
+pillars 163 echo_c dart_a | 2 1
+twin_bridge 164 tide_c push_b | 1 2
+pillars 163 ritual_c flash_a | 1 2
+glacier 162 trap_a tide_a | 1 2
+twin_bridge 164 brawl_a ring_c dart_b punch_c | 4 2 1 3
+caldera 161 wing_b speed_c quill_b hail_c | 4 1 3 2
+twin_bridge 164 ring_c brawl_c | 1 2
+pillars 163 bolt_c tide_c | 2 1
+pillars 163 tide_a punch_b | 2 1
+twin_bridge 164 hail_c flash_a | 1 2
+caldera 161 push_b ring_c | 2 1
+glacier 162 bolt_c punch_b | 2 1
+twin_bridge 164 hail_a bolt_a | 2 1
+caldera 161 guard_b speed_b | 2 1
+pillars 163 brawl_b brawl_c | 2 1
+caldera 161 boulder_b quill_a wing_c hail_b | 4 2 1 3
+twin_bridge 164 cinder_b push_a | 1 2
+pillars 163 brawl_c brawl_b push_c wing_c | 3 4 2 1
+twin_bridge 164 boulder_b ring_a | 2 1
+glacier 162 punch_a tide_c | 2 1
+glacier 162 guard_a punch_c | 1 2
+caldera 161 brawl_c hail_b | 1 2
+pillars 163 blaze_b wing_a hail_b echo_a | 1 3 2 4
+glacier 162 push_b wing_a | 2 1
+glacier 162 guard_b echo_b | 1 2
+caldera 161 punch_a brawl_b push_c blaze_b | 3 2 1 4
+pillars 163 ring_c dart_a ritual_c hail_c | 4 3 1 2
+glacier 162 blaze_a speed_a | 2 1
+glacier 162 trap_c guard_c | 2 1
+pillars 163 echo_b bolt_b | 1 2
+caldera 161 ring_b guard_c dart_b flash_c | 4 1 3 2
+twin_bridge 164 hail_a rushmine_a punch_a hail_b | 2 3 1 4
+twin_bridge 164 ritual_b boulder_c bolt_b speed_c | 2 4 1 3
+pillars 163 ring_b bolt_c rushmine_c rushmine_b | 3 4 2 1
+caldera 161 trap_a brawl_a | 1 2
+pillars 163 ring_c flash_c | 1 2
+glacier 162 boulder_b cinder_c | 2 1
+twin_bridge 164 brawl_c ritual_a blaze_a flash_b | 4 2 1 3
+twin_bridge 164 ritual_a guard_c | 1 2
+pillars 163 tide_b guard_b | 2 1
+caldera 161 cinder_a wing_a | 2 1
+glacier 162 tide_b brawl_c | 2 1
+glacier 162 boulder_c speed_c cinder_b hail_b | 2 3 1 4
+glacier 162 echo_c ritual_c | 2 1
+caldera 161 echo_b echo_a | 1 2
+glacier 162 ritual_b ring_b | 1 2
+glacier 162 bolt_c hail_c push_a wing_b | 4 2 3 1
+caldera 161 cinder_a push_a bolt_c punch_c | 3 4 2 1
+caldera 161 ritual_c speed_b trap_a ring_a | 1 4 3 2
+pillars 163 blaze_c speed_a | 2 1
+pillars 163 wing_b trap_a blaze_c boulder_a | 3 1 4 2
+caldera 161 blaze_b tide_a | 2 1
+caldera 161 flash_b echo_c | 2 1
+twin_bridge 164 speed_c trap_b | 2 1
+pillars 163 speed_c quill_c | 2 1
+pillars 163 rushmine_a hail_a ring_a punch_a | 1 4 2 3
+pillars 163 guard_a trap_b tide_c boulder_c | 3 4 1 2
+glacier 162 rushmine_a hail_a | 2 1
+caldera 161 trap_c punch_b | 1 2
+twin_bridge 164 punch_b ritual_b | 1 2
+glacier 162 dart_a rushmine_b | 2 1
+twin_bridge 164 quill_c cinder_c | 2 1
+caldera 161 rushmine_c ritual_c | 2 1
+pillars 163 quill_b dart_c speed_a bolt_b | 2 4 3 1
+pillars 163 wing_a quill_b | 1 2
+twin_bridge 164 dart_a ring_b speed_b wing_b | 2 1 4 3
+pillars 163 rushmine_c quill_a | 1 2
+pillars 163 punch_c boulder_a | 1 2
+glacier 162 dart_a trap_a punch_b wing_c | 2 1 3 4
+pillars 163 cinder_b trap_b | 1 2
+twin_bridge 164 bolt_c flash_a cinder_c brawl_b | 4 1 3 2
+caldera 161 push_b punch_b blaze_c brawl_a | 3 4 2 1
+twin_bridge 164 quill_b speed_a | 1 2
+caldera 161 ring_b blaze_a | 2 1
+caldera 161 rushmine_b ritual_b dart_a rushmine_c | 4 1 3 2
+twin_bridge 164 brawl_b wing_b | 2 1
+twin_bridge 164 trap_a rushmine_b | 2 1
+pillars 163 blaze_a guard_a | 2 1
+glacier 162 rushmine_b tide_b flash_b ring_c | 3 1 4 2
+twin_bridge 164 quill_a boulder_a | 1 2
+caldera 161 bolt_a flash_c | 2 1
+glacier 162 flash_a flash_b | 1 2
+pillars 163 boulder_b bolt_a | 2 1
+caldera 161 tide_a trap_c dart_c echo_b | 2 1 4 3
+caldera 161 bolt_b blaze_c | 2 1
+pillars 163 trap_a ritual_a | 1 2
+glacier 162 speed_b cinder_b | 2 1
+twin_bridge 164 push_c push_b guard_a tide_a | 3 1 2 4
+glacier 162 blaze_c wing_b | 1 2
+twin_bridge 164 guard_b guard_a | 1 2
+pillars 163 boulder_b speed_b bolt_a echo_b | 2 1 4 3
+pillars 163 punch_a rushmine_b | 1 2
+pillars 163 blaze_a flash_c punch_c push_b | 1 2 4 3
+caldera 161 ritual_a wing_a flash_a brawl_c | 4 3 1 2
+twin_bridge 164 wing_a push_a blaze_c ritual_c | 3 4 2 1
+caldera 161 ritual_a hail_c | 2 1
+twin_bridge 164 speed_b tide_b | 2 1
+glacier 162 dart_c quill_b | 1 2
+pillars 163 hail_c echo_a | 2 1
+caldera 161 push_c ritual_b | 2 1
+glacier 162 hail_b cinder_a | 2 1
+twin_bridge 164 flash_c cinder_a guard_c blaze_b | 3 2 4 1
+caldera 161 speed_a push_a | 1 2
+glacier 162 flash_c rushmine_c | 2 1
+pillars 163 cinder_c push_a | 1 2
+caldera 161 cinder_b brawl_b | 1 2
+glacier 162 bolt_b ring_c | 1 2
+caldera 161 cinder_b guard_a guard_b trap_b | 3 1 4 2
+twin_bridge 164 rushmine_b tide_c echo_a boulder_a | 1 2 4 3
+caldera 161 hail_a speed_a tide_b echo_c | 3 2 1 4
+pillars 163 dart_b ritual_a quill_c brawl_a | 2 3 1 4
+glacier 162 quill_b cinder_a trap_b boulder_b | 3 2 4 1
+glacier 162 guard_c bolt_b speed_a guard_b | 3 2 1 4
+glacier 162 bolt_a brawl_b | 2 1
+pillars 163 push_b push_c | 1 2
+twin_bridge 164 push_c hail_b | 2 1
+caldera 161 dart_a rushmine_b | 2 1
+glacier 162 quill_a ritual_b brawl_c ritual_c | 4 2 3 1
+caldera 161 punch_a boulder_a | 2 1
+glacier 162 blaze_c rushmine_c tide_c speed_b | 1 3 2 4
+pillars 163 wing_b blaze_b | 1 2
+pillars 163 speed_b trap_c | 2 1
+caldera 161 tide_c boulder_c bolt_a quill_c | 2 4 1 3
+caldera 161 bolt_b blaze_a cinder_c flash_b | 3 2 1 4
+pillars 163 flash_a guard_b cinder_c cinder_a | 3 4 2 1
+caldera 161 ring_a quill_c | 2 1
+glacier 162 punch_c dart_b dart_c bolt_a | 2 4 1 3
+twin_bridge 164 dart_b flash_c | 1 2
+pillars 163 dart_c flash_b | 1 2
+caldera 161 speed_c guard_c | 2 1
+glacier 162 echo_c trap_c punch_a flash_a | 2 1 4 3
+caldera 161 flash_a tide_c | 2 1
+glacier 166 trap_a wing_b trap_b push_c | 4 3 2 1
+glacier 166 flash_c boulder_b | 2 1
+glacier 166 quill_c echo_c bolt_b rushmine_c | 3 2 4 1
+pillars 167 flash_c rushmine_c | 1 2
+pillars 167 guard_b dart_a | 1 2
+caldera 165 trap_c push_c | 2 1
+glacier 166 tide_c blaze_a hail_b cinder_b | 3 2 1 4
+pillars 167 flash_a quill_c | 2 1
+pillars 167 trap_c bolt_b | 2 1
+pillars 167 rushmine_a echo_b | 1 2
+glacier 166 dart_c brawl_b | 2 1
+twin_bridge 168 quill_b ritual_a | 1 2
+caldera 165 push_a cinder_c bolt_b ritual_c | 3 1 4 2
+twin_bridge 168 wing_c speed_b brawl_a boulder_b | 2 1 4 3
+caldera 165 flash_b speed_b quill_b brawl_a | 3 2 1 4
+twin_bridge 168 punch_c ring_c | 2 1
+caldera 165 brawl_c dart_b | 2 1
+caldera 165 ring_c quill_c | 1 2
+caldera 165 push_b punch_a | 2 1
+caldera 165 ritual_b boulder_a | 1 2
+caldera 165 cinder_b speed_b | 1 2
+glacier 166 ritual_c hail_a | 2 1
+twin_bridge 168 blaze_b echo_b ring_c wing_a | 4 2 3 1
+pillars 167 punch_c bolt_a | 1 2
+caldera 165 hail_b ring_b flash_a push_c | 4 3 2 1
+caldera 165 echo_c dart_b quill_a echo_a | 4 1 3 2
+caldera 165 rushmine_a ritual_a | 2 1
+twin_bridge 168 rushmine_a ritual_b cinder_a blaze_c | 3 1 2 4
+pillars 167 ritual_b flash_a bolt_b blaze_c | 3 1 4 2
+caldera 165 boulder_b tide_c | 1 2
+twin_bridge 168 trap_c brawl_c | 2 1
+pillars 167 brawl_a tide_b | 1 2
+pillars 167 quill_b speed_a | 1 2
+pillars 167 push_b cinder_a | 2 1
+twin_bridge 168 push_c rushmine_c | 2 1
+glacier 166 speed_a ring_a | 2 1
+glacier 166 ring_c ritual_a | 1 2
+pillars 167 wing_c quill_a | 2 1
+glacier 166 cinder_b boulder_a | 1 2
+caldera 165 ritual_b wing_a hail_a brawl_b | 2 1 4 3
+pillars 167 dart_b boulder_c | 1 2
+caldera 165 boulder_c rushmine_c trap_a punch_a | 1 2 3 4
+glacier 166 bolt_b blaze_b | 1 2
+caldera 165 guard_a bolt_b | 1 2
+twin_bridge 168 echo_c speed_b | 2 1
+pillars 167 rushmine_b speed_c | 2 1
+twin_bridge 168 rushmine_b speed_a boulder_c bolt_b | 3 2 4 1
+caldera 165 wing_c ring_a | 2 1
+twin_bridge 168 trap_b flash_b | 1 2
+glacier 166 dart_b ring_b ring_a guard_a | 4 3 2 1
+caldera 165 tide_a echo_c | 2 1
+glacier 166 quill_a ritual_b | 2 1
+caldera 165 quill_a guard_c | 2 1
+caldera 165 speed_c tide_a wing_c flash_c | 4 2 1 3
+pillars 167 hail_c speed_a wing_a flash_c | 3 4 2 1
+pillars 167 punch_b speed_b boulder_a quill_c | 1 3 4 2
+twin_bridge 168 hail_c guard_c tide_c brawl_b | 4 1 2 3
+twin_bridge 168 trap_a speed_c | 1 2
+caldera 165 hail_a cinder_a | 1 2
+caldera 165 tide_b guard_b | 1 2
+pillars 167 echo_c wing_a | 2 1
+glacier 166 speed_b hail_c | 1 2
+glacier 166 guard_a guard_b | 1 2
+twin_bridge 168 punch_b boulder_a trap_c push_b | 3 1 2 4
+caldera 165 ring_b bolt_a | 2 1
+pillars 167 cinder_b push_c | 1 2
+pillars 167 ritual_b dart_c | 1 2
+pillars 167 hail_a bolt_c | 2 1
+caldera 165 ritual_c quill_b | 1 2
+twin_bridge 168 echo_b ritual_b | 1 2
+twin_bridge 168 tide_a quill_a | 1 2
+twin_bridge 168 blaze_a speed_a | 2 1
+twin_bridge 168 rushmine_a ring_b | 1 2
+glacier 166 blaze_c quill_b | 1 2
+twin_bridge 168 hail_b boulder_a | 1 2
+glacier 166 tide_a bolt_a | 2 1
+caldera 165 speed_a blaze_b cinder_b guard_b | 1 2 4 3
+caldera 165 boulder_c speed_c | 1 2
+glacier 166 tide_b wing_c dart_a blaze_b | 2 4 3 1
+glacier 166 boulder_c speed_a quill_b rushmine_b | 2 4 3 1
+glacier 166 punch_a cinder_a | 1 2
+caldera 165 flash_c trap_b | 2 1
+pillars 167 speed_b trap_a | 2 1
+pillars 167 speed_c push_c cinder_a push_a | 3 2 1 4
+twin_bridge 168 wing_a blaze_c | 2 1
+glacier 166 echo_a echo_b guard_b hail_c | 2 3 1 4
+twin_bridge 168 trap_b rushmine_c echo_a speed_c | 1 4 2 3
+pillars 167 punch_a tide_c | 1 2
+twin_bridge 168 tide_c guard_b | 2 1
+pillars 167 tide_b echo_c bolt_a guard_a | 2 3 4 1
+twin_bridge 168 blaze_b punch_a | 2 1
+caldera 165 dart_c blaze_c bolt_a punch_b | 3 1 2 4
+glacier 166 tide_b push_c | 1 2
+twin_bridge 168 hail_a bolt_a | 1 2
+glacier 166 flash_c trap_c ring_c flash_b | 1 3 4 2
+twin_bridge 168 cinder_c quill_c | 1 2
+caldera 165 dart_a hail_c | 1 2
+pillars 167 cinder_c guard_c | 2 1
+glacier 166 dart_b push_b | 2 1
+glacier 166 ritual_a punch_a push_a bolt_c | 1 2 4 3
+caldera 165 quill_c push_b rushmine_b guard_c | 3 2 1 4
+caldera 165 trap_a echo_a | 1 2
+caldera 165 cinder_c punch_c | 2 1
+caldera 165 rushmine_c wing_b | 1 2
+twin_bridge 168 dart_b bolt_b | 1 2
+twin_bridge 168 flash_a cinder_b | 2 1
+glacier 166 rushmine_a trap_c | 2 1
+pillars 167 ritual_c trap_b | 2 1
+glacier 166 rushmine_c brawl_c | 1 2
+glacier 166 hail_b dart_a | 1 2
+glacier 166 wing_c trap_a | 1 2
+twin_bridge 168 blaze_a quill_a quill_c guard_a | 4 2 1 3
+twin_bridge 168 dart_c ritual_c | 1 2
+glacier 166 tide_a punch_b dart_c wing_a | 1 4 3 2
+twin_bridge 168 wing_b ring_a echo_c flash_b | 4 2 1 3
+pillars 167 push_a hail_b | 2 1
+caldera 165 bolt_c wing_b trap_c dart_a | 2 4 1 3
+pillars 167 echo_a boulder_a | 1 2
+twin_bridge 168 hail_b hail_a punch_c flash_a | 4 1 2 3
+caldera 165 blaze_a bolt_c | 1 2
+glacier 166 punch_b brawl_a | 2 1
+glacier 166 rushmine_b bolt_c | 1 2
+twin_bridge 168 guard_c rushmine_b | 1 2
+caldera 165 brawl_c guard_a boulder_b echo_b | 3 2 1 4
+twin_bridge 168 dart_c bolt_a quill_b tide_a | 2 3 1 4
+glacier 166 tide_c wing_a | 2 1
+twin_bridge 168 flash_c trap_a push_a push_c | 2 1 3 4
+glacier 166 trap_b guard_c | 1 2
+pillars 167 blaze_a punch_b | 2 1
+glacier 166 echo_c blaze_a | 1 2
+pillars 167 cinder_c tide_a dart_c boulder_b | 3 1 2 4
+twin_bridge 168 cinder_c dart_a bolt_c ritual_c | 2 3 4 1
+twin_bridge 168 tide_b ritual_a brawl_c cinder_b | 2 1 3 4
+glacier 166 ritual_b flash_a hail_a cinder_c | 3 4 1 2
+pillars 167 tide_a guard_a | 1 2
+pillars 167 blaze_a guard_c dart_b blaze_b | 4 3 1 2
+pillars 167 brawl_c blaze_c | 2 1
+glacier 166 echo_a boulder_c | 2 1
+pillars 167 wing_b boulder_b | 1 2
+glacier 166 push_b bolt_a boulder_a speed_c | 1 2 3 4
+caldera 165 wing_a dart_c | 1 2
+glacier 166 quill_c echo_b | 2 1
+twin_bridge 168 push_a boulder_b | 1 2
+twin_bridge 168 echo_a push_b | 2 1
+glacier 166 brawl_a brawl_c blaze_c punch_c | 2 3 1 4
+twin_bridge 168 cinder_a flash_c | 1 2
+twin_bridge 168 tide_b boulder_c | 1 2
+pillars 167 brawl_b ring_c | 2 1
+glacier 166 punch_c push_a | 2 1
+glacier 166 speed_c ring_b | 2 1
+glacier 166 quill_a cinder_a guard_c brawl_b | 3 2 1 4
+pillars 167 punch_a tide_c hail_a hail_b | 4 2 3 1
+glacier 166 ritual_c boulder_b speed_b rushmine_a | 3 4 2 1
+twin_bridge 168 dart_b guard_b ring_b punch_a | 4 3 2 1
+glacier 166 flash_b cinder_c | 2 1
+twin_bridge 168 brawl_a brawl_b | 2 1
+caldera 165 punch_c ring_c boulder_a tide_b | 1 3 4 2
+caldera 165 flash_b punch_b | 1 2
+glacier 166 flash_a wing_b | 2 1
+pillars 167 ring_b wing_c ring_a quill_b | 4 2 1 3
+caldera 165 blaze_c brawl_b | 1 2
+caldera 165 blaze_a hail_c rushmine_a trap_b | 3 4 1 2
+pillars 167 echo_b quill_a push_b guard_b | 1 3 4 2
+twin_bridge 168 bolt_c dart_a | 2 1
+pillars 167 ritual_a flash_b | 1 2
+pillars 167 cinder_b dart_a brawl_b punch_c | 4 1 3 2
+twin_bridge 168 hail_c ring_a | 2 1
+pillars 167 rushmine_c echo_a trap_c bolt_c | 2 3 1 4
+pillars 167 wing_b ritual_c flash_b brawl_a | 1 3 4 2
+pillars 167 blaze_b ring_a | 2 1
+pillars 167 rushmine_b boulder_c ritual_a ring_c | 4 1 3 2
+caldera 165 flash_a brawl_a | 1 2
+caldera 165 cinder_a ring_a tide_c ritual_a | 1 3 4 2
+twin_bridge 168 wing_b wing_c | 1 2
+caldera 165 speed_a push_a | 1 2
+twin_bridge 168 punch_b guard_a | 1 2
+caldera 165 rushmine_b hail_b | 1 2
+pillars 167 ring_b hail_c | 1 2
+pillars 167 trap_b rushmine_a brawl_c trap_a | 2 4 3 1
+caldera 165 echo_b blaze_b | 2 1
+glacier 170 quill_c rushmine_b | 2 1
+glacier 170 quill_c punch_b tide_a dart_a | 2 3 4 1
+twin_bridge 172 blaze_a ring_a | 1 2
+caldera 169 quill_b tide_a | 2 1
+twin_bridge 172 rushmine_a hail_c | 1 2
+twin_bridge 172 blaze_a flash_a quill_c quill_b | 2 1 4 3
+caldera 169 rushmine_a punch_c | 1 2
+pillars 171 cinder_a blaze_a | 1 2
+twin_bridge 172 bolt_b punch_a | 1 2
+glacier 170 guard_b push_b | 2 1
+pillars 171 rushmine_a blaze_b | 1 2
+pillars 171 cinder_b rushmine_a echo_a flash_c | 2 3 4 1
+glacier 170 quill_b punch_a | 1 2
+caldera 169 punch_b brawl_b | 1 2
+twin_bridge 172 wing_c dart_a | 1 2
+caldera 169 tide_b hail_c | 1 2
+twin_bridge 172 dart_a tide_c echo_a push_a | 4 1 3 2
+pillars 171 brawl_b echo_a | 1 2
+twin_bridge 172 punch_c hail_b | 2 1
+pillars 171 trap_b flash_c | 1 2
+caldera 169 cinder_b cinder_c | 2 1
+pillars 171 guard_c punch_b | 2 1
+glacier 170 cinder_c guard_a | 2 1
+pillars 171 trap_b trap_a cinder_c push_b | 3 4 1 2
+caldera 169 trap_a brawl_b brawl_c ritual_b | 3 4 1 2
+caldera 169 speed_c tide_c | 2 1
+glacier 170 bolt_b cinder_a wing_a echo_c | 3 2 4 1
+twin_bridge 172 hail_a ring_c | 2 1
+twin_bridge 172 brawl_a push_a | 2 1
+pillars 171 bolt_c flash_a | 1 2
+twin_bridge 172 wing_a trap_c | 2 1
+twin_bridge 172 dart_b blaze_b | 2 1
+pillars 171 push_c rushmine_b | 2 1
+twin_bridge 172 flash_a ring_b | 2 1
+caldera 169 blaze_c ritual_c | 2 1
+caldera 169 quill_a push_b | 1 2
+glacier 170 quill_b tide_b brawl_b flash_b | 4 1 3 2
+caldera 169 flash_a bolt_a | 2 1
+twin_bridge 172 ring_c boulder_c blaze_b dart_b | 1 3 4 2
+pillars 171 hail_c ritual_c ritual_a rushmine_c | 3 4 2 1
+glacier 170 dart_c push_c | 1 2
+pillars 171 dart_a ritual_b | 2 1
+twin_bridge 172 echo_b bolt_a | 1 2
+pillars 171 trap_a hail_a | 1 2
+glacier 170 ritual_c echo_a | 2 1
+glacier 170 ring_a ritual_b | 1 2
+pillars 171 dart_b speed_b guard_c speed_c | 4 3 2 1
+glacier 170 brawl_a bolt_b | 2 1
+glacier 170 wing_b trap_a ring_b tide_c | 4 1 3 2
+caldera 169 trap_c wing_b | 1 2
+glacier 170 punch_b hail_b | 1 2
+caldera 169 rushmine_c rushmine_a guard_a tide_a | 3 1 4 2
+glacier 170 ritual_a speed_a bolt_c punch_c | 4 3 2 1
+twin_bridge 172 echo_c flash_b | 1 2
+pillars 171 ring_b punch_a | 2 1
+pillars 171 guard_a flash_a boulder_a dart_c | 2 1 4 3
+caldera 169 ring_c ring_a | 2 1
+glacier 170 bolt_a boulder_a trap_c flash_c | 1 4 2 3
+pillars 171 wing_c quill_a | 2 1
+twin_bridge 172 speed_c boulder_c | 2 1
+caldera 169 trap_b rushmine_b wing_b guard_b | 1 4 3 2
+caldera 169 wing_a echo_a | 1 2
+twin_bridge 172 guard_b flash_c brawl_c echo_c | 3 2 4 1
+caldera 169 hail_a boulder_c | 2 1
+caldera 169 ring_b punch_a | 2 1
+pillars 171 quill_a blaze_c punch_b boulder_b | 2 4 3 1
+pillars 171 rushmine_c blaze_c | 1 2
+pillars 171 quill_c brawl_a | 1 2
+caldera 169 push_c cinder_a | 1 2
+glacier 170 boulder_a speed_c | 1 2
+pillars 171 guard_b tide_b echo_c brawl_c | 2 1 4 3
+caldera 169 boulder_a quill_b guard_c push_a | 4 3 2 1
+glacier 170 ritual_a speed_a | 1 2
+glacier 170 trap_c boulder_c | 1 2
+caldera 169 cinder_c tide_b tide_c boulder_b | 4 1 3 2
+twin_bridge 172 cinder_b rushmine_b brawl_b echo_b | 3 1 2 4
+caldera 169 speed_b dart_c | 2 1
+caldera 169 echo_c blaze_b | 1 2
+twin_bridge 172 speed_a rushmine_b | 2 1
+caldera 169 flash_b quill_c | 2 1
+twin_bridge 172 bolt_c cinder_a speed_b cinder_c | 3 1 4 2
+pillars 171 wing_b punch_c | 2 1
+glacier 170 rushmine_a bolt_a | 1 2
+caldera 169 bolt_a cinder_b speed_c hail_b | 4 2 1 3
+caldera 169 trap_a guard_a | 2 1
+twin_bridge 172 trap_c rushmine_a bolt_b ring_a | 1 4 2 3
+pillars 171 ring_a ritual_c | 2 1
+glacier 170 wing_a flash_c | 1 2
+caldera 169 ritual_b wing_c | 2 1
+pillars 171 push_a punch_a brawl_a wing_a | 2 4 3 1
+glacier 170 punch_c rushmine_c | 2 1
+glacier 170 wing_c dart_b quill_a blaze_a | 4 3 2 1
+pillars 171 hail_b flash_b blaze_a blaze_b | 3 2 4 1
+pillars 171 cinder_c tide_c | 2 1
+glacier 170 rushmine_c hail_c boulder_b ritual_b | 1 2 4 3
+twin_bridge 172 speed_b cinder_c | 2 1
+twin_bridge 172 wing_c punch_b punch_c wing_b | 4 1 3 2
+pillars 171 speed_a bolt_b cinder_a bolt_c | 3 1 4 2
+caldera 169 dart_a flash_c | 1 2
+pillars 171 push_b tide_a | 2 1
+caldera 169 boulder_a brawl_a | 1 2
+glacier 170 tide_b echo_c | 1 2
+caldera 169 quill_a dart_c speed_b brawl_a | 1 2 4 3
+glacier 170 tide_a flash_a | 1 2
+caldera 169 guard_b rushmine_b | 2 1
+glacier 170 tide_c flash_b | 1 2
+twin_bridge 172 punch_b boulder_a | 1 2
+caldera 169 boulder_b bolt_b | 1 2
+caldera 169 push_a bolt_c | 1 2
+glacier 170 boulder_c cinder_c dart_c cinder_b | 3 2 4 1
+twin_bridge 172 ritual_c brawl_b | 2 1
+pillars 171 guard_a dart_c | 2 1
+pillars 171 hail_c hail_b | 2 1
+pillars 171 flash_b push_a | 2 1
+twin_bridge 172 dart_c quill_c | 1 2
+pillars 171 boulder_b boulder_c | 1 2
+twin_bridge 172 tide_b hail_c push_c hail_b | 1 3 4 2
+pillars 171 tide_b bolt_b | 1 2
+twin_bridge 172 boulder_b speed_c hail_a tide_a | 4 1 3 2
+glacier 170 cinder_a wing_c | 1 2
+pillars 171 ritual_a dart_b | 1 2
+glacier 170 hail_c boulder_b | 1 2
+glacier 170 trap_b ring_c | 2 1
+pillars 171 speed_c echo_b | 1 2
+glacier 170 blaze_a blaze_b | 1 2
+twin_bridge 172 cinder_b brawl_c | 1 2
+glacier 170 bolt_c brawl_c | 2 1
+twin_bridge 172 blaze_c tide_c | 1 2
+twin_bridge 172 boulder_a trap_a punch_a push_b | 2 1 3 4
+caldera 169 cinder_a bolt_c echo_c punch_b | 2 4 1 3
+pillars 171 wing_a trap_c | 2 1
+twin_bridge 172 quill_a trap_b | 2 1
+twin_bridge 172 trap_b rushmine_c guard_a blaze_c | 3 1 2 4
+pillars 171 speed_a boulder_a | 2 1
+caldera 169 ritual_a guard_c | 1 2
+twin_bridge 172 bolt_c ritual_b | 1 2
+caldera 169 blaze_a speed_a | 2 1
+twin_bridge 172 tide_a flash_c | 1 2
+glacier 170 guard_a ring_a ring_c flash_a | 3 4 2 1
+twin_bridge 172 trap_a echo_a | 1 2
+pillars 171 speed_b brawl_c | 1 2
+pillars 171 punch_c quill_c ring_c dart_a | 1 2 4 3
+glacier 170 guard_b rushmine_b ritual_c rushmine_a | 4 3 1 2
+glacier 170 speed_c guard_c blaze_b blaze_c | 4 2 1 3
+glacier 170 brawl_c push_a brawl_a echo_a | 4 1 3 2
+pillars 171 ring_b trap_c ritual_b bolt_a | 4 2 3 1
+glacier 170 ring_b dart_b | 1 2
+glacier 170 guard_c dart_a | 2 1
+caldera 169 flash_b dart_b wing_c ritual_c | 1 4 3 2
+pillars 171 boulder_c wing_c rushmine_b ring_a | 1 2 4 3
+glacier 170 quill_a brawl_b | 2 1
+pillars 171 echo_c cinder_b | 2 1
+caldera 169 hail_b brawl_c | 2 1
+pillars 171 guard_b quill_b | 1 2
+glacier 170 wing_b echo_b | 2 1
+glacier 170 cinder_b trap_a | 1 2
+glacier 170 speed_b blaze_c | 1 2
+twin_bridge 172 guard_a rushmine_c | 2 1
+glacier 170 echo_b hail_b speed_b trap_b | 4 2 3 1
+caldera 169 ring_b echo_a ring_a echo_b | 4 2 1 3
+caldera 169 push_b wing_a punch_a ring_c | 3 4 2 1
+caldera 169 trap_b dart_b | 2 1
+twin_bridge 172 tide_b guard_c | 2 1
+twin_bridge 172 ring_b ritual_c speed_a guard_c | 1 2 3 4
+glacier 170 push_a hail_a | 1 2
+pillars 171 hail_a push_c echo_b tide_c | 3 1 4 2
+caldera 169 blaze_c trap_c punch_c ritual_a | 2 3 4 1
+glacier 170 hail_a punch_a push_b push_c | 1 2 4 3
+twin_bridge 172 quill_b guard_b | 2 1
+caldera 169 bolt_b blaze_a hail_a push_c | 3 1 4 2
+pillars 171 wing_b tide_a quill_b brawl_b | 4 2 3 1
+caldera 169 flash_a speed_a blaze_b quill_c | 1 2 3 4
+caldera 169 echo_b rushmine_c | 2 1
+twin_bridge 172 push_b wing_b | 2 1
+twin_bridge 172 flash_b wing_a ritual_b brawl_a | 3 4 2 1
+twin_bridge 172 ritual_a push_c | 1 2
+twin_bridge 172 boulder_b cinder_a | 2 1
+twin_bridge 172 ritual_a quill_a dart_c bolt_a | 3 1 2 4
+pillars 171 ring_c bolt_a | 1 2
+caldera 169 flash_c boulder_c dart_a hail_c | 2 1 4 3
+twin_bridge 176 wing_c speed_c | 2 1
+glacier 174 tide_a brawl_c | 1 2
+glacier 174 speed_b ritual_a | 2 1
+pillars 175 ritual_a boulder_b | 1 2
+pillars 175 tide_c cinder_b | 1 2
+twin_bridge 176 flash_c flash_a | 2 1
+caldera 173 brawl_b quill_b ring_a push_a | 3 4 1 2
+caldera 173 quill_c rushmine_c dart_c ring_b | 4 3 2 1
+pillars 175 quill_c rushmine_b | 2 1
+pillars 175 rushmine_c echo_b brawl_c wing_c | 3 2 1 4
+glacier 174 flash_a trap_b | 2 1
+caldera 173 push_a ring_c | 1 2
+pillars 175 hail_a trap_a | 1 2
+pillars 175 tide_b guard_c | 1 2
+pillars 175 rushmine_a boulder_c hail_b speed_a | 4 3 2 1
+pillars 175 blaze_b bolt_b | 1 2
+pillars 175 tide_b cinder_a ritual_c brawl_b | 2 3 1 4
+caldera 173 ring_a bolt_b | 1 2
+glacier 174 dart_b ritual_b | 2 1
+glacier 174 bolt_b flash_c | 1 2
+caldera 173 blaze_b bolt_a speed_a cinder_a | 4 1 2 3
+twin_bridge 176 wing_a boulder_b | 2 1
+pillars 175 trap_c quill_c blaze_c trap_a | 2 4 3 1
+twin_bridge 176 brawl_a quill_b push_b echo_b | 3 2 4 1
+glacier 174 blaze_c ring_c | 2 1
+twin_bridge 176 rushmine_b blaze_a | 2 1
+glacier 174 punch_a echo_a | 1 2
+glacier 174 wing_c rushmine_c | 2 1
+glacier 174 brawl_b bolt_a | 1 2
+caldera 173 quill_a punch_c | 2 1
+glacier 174 boulder_a guard_c | 2 1
+pillars 175 hail_c speed_a | 1 2
+twin_bridge 176 trap_b speed_a | 1 2
+twin_bridge 176 dart_b punch_c | 2 1
+glacier 174 brawl_b dart_b speed_a guard_a | 4 3 2 1
+twin_bridge 176 ritual_b dart_c | 2 1
+glacier 174 punch_c quill_a | 2 1
+pillars 175 blaze_a boulder_c | 2 1
+glacier 174 cinder_a brawl_a | 1 2
+twin_bridge 176 brawl_a boulder_a | 2 1
+twin_bridge 176 dart_a bolt_c wing_b ring_a | 4 1 2 3
+caldera 173 brawl_a hail_c boulder_a ritual_c | 3 2 4 1
+pillars 175 push_a guard_a | 1 2
+pillars 175 speed_b wing_b | 2 1
+caldera 173 brawl_c cinder_c ring_c hail_a | 2 1 3 4
+caldera 173 rushmine_b echo_b push_b trap_b | 3 2 1 4
+pillars 175 rushmine_a bolt_a | 1 2
+glacier 174 ring_a push_b | 2 1
+pillars 175 dart_b trap_c | 2 1
+twin_bridge 176 bolt_b brawl_b wing_a wing_c | 2 4 3 1
+glacier 174 punch_b quill_b | 2 1
+glacier 174 rushmine_c echo_a rushmine_b quill_c | 3 2 4 1
+caldera 173 boulder_c trap_c speed_b trap_a | 4 2 1 3
+glacier 174 push_c wing_a push_a punch_b | 3 1 4 2
+twin_bridge 176 flash_b echo_a | 2 1
+twin_bridge 176 echo_a dart_c boulder_a hail_c | 1 2 4 3
+twin_bridge 176 flash_b quill_c dart_b punch_a | 3 4 2 1
+pillars 175 echo_c punch_a | 2 1
+caldera 173 cinder_b quill_a rushmine_a wing_c | 4 3 2 1
+glacier 174 ring_c ring_a hail_b wing_c | 2 4 3 1
+glacier 174 speed_a blaze_b | 1 2
+pillars 175 ring_a brawl_c | 2 1
+glacier 174 tide_c tide_b | 1 2
+caldera 173 boulder_c brawl_b | 2 1
+caldera 173 tide_c tide_a guard_a bolt_c | 3 2 4 1
+pillars 175 ring_a rushmine_b quill_a trap_b | 2 1 4 3
+caldera 173 flash_a rushmine_b | 2 1
+pillars 175 hail_b ritual_b | 1 2
+twin_bridge 176 blaze_a quill_a rushmine_b speed_c | 4 3 1 2
+caldera 173 echo_a dart_a | 2 1
+twin_bridge 176 tide_c brawl_b | 1 2
+twin_bridge 176 blaze_c rushmine_a push_c cinder_b | 1 2 3 4
+pillars 175 speed_c punch_c | 2 1
+glacier 174 blaze_c wing_b echo_c ritual_c | 4 3 1 2
+pillars 175 wing_a push_b | 2 1
+glacier 174 punch_a tide_b punch_c brawl_a | 3 1 4 2
+glacier 174 bolt_c hail_a quill_a cinder_c | 2 1 4 3
+twin_bridge 176 hail_b ritual_a speed_a blaze_b | 4 1 2 3
+twin_bridge 176 ring_b trap_c tide_c speed_b | 4 1 2 3
+caldera 173 cinder_b quill_b | 1 2
+glacier 174 cinder_c flash_b | 1 2
+caldera 173 cinder_a rushmine_a | 1 2
+pillars 175 punch_b flash_b ring_b push_a | 2 4 3 1
+pillars 175 flash_a flash_b | 2 1
+caldera 173 brawl_c hail_a | 1 2
+glacier 174 trap_a cinder_b | 1 2
+pillars 175 bolt_c dart_c | 1 2
+pillars 175 dart_a echo_b | 2 1
+pillars 175 ring_c cinder_b flash_c guard_c | 4 1 3 2
+caldera 173 guard_c flash_c | 2 1
+twin_bridge 176 guard_b push_c | 2 1
+twin_bridge 176 guard_b brawl_c cinder_a trap_a | 3 4 1 2
+caldera 173 tide_b flash_b | 1 2
+glacier 174 dart_a wing_b | 2 1
+caldera 173 tide_a guard_a | 1 2
+caldera 173 push_c dart_c | 1 2
+caldera 173 cinder_c wing_b | 2 1
+glacier 174 boulder_b guard_b | 2 1
+caldera 173 echo_b boulder_a | 1 2
+twin_bridge 176 boulder_c quill_b | 1 2
+pillars 175 push_c boulder_a brawl_a hail_c | 1 2 4 3
+twin_bridge 176 push_a quill_a | 1 2
+caldera 173 tide_b flash_b punch_a ritual_b | 3 4 1 2
+twin_bridge 176 tide_a ring_a | 1 2
+twin_bridge 176 echo_b blaze_b | 1 2
+caldera 173 blaze_c boulder_b wing_b punch_b | 3 2 1 4
+glacier 174 trap_b push_b ritual_a boulder_a | 1 4 2 3
+twin_bridge 176 dart_a guard_c | 1 2
+glacier 174 push_a echo_c | 2 1
+twin_bridge 176 flash_a cinder_c boulder_c tide_b | 3 4 2 1
+pillars 175 bolt_b hail_a quill_b bolt_c | 1 2 3 4
+pillars 175 ritual_c blaze_c | 1 2
+glacier 174 blaze_a push_c | 2 1
+twin_bridge 176 brawl_c ring_c | 2 1
+caldera 173 hail_b echo_c guard_b dart_b | 4 1 3 2
+caldera 173 trap_a bolt_c | 1 2
+caldera 173 hail_c wing_c | 2 1
+caldera 173 blaze_c blaze_a | 2 1
+pillars 175 ring_b flash_c | 1 2
+pillars 175 tide_a punch_b | 2 1
+twin_bridge 176 rushmine_a punch_a | 1 2
+pillars 175 guard_a echo_a guard_b dart_b | 2 3 4 1
+twin_bridge 176 ritual_c cinder_b | 2 1
+glacier 174 rushmine_a echo_b | 2 1
+twin_bridge 176 wing_b rushmine_c | 2 1
+twin_bridge 176 flash_c tide_a hail_a push_a | 2 4 3 1
+pillars 175 cinder_c echo_a | 1 2
+pillars 175 quill_a boulder_a | 1 2
+caldera 173 guard_b punch_a | 2 1
+glacier 174 hail_c flash_b trap_a flash_a | 3 4 2 1
+glacier 174 rushmine_a boulder_c flash_c cinder_a | 1 4 2 3
+caldera 173 speed_a punch_b | 2 1
+caldera 173 blaze_b ritual_a | 2 1
+pillars 175 ritual_a speed_c boulder_b ritual_b | 2 1 4 3
+glacier 174 quill_b brawl_c dart_c speed_c | 3 4 2 1
+pillars 175 brawl_a ring_c | 1 2
+glacier 174 cinder_b tide_a trap_c speed_b | 3 2 1 4
+caldera 173 wing_a speed_b | 2 1
+caldera 173 speed_c trap_b | 1 2
+pillars 175 guard_b push_c | 2 1
+caldera 173 wing_a blaze_a guard_c bolt_b | 4 2 1 3
+twin_bridge 176 guard_c guard_a echo_c ring_c | 2 1 4 3
+glacier 174 speed_c trap_c | 2 1
+twin_bridge 176 hail_c speed_b | 1 2
+pillars 175 punch_c wing_b bolt_a flash_a | 4 1 2 3
+twin_bridge 176 blaze_c ritual_a | 1 2
+twin_bridge 176 cinder_a trap_c | 2 1
+caldera 173 punch_c ritual_a push_c echo_a | 4 1 3 2
+caldera 173 boulder_b quill_c | 2 1
+twin_bridge 176 echo_c cinder_c | 1 2
+twin_bridge 176 bolt_b punch_b | 1 2
+pillars 175 cinder_a rushmine_c | 1 2
+glacier 174 hail_b wing_a | 2 1
+caldera 173 dart_b ritual_b | 1 2
+glacier 174 bolt_b ring_b echo_b ritual_b | 3 1 2 4
+pillars 175 blaze_b punch_a push_b wing_a | 3 4 2 1
+caldera 173 hail_b bolt_a | 1 2
+twin_bridge 176 ring_b hail_b | 1 2
+pillars 175 wing_c brawl_b | 2 1
+twin_bridge 176 hail_a quill_c | 2 1
+glacier 174 rushmine_b bolt_c | 2 1
+twin_bridge 176 boulder_b ritual_c ritual_b rushmine_c | 3 4 1 2
+caldera 173 rushmine_c ritual_c | 2 1
+caldera 173 speed_c dart_a flash_a flash_c | 2 3 4 1
+caldera 173 ring_b tide_c | 1 2
+pillars 175 echo_c tide_a tide_c dart_c | 1 4 2 3
+glacier 174 boulder_b guard_c guard_b tide_c | 3 1 4 2
+pillars 175 quill_b trap_b | 1 2
+glacier 174 ring_b hail_a | 2 1
+glacier 174 dart_a bolt_a blaze_a blaze_b | 2 4 1 3
+pillars 175 speed_b blaze_a dart_a cinder_c | 1 3 2 4
+glacier 174 quill_c ritual_c | 1 2
+twin_bridge 176 guard_a push_b | 2 1
+glacier 174 dart_c guard_a | 1 2
+twin_bridge 176 bolt_a bolt_c | 2 1
+twin_bridge 176 trap_b bolt_a punch_c punch_b | 1 4 3 2
+caldera 173 trap_c push_b | 2 1
+twin_bridge 176 tide_b trap_a | 2 1
+caldera 173 brawl_a echo_c | 2 1
+glacier 174 boulder_c hail_c | 1 2
+caldera 177 tide_a dart_a | 1 2
+glacier 178 boulder_b cinder_a | 2 1
+twin_bridge 180 flash_a quill_b | 2 1
+pillars 179 tide_c punch_c | 1 2
+glacier 178 brawl_c guard_c | 2 1
+pillars 179 hail_c wing_c trap_c hail_b | 1 4 2 3
+caldera 177 blaze_a flash_a dart_a hail_c | 2 3 1 4
+glacier 178 rushmine_b echo_a | 1 2
+twin_bridge 180 echo_c wing_b | 2 1
+glacier 178 cinder_c guard_a | 1 2
+pillars 179 dart_a push_c | 2 1
+glacier 178 wing_b push_b | 2 1
+twin_bridge 180 bolt_c punch_a ring_a speed_b | 4 3 2 1
+glacier 178 speed_c dart_a | 2 1
+pillars 179 echo_c brawl_b | 1 2
+pillars 179 ritual_b echo_a | 1 2
+caldera 177 punch_b tide_c | 1 2
+glacier 178 ritual_b bolt_a | 1 2
+twin_bridge 180 punch_c guard_c | 2 1
+pillars 179 speed_c brawl_c | 1 2
+twin_bridge 180 wing_c brawl_a | 1 2
+glacier 178 ring_b trap_b | 1 2
+glacier 178 flash_c tide_a ritual_a speed_c | 3 2 1 4
+twin_bridge 180 ritual_c ring_a | 2 1
+pillars 179 boulder_a hail_a ring_a quill_a | 2 3 4 1
+pillars 179 cinder_a guard_c | 1 2
+pillars 179 wing_a ritual_a blaze_b flash_a | 1 3 4 2
+caldera 177 ring_c echo_a | 2 1
+twin_bridge 180 rushmine_c speed_a tide_c push_a | 4 1 3 2
+twin_bridge 180 guard_a flash_c | 1 2
+caldera 177 speed_b flash_c cinder_c tide_b | 3 1 4 2
+twin_bridge 180 ring_b bolt_a | 2 1
+caldera 177 ritual_b hail_c | 1 2
+glacier 178 blaze_b wing_a | 2 1
+caldera 177 cinder_b ritual_a | 1 2
+caldera 177 echo_c guard_a tide_a trap_b | 1 3 2 4
+pillars 179 bolt_b ritual_b guard_c speed_b | 4 3 2 1
+twin_bridge 180 trap_c ritual_b | 1 2
+glacier 178 push_b trap_a cinder_a tide_b | 4 3 2 1
+pillars 179 trap_b echo_a dart_b ring_b | 3 2 1 4
+twin_bridge 180 tide_c brawl_c | 1 2
+caldera 177 punch_a echo_b | 1 2
+caldera 177 tide_c ritual_c hail_a blaze_b | 3 1 2 4
+caldera 177 trap_a guard_b | 2 1
+glacier 178 brawl_a punch_c blaze_c hail_c | 3 1 4 2
+twin_bridge 180 blaze_c speed_c | 1 2
+glacier 178 ring_a quill_a | 2 1
+pillars 179 flash_a trap_c | 1 2
+pillars 179 boulder_a punch_a | 2 1
+pillars 179 boulder_c wing_b | 1 2
+caldera 177 wing_b brawl_a rushmine_b quill_c | 3 1 4 2
+caldera 177 echo_a ring_b speed_c ring_c | 4 1 3 2
+twin_bridge 180 cinder_a blaze_b rushmine_b bolt_a | 1 4 3 2
+twin_bridge 180 hail_c dart_c blaze_c push_c | 4 2 1 3
+caldera 177 speed_b rushmine_a | 2 1
+caldera 177 boulder_a bolt_a rushmine_c boulder_b | 3 2 1 4
+caldera 177 bolt_a punch_c | 1 2
+glacier 178 punch_c dart_c | 2 1
+twin_bridge 180 dart_b bolt_c | 1 2
+glacier 178 ritual_b boulder_a dart_c quill_b | 3 4 1 2
+pillars 179 push_a brawl_a | 2 1
+glacier 178 wing_c wing_a echo_a cinder_c | 2 4 3 1
+glacier 178 bolt_b boulder_a | 2 1
+caldera 177 flash_b trap_a push_a rushmine_a | 3 1 2 4
+caldera 177 ritual_c brawl_a | 1 2
+twin_bridge 180 echo_b boulder_c | 1 2
+pillars 179 guard_b tide_b punch_b echo_c | 2 1 4 3
+glacier 178 punch_b rushmine_a | 2 1
+pillars 179 quill_b tide_b | 2 1
+pillars 179 blaze_c hail_c | 2 1
+twin_bridge 180 dart_a speed_a | 2 1
+twin_bridge 180 flash_c ring_c trap_a echo_a | 2 4 1 3
+glacier 178 ritual_c echo_c | 2 1
+twin_bridge 180 cinder_b hail_a boulder_b speed_c | 3 1 2 4
+twin_bridge 180 tide_b bolt_b | 1 2
+glacier 178 rushmine_c dart_b | 2 1
+pillars 179 brawl_a punch_a punch_c dart_c | 3 1 4 2
+pillars 179 speed_b flash_b | 2 1
+glacier 178 quill_a ring_c trap_c speed_b | 3 1 2 4
+twin_bridge 180 boulder_b brawl_b | 1 2
+glacier 178 push_c cinder_b | 1 2
+caldera 177 hail_a speed_a | 2 1
+pillars 179 cinder_a dart_a boulder_b cinder_c | 3 4 2 1
+pillars 179 dart_c blaze_a | 1 2
+twin_bridge 180 blaze_a hail_c | 1 2
+pillars 179 tide_a ritual_a | 2 1
+pillars 179 brawl_c ritual_c brawl_b guard_a | 4 3 2 1
+glacier 178 bolt_c blaze_a | 2 1
+twin_bridge 180 ring_b tide_a echo_c punch_c | 1 3 2 4
+twin_bridge 180 flash_b rushmine_c | 2 1
+pillars 179 trap_a flash_c rushmine_a speed_a | 4 3 1 2
+glacier 178 echo_c ring_a blaze_b punch_a | 3 2 1 4
+glacier 178 blaze_a dart_b bolt_b brawl_b | 1 3 2 4
+pillars 179 cinder_c cinder_b | 2 1
+caldera 177 trap_c echo_b bolt_b blaze_c | 4 2 1 3
+pillars 179 quill_b quill_c wing_b ring_c | 3 2 4 1
+glacier 178 guard_b bolt_c flash_a flash_b | 1 3 2 4
+glacier 178 push_a tide_c | 2 1
+glacier 178 ritual_a hail_b | 1 2
+caldera 177 quill_b trap_c | 2 1
+twin_bridge 180 quill_c boulder_a blaze_a ritual_c | 1 3 4 2
+pillars 179 ring_c trap_b | 1 2
+caldera 177 cinder_a guard_c | 1 2
+caldera 177 flash_c brawl_b | 1 2
+caldera 177 boulder_c tide_b | 2 1
+pillars 179 bolt_a dart_b | 1 2
+pillars 179 bolt_c quill_a | 2 1
+caldera 177 push_b blaze_c | 2 1
+glacier 178 tide_b echo_b | 1 2
+twin_bridge 180 ritual_a rushmine_a | 2 1
+twin_bridge 180 punch_b speed_b | 1 2
+pillars 179 rushmine_a rushmine_b | 1 2
+twin_bridge 180 ritual_b dart_b guard_b wing_b | 4 2 1 3
+caldera 177 dart_b wing_a quill_b punch_c | 3 4 2 1
+glacier 178 trap_a wing_c | 2 1
+pillars 179 ring_a wing_a | 1 2
+caldera 177 punch_a brawl_b cinder_a speed_a | 1 4 2 3
+glacier 178 tide_c hail_b punch_b speed_a | 2 4 3 1
+glacier 178 rushmine_a echo_b push_c dart_a | 3 2 4 1
+caldera 177 ring_a wing_b | 1 2
+caldera 177 speed_c quill_c | 2 1
+pillars 179 push_b guard_a | 1 2
+twin_bridge 180 guard_c brawl_a quill_b cinder_c | 1 4 2 3
+pillars 179 rushmine_b boulder_c rushmine_c tide_a | 2 1 3 4
+glacier 178 hail_a ring_b cinder_b quill_c | 1 4 2 3
+twin_bridge 180 guard_b tide_a | 2 1
+twin_bridge 180 ritual_a wing_c trap_c rushmine_a | 3 4 2 1
+twin_bridge 180 flash_b boulder_c brawl_b push_b | 3 1 2 4
+glacier 178 brawl_c boulder_b rushmine_c trap_b | 4 3 2 1
+pillars 179 guard_b speed_a | 2 1
+twin_bridge 180 ring_c dart_c | 1 2
+twin_bridge 180 punch_a cinder_c | 2 1
+caldera 177 guard_c dart_c wing_c boulder_c | 2 3 4 1
+pillars 179 bolt_a push_a speed_c blaze_a | 4 2 1 3
+caldera 177 boulder_b guard_a | 2 1
+glacier 178 guard_b flash_b | 2 1
+twin_bridge 180 boulder_a cinder_b | 2 1
+caldera 177 wing_c bolt_c | 2 1
+pillars 179 flash_c wing_c | 2 1
+caldera 177 dart_c blaze_a | 1 2
+glacier 178 boulder_c trap_c | 1 2
+pillars 179 hail_a ring_b | 1 2
+glacier 178 boulder_c ritual_c rushmine_b bolt_a | 1 2 3 4
+caldera 177 echo_c wing_a | 1 2
+twin_bridge 180 dart_a wing_a trap_b tide_b | 1 4 3 2
+glacier 178 quill_c speed_a | 1 2
+caldera 177 quill_a brawl_c | 2 1
+twin_bridge 180 cinder_a trap_a | 2 1
+glacier 178 brawl_b blaze_c | 2 1
+twin_bridge 180 quill_c quill_a | 1 2
+glacier 178 guard_c guard_a push_a wing_b | 2 3 1 4
+pillars 179 trap_a boulder_b | 2 1
+pillars 179 echo_b rushmine_c | 1 2
+caldera 177 ritual_b cinder_b ritual_a quill_a | 3 4 2 1
+caldera 177 boulder_a blaze_b | 1 2
+caldera 177 bolt_c push_b hail_b ring_a | 3 4 2 1
+caldera 177 push_c guard_b punch_b brawl_c | 3 4 2 1
+caldera 177 flash_b bolt_b | 1 2
+twin_bridge 180 hail_b blaze_b | 2 1
+glacier 178 punch_a hail_c | 1 2
+twin_bridge 180 push_c push_a | 2 1
+pillars 179 push_c push_b echo_b tide_c | 4 3 2 1
+twin_bridge 180 echo_a trap_b | 2 1
+pillars 179 bolt_c blaze_c cinder_b flash_b | 4 3 1 2
+caldera 177 cinder_c hail_b | 1 2
+glacier 178 hail_a speed_b | 1 2
+pillars 179 quill_c bolt_b | 1 2
+glacier 178 flash_a quill_b | 2 1
+glacier 178 ring_c tide_a | 1 2
+pillars 179 punch_b ritual_c | 1 2
+caldera 177 flash_a rushmine_b | 2 1
+pillars 179 hail_b blaze_b | 2 1
+caldera 177 dart_b rushmine_c | 1 2
+twin_bridge 180 brawl_c quill_a hail_b bolt_b | 2 3 1 4
+caldera 177 push_a push_c | 1 2
+caldera 177 ring_b trap_b | 1 2
+twin_bridge 180 push_b hail_a | 1 2
+twin_bridge 180 wing_a rushmine_b | 2 1
+twin_bridge 180 echo_b flash_a guard_a punch_b | 3 4 2 1
+glacier 178 flash_c brawl_a | 2 1
+caldera 181 blaze_a trap_c | 1 2
+pillars 183 ritual_c blaze_c | 1 2
+glacier 182 echo_b blaze_a dart_c punch_a | 1 4 2 3
+pillars 183 speed_c push_b dart_b hail_c | 1 3 4 2
+caldera 181 bolt_a push_a | 2 1
+twin_bridge 184 quill_b bolt_c | 1 2
+twin_bridge 184 wing_c cinder_a | 1 2
+pillars 183 ritual_a trap_c | 1 2
+twin_bridge 184 flash_b push_a | 1 2
+glacier 182 trap_a ring_a | 1 2
+caldera 181 guard_a rushmine_b | 1 2
+twin_bridge 184 hail_c trap_a | 2 1
+caldera 181 brawl_a brawl_b wing_b blaze_b | 1 3 2 4
+pillars 183 guard_a cinder_b | 2 1
+caldera 181 blaze_c brawl_c | 2 1
+caldera 181 push_b cinder_b dart_b echo_c | 2 4 3 1
+twin_bridge 184 trap_c echo_c | 2 1
+twin_bridge 184 quill_c brawl_c | 2 1
+pillars 183 hail_a ritual_b | 2 1
+twin_bridge 184 blaze_a punch_c | 1 2
+glacier 182 flash_b hail_b | 2 1
+pillars 183 punch_b blaze_c blaze_a flash_a | 1 2 4 3
+caldera 181 speed_b ritual_a wing_c blaze_c | 4 2 3 1
+twin_bridge 184 cinder_c brawl_b | 1 2
+glacier 182 guard_a trap_b guard_c cinder_a | 2 4 1 3
+glacier 182 rushmine_c hail_c flash_c flash_a | 2 1 4 3
+glacier 182 boulder_a boulder_b speed_b guard_b | 1 4 2 3
+twin_bridge 184 wing_a quill_a push_a echo_a | 3 2 4 1
+pillars 183 tide_a trap_a bolt_b speed_b | 2 3 1 4
+glacier 182 ritual_a ring_c | 2 1
+glacier 182 bolt_b boulder_c | 2 1
+twin_bridge 184 echo_b bolt_a | 1 2
+pillars 183 trap_b ritual_b punch_c wing_b | 4 2 3 1
+glacier 182 trap_b brawl_c | 2 1
+pillars 183 blaze_a quill_a | 2 1
+caldera 181 trap_a cinder_c | 1 2
+caldera 181 wing_c boulder_c | 1 2
+caldera 181 push_c cinder_a ritual_c trap_c | 3 4 2 1
+twin_bridge 184 guard_b ring_a guard_a blaze_a | 3 4 1 2
+twin_bridge 184 dart_c dart_b tide_b brawl_a | 2 1 3 4
+pillars 183 speed_a quill_c | 2 1
+glacier 182 wing_c ring_b | 2 1
+twin_bridge 184 rushmine_a brawl_a | 1 2
+pillars 183 hail_b flash_c | 1 2
+caldera 181 push_b tide_a | 2 1
+caldera 181 guard_b bolt_c | 2 1
+glacier 182 hail_c guard_b | 2 1
+glacier 182 brawl_b quill_c rushmine_b trap_c | 3 2 4 1
+glacier 182 brawl_a cinder_c | 1 2
+glacier 182 rushmine_c guard_a | 1 2
+caldera 181 dart_a guard_c | 2 1
+twin_bridge 184 dart_b guard_b | 1 2
+caldera 181 flash_b flash_a | 1 2
+pillars 183 wing_c cinder_c push_a cinder_b | 3 1 4 2
+pillars 183 bolt_c ring_a | 2 1
+pillars 183 echo_c trap_a | 1 2
+twin_bridge 184 hail_a ring_a | 1 2
+glacier 182 echo_a guard_c | 1 2
+twin_bridge 184 dart_c boulder_a | 1 2
+caldera 181 boulder_b quill_b echo_a blaze_a | 2 4 3 1
+caldera 181 quill_c brawl_a | 1 2
+glacier 182 push_b rushmine_a | 1 2
+pillars 183 dart_b guard_b | 1 2
+pillars 183 brawl_b boulder_c wing_a flash_c | 4 2 1 2
+glacier 182 brawl_b quill_b | 1 2
+caldera 181 bolt_b tide_b | 2 1
+pillars 183 boulder_b echo_b | 1 2
+glacier 182 ritual_c wing_a punch_c tide_b | 2 1 4 3
+caldera 181 hail_c quill_a hail_b speed_a | 1 3 4 2
+pillars 183 speed_b guard_c | 2 1
+pillars 183 tide_b ring_b guard_a dart_c | 1 3 2 4
+glacier 182 speed_c rushmine_a ring_b push_a | 2 3 4 1
+twin_bridge 184 blaze_b ritual_b | 1 2
+glacier 182 ritual_c flash_c | 1 2
+twin_bridge 184 trap_b cinder_b | 1 2
+pillars 183 bolt_b punch_b | 2 1
+pillars 183 trap_b tide_b | 2 1
+glacier 182 blaze_b push_c | 2 1
+glacier 182 echo_b punch_c | 1 2
+pillars 183 cinder_a wing_c | 1 2
+caldera 181 speed_c blaze_b | 1 2
+twin_bridge 184 rushmine_b speed_b | 1 2
+glacier 182 tide_c tide_a | 2 1
+glacier 182 blaze_a quill_c | 1 2
+glacier 182 bolt_c cinder_c echo_a speed_a | 1 4 2 3
+twin_bridge 184 ritual_b quill_b cinder_a boulder_b | 2 3 1 4
+glacier 182 cinder_a bolt_c | 1 2
+pillars 183 rushmine_c flash_b hail_b brawl_c | 3 4 2 1
+pillars 183 dart_a tide_a | 2 1
+glacier 182 blaze_c speed_a | 2 1
+twin_bridge 184 guard_a push_b | 2 1
+glacier 182 boulder_b tide_b | 1 2
+pillars 183 echo_a ring_c dart_a blaze_b | 1 3 4 2
+caldera 181 rushmine_a dart_b | 1 2
+twin_bridge 184 blaze_b rushmine_c punch_b boulder_a | 2 1 3 4
+pillars 183 cinder_c punch_c | 1 2
+caldera 181 dart_c echo_a | 1 2
+caldera 181 punch_b dart_a boulder_c rushmine_c | 4 1 3 2
+twin_bridge 184 tide_b boulder_c | 1 2
+caldera 181 ring_b ring_a wing_a ring_c | 3 2 4 1
+pillars 183 wing_b rushmine_a | 1 2
+caldera 181 ring_a hail_c | 1 2
+twin_bridge 184 push_c ring_c flash_c quill_c | 1 3 4 2
+caldera 181 cinder_a brawl_b | 1 2
+pillars 183 punch_a push_a | 2 1
+twin_bridge 184 brawl_b speed_c echo_c speed_a | 3 1 2 4
+caldera 181 cinder_b flash_c | 1 2
+pillars 183 flash_a push_b | 2 1
+pillars 183 ritual_c echo_b brawl_a echo_c | 1 4 3 2
+caldera 181 tide_c ring_c | 1 2
+twin_bridge 184 blaze_c flash_c | 1 2
+glacier 182 bolt_a punch_a | 1 2
+caldera 181 speed_b punch_c | 2 1
+pillars 183 rushmine_b tide_c speed_a boulder_a | 1 3 4 2
+glacier 182 wing_b boulder_a | 1 2
+glacier 182 wing_b dart_a tide_a bolt_a | 4 2 1 3
+twin_bridge 184 hail_b guard_c | 1 2
+caldera 181 ritual_b punch_c tide_a flash_b | 1 2 3 4
+pillars 183 flash_b bolt_a | 1 2
+caldera 181 punch_a punch_b | 1 2
+twin_bridge 184 ring_b rushmine_b punch_a blaze_c | 1 2 3 4
+twin_bridge 184 tide_c punch_b | 2 1
+glacier 182 boulder_c blaze_b wing_c push_c | 4 3 1 2
+glacier 182 cinder_b quill_a | 1 2
+caldera 181 bolt_a tide_c tide_b brawl_c | 2 4 3 1
+pillars 183 speed_c dart_c | 1 2
+caldera 181 ring_b wing_b | 1 2
+twin_bridge 184 bolt_c trap_b rushmine_a hail_b | 2 1 3 4
+glacier 182 rushmine_b hail_a | 1 2
+caldera 181 boulder_b echo_c | 2 1
+twin_bridge 184 rushmine_c ritual_a | 2 1
+twin_bridge 184 wing_a speed_a | 1 2
+twin_bridge 184 guard_c dart_a hail_c cinder_b | 1 4 3 2
+pillars 183 ring_a cinder_a guard_b punch_a | 2 1 4 3
+pillars 183 brawl_c ring_c | 2 1
+caldera 181 trap_b hail_a | 2 1
+glacier 182 dart_c wing_a | 2 1
+glacier 182 ritual_b push_a | 2 1
+caldera 181 rushmine_c ritual_b | 2 1
+pillars 183 brawl_b push_c | 2 1
+twin_bridge 184 ring_b bolt_b | 2 1
+glacier 182 punch_b dart_b | 2 1
+twin_bridge 184 speed_b hail_a ritual_a brawl_c | 1 2 4 3
+twin_bridge 184 ring_c push_c | 1 2
+pillars 183 boulder_c ring_b | 2 1
+glacier 182 ring_c push_b dart_b hail_a | 2 4 3 1
+pillars 183 rushmine_b quill_b | 1 2
+twin_bridge 184 tide_a quill_a | 1 2
+glacier 182 quill_a ritual_a cinder_b brawl_a | 1 3 4 2
+twin_bridge 184 punch_a flash_a | 1 2
+glacier 182 speed_b speed_c | 1 2
+caldera 181 push_c speed_a | 2 1
+caldera 181 speed_c guard_b cinder_c echo_b | 1 3 4 2
+glacier 182 ring_a brawl_c tide_c quill_b | 1 4 2 3
+twin_bridge 184 echo_a ritual_c | 1 1
+twin_bridge 184 push_b trap_c ritual_c punch_c | 3 4 1 2
+caldera 181 wing_a quill_b | 2 1
+pillars 183 ritual_a guard_c quill_a boulder_b | 3 2 1 4
+caldera 181 rushmine_a hail_a guard_c trap_a | 3 4 1 2
+glacier 182 trap_a ritual_b blaze_c echo_c | 3 1 2 4
+twin_bridge 184 speed_c wing_b | 1 2
+caldera 181 echo_b hail_b | 2 1
+glacier 182 flash_b punch_b hail_b bolt_b | 3 1 4 2
+pillars 183 wing_a boulder_a | 2 1
+twin_bridge 184 wing_c wing_b flash_b flash_a | 1 2 3 4
+caldera 181 punch_a bolt_b trap_b boulder_a | 1 2 4 3
+pillars 183 hail_a rushmine_a quill_b trap_c | 1 3 4 2
+pillars 183 push_c bolt_c quill_c bolt_a | 1 3 4 2
+glacier 182 dart_a echo_c | 2 1
+pillars 183 blaze_b rushmine_c | 2 1
+pillars 183 tide_c brawl_a | 1 2
+twin_bridge 184 dart_a boulder_b | 1 2
+caldera 181 quill_a ritual_a | 2 1
+twin_bridge 184 bolt_a cinder_c bolt_b tide_c | 1 2 3 4
+caldera 181 guard_a rushmine_b flash_a quill_c | 2 4 1 3
+caldera 181 dart_c bolt_c push_a flash_c | 1 2 4 3
+twin_bridge 184 trap_a echo_b tide_a boulder_c | 1 2 4 3
+pillars 183 hail_c echo_a | 2 1
+glacier 182 flash_a trap_c | 2 1
+caldera 181 boulder_a ritual_c | 2 1

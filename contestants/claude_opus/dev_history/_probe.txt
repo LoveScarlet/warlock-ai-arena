@@ -1,0 +1,4 @@
+01:43:20
+True
+<HOME>\AppData\Local\Programs\Python\Python313\python.exe
+8

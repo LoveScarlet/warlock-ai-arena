@@ -1,0 +1,4 @@
+sweep B seeds=1-20 start 02:06:17
+ws         SK_C=WIND_STEP                           total 113/320 = 0.353 | fm 56/160 [caldera=19/40; glacier=17/40; pillars=11/40; twin_bridge=9/40] sb 57/160 [caldera=12/40; glacier=18/40; pillars=7/40; twin_bridge=20/40]  (02:10:19)
+wsmet      SK_B=METEOR,SK_C=WIND_STEP               total 105/320 = 0.328 | fm 63/160 [caldera=23/40; glacier=22/40; pillars=10/40; twin_bridge=8/40] sb 42/160 [caldera=13/40; glacier=17/40; pillars=4/40; twin_bridge=8/40]  (02:14:04)
+done 02:14:04

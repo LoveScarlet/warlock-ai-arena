@@ -1,0 +1,26 @@
+compile rc=0
+
+== duel vs fm
+errors=0
+TOTAL build\v7pref.exe: wins 20/48 = 0.42  avg_rank 1.58
+TOTAL fm: wins 28/48 = 0.58  avg_rank 1.42
+  caldera      build\v7pref.exe: 3/12
+  caldera      fm: 9/12
+  glacier      build\v7pref.exe: 12/12
+  glacier      fm: 0/12
+  pillars      build\v7pref.exe: 1/12
+  pillars      fm: 11/12
+  twin_bridge  build\v7pref.exe: 4/12
+  twin_bridge  fm: 8/12
+== duel vs sb
+errors=0
+TOTAL build\v7pref.exe: wins 19/48 = 0.40  avg_rank 1.60
+TOTAL sb: wins 29/48 = 0.60  avg_rank 1.40
+  caldera      build\v7pref.exe: 4/12
+  caldera      sb: 8/12
+  glacier      build\v7pref.exe: 9/12
+  glacier      sb: 3/12
+  pillars      build\v7pref.exe: 1/12
+  pillars      sb: 11/12
+  twin_bridge  build\v7pref.exe: 5/12
+  twin_bridge  sb: 7/12

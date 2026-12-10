@@ -1,0 +1,11 @@
+WARLOCK_MAP 1
+name syn_archipelago
+bounds 36
+# 5 disconnected/tightly separated islands requiring smart edge play or blink/bridge crossing
+island  0.0  0.0 5.0
+island -7.8  0.0 4.0
+island  7.8  0.0 4.0
+island  0.0  7.8 4.0
+island  0.0 -7.8 4.0
+bridge 4.0 1.2 600
+ice 0.0 0.0 2.5

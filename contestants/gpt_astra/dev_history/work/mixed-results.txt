@@ -1,0 +1,1728 @@
+maps/caldera 753 trap_a x10_press | 1 2
+maps/twin_bridge 752 echo_c guard_c quill_c x10_press | 4 2 3 1
+work/terrains/spiral 755 x9_wide boulder_c echo_b quill_b | 1 3 2 4
+maps/caldera 752 x8_bait trap_b ritual_c guard_a | 3 4 2 1
+work/terrains/offset 754 flash_b rushmine_c x9_bait guard_c | 1 3 2 4
+maps/glacier 751 x10_space trap_c | 2 1
+maps/glacier 756 punch_a x8_bait boulder_a dart_b | 2 4 3 1
+maps/caldera 756 x10_bait echo_b dart_a guard_a | 2 4 1 3
+maps/pillars 754 x8_tight wing_b | 1 2
+maps/pillars 754 x10_tight wing_b | 2 1
+maps/caldera 755 dart_c x8_wide | 2 1
+work/terrains/spiral 751 x9_tight dart_b guard_b wing_b | 4 1 2 3
+maps/glacier 751 x9_space trap_c | 2 1
+maps/twin_bridge 753 x8_press punch_b dart_c rushmine_a | 4 2 3 1
+maps/pillars 752 rushmine_c wing_c x9_press quill_b | 2 4 3 1
+maps/pillars 751 punch_c x8_tight | 2 1
+maps/glacier 755 x9_space ritual_b | 1 2
+maps/pillars 756 x8_space ritual_a | 1 2
+work/terrains/offset 756 x10_wide guard_c | 1 2
+maps/caldera 758 x8_press guard_b | 2 1
+maps/pillars 755 rushmine_a x9_space dart_b boulder_c | 2 4 3 1
+work/terrains/offset 756 x8_bait guard_c | 1 2
+work/terrains/offset 752 x8_space echo_c guard_b trap_b | 4 3 2 1
+maps/glacier 754 dart_b punch_b tide_b x10_wide | 2 4 1 3
+work/terrains/spiral 758 trap_a x9_press | 2 1
+maps/caldera 754 boulder_b rushmine_a x10_space quill_a | 4 2 1 3
+work/terrains/spiral 753 dart_a flash_b x10_wide tide_a | 1 3 4 2
+maps/twin_bridge 755 echo_a ritual_c x9_space tide_b | 3 2 4 1
+maps/caldera 758 punch_c trap_a x9_tight wing_c | 2 1 4 3
+work/terrains/spiral 758 punch_c rushmine_b quill_a x9_base | 2 1 3 4
+maps/caldera 752 x8_press trap_b ritual_c guard_a | 2 4 1 3
+maps/glacier 752 flash_a x10_wide | 2 1
+maps/twin_bridge 752 trap_a x8_space | 1 2
+work/terrains/offset 751 rushmine_a x9_base | 2 1
+work/terrains/spiral 756 wing_a x9_tight | 2 1
+work/terrains/spiral 755 x10_tight boulder_c echo_b quill_b | 4 1 3 2
+maps/caldera 753 trap_a x8_tight | 1 2
+maps/twin_bridge 756 flash_c guard_a punch_b x9_bait | 2 3 4 1
+maps/twin_bridge 758 echo_c x10_base ritual_b flash_b | 1 3 4 2
+maps/glacier 757 x9_wide dart_a | 2 1
+work/terrains/spiral 752 rushmine_a x8_wide wing_b trap_b | 3 2 4 1
+work/terrains/spiral 754 echo_a x10_tight | 2 1
+work/terrains/offset 752 x8_press punch_c | 2 1
+work/terrains/spiral 755 x9_bait quill_c | 1 2
+maps/pillars 756 wing_b boulder_a x9_space ritual_b | 3 4 2 1
+maps/pillars 754 x8_bait ritual_c guard_b wing_a | 2 3 4 1
+maps/twin_bridge 757 x8_base quill_b | 1 2
+maps/pillars 758 x9_bait quill_a tide_c flash_c | 1 4 2 3
+maps/pillars 755 rushmine_a x10_wide dart_b boulder_c | 4 1 3 2
+maps/caldera 758 punch_c trap_a x9_press wing_c | 4 2 1 3
+maps/pillars 752 rushmine_c wing_c x8_bait quill_b | 1 4 3 2
+maps/pillars 756 wing_b boulder_a x8_tight ritual_b | 1 4 3 2
+work/terrains/spiral 756 wing_a x10_space | 2 1
+maps/caldera 754 x10_space ritual_a | 1 2
+maps/glacier 752 flash_a x9_tight | 2 1
+work/terrains/offset 753 guard_c x8_space flash_a ritual_a | 2 4 3 1
+maps/pillars 756 wing_b boulder_a x10_press ritual_b | 4 2 3 1
+maps/glacier 755 x9_bait boulder_a ritual_a echo_b | 2 3 1 4
+maps/caldera 756 x10_space echo_b dart_a guard_a | 1 4 2 3
+maps/pillars 752 rushmine_c wing_c x10_wide quill_b | 4 1 2 3
+maps/twin_bridge 757 x8_wide quill_b | 1 2
+maps/pillars 757 rushmine_a tide_a wing_a x10_wide | 4 1 3 2
+maps/twin_bridge 758 echo_c x9_wide ritual_b flash_b | 3 4 1 2
+maps/pillars 758 x8_space quill_a tide_c flash_c | 1 3 2 4
+maps/glacier 757 wing_c trap_a x9_tight tide_b | 3 1 4 2
+work/terrains/offset 758 x9_base ritual_c | 1 2
+maps/pillars 757 dart_b x9_tight | 1 2
+maps/pillars 752 rushmine_c wing_c x9_wide quill_b | 3 4 1 2
+maps/pillars 753 rushmine_a x8_bait | 1 2
+work/terrains/offset 754 flash_b rushmine_c x8_bait guard_c | 1 3 2 4
+maps/pillars 754 x10_wide wing_b | 1 2
+maps/pillars 753 guard_c ritual_c wing_a x10_bait | 2 3 4 1
+work/terrains/offset 757 guard_a x8_press boulder_b tide_c | 2 1 4 3
+maps/glacier 757 wing_c trap_a x9_base tide_b | 4 1 3 2
+maps/caldera 757 boulder_a x8_tight guard_a quill_c | 3 2 1 4
+maps/twin_bridge 755 echo_a ritual_c x9_tight tide_b | 2 3 1 4
+maps/twin_bridge 751 trap_b rushmine_b x8_bait quill_b | 2 1 3 4
+maps/caldera 751 trap_b x10_tight | 1 2
+work/terrains/spiral 757 ritual_a quill_b x10_space punch_a | 1 4 3 2
+maps/caldera 756 x9_base echo_b dart_a guard_a | 2 3 1 4
+work/terrains/offset 757 guard_a x8_wide boulder_b tide_c | 1 2 4 3
+maps/pillars 757 dart_b x8_bait | 2 1
+work/terrains/offset 753 guard_c x10_base flash_a ritual_a | 3 1 2 4
+work/terrains/spiral 754 guard_a dart_a boulder_c x9_tight | 3 2 4 1
+maps/caldera 755 dart_c x9_base | 1 2
+maps/caldera 753 dart_b x10_base tide_a ritual_a | 3 2 1 4
+maps/caldera 752 x9_tight quill_a | 2 1
+maps/caldera 757 boulder_a x9_press guard_a quill_c | 3 4 1 2
+work/terrains/offset 758 x9_bait ritual_c | 1 2
+work/terrains/offset 751 rushmine_a x8_base | 2 1
+maps/glacier 751 x9_wide rushmine_b boulder_a flash_a | 1 4 3 2
+work/terrains/spiral 757 ritual_a quill_b x10_wide punch_a | 2 1 3 4
+maps/caldera 756 x9_wide echo_b dart_a guard_a | 3 4 1 2
+maps/pillars 758 x10_bait boulder_c | 1 2
+maps/caldera 754 boulder_b rushmine_a x9_base quill_a | 2 4 1 3
+work/terrains/offset 754 x9_bait quill_b | 1 2
+work/terrains/spiral 752 tide_b x9_space | 2 1
+work/terrains/offset 754 x8_space quill_b | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x9_wide | 2 1 4 3
+work/terrains/offset 755 boulder_c wing_c echo_a x10_press | 2 4 3 1
+maps/pillars 755 rushmine_a x8_bait | 1 2
+maps/pillars 755 rushmine_a x10_press dart_b boulder_c | 4 2 1 3
+maps/glacier 755 x10_wide ritual_b | 2 1
+maps/twin_bridge 757 x10_base quill_b | 1 2
+maps/pillars 751 dart_c x9_tight trap_c tide_a | 3 1 4 2
+work/terrains/offset 757 guard_a x9_base boulder_b tide_c | 3 2 4 1
+maps/caldera 754 x9_wide ritual_a | 1 2
+maps/twin_bridge 757 x9_space quill_b | 1 2
+maps/pillars 756 wing_b boulder_a x10_space ritual_b | 4 3 1 2
+maps/twin_bridge 755 x10_press guard_c | 1 2
+work/terrains/spiral 753 x8_space echo_a | 2 1
+maps/twin_bridge 752 echo_c guard_c quill_c x10_space | 1 4 2 3
+maps/twin_bridge 758 guard_a x9_press | 2 1
+maps/twin_bridge 751 trap_b rushmine_b x10_base quill_b | 3 4 1 2
+maps/caldera 751 punch_c dart_a quill_a x10_space | 1 2 4 3
+maps/pillars 758 x8_press quill_a tide_c flash_c | 2 3 4 1
+maps/twin_bridge 758 guard_a x8_space | 2 1
+maps/glacier 757 x10_wide dart_a | 1 2
+maps/twin_bridge 753 x8_base ritual_c | 1 2
+work/terrains/offset 757 trap_b x9_wide | 1 2
+maps/glacier 757 wing_c trap_a x8_bait tide_b | 3 4 1 2
+maps/caldera 758 x8_base guard_b | 1 2
+work/terrains/offset 755 guard_b x8_tight | 1 2
+maps/twin_bridge 753 x10_base punch_b dart_c rushmine_a | 2 4 3 1
+maps/glacier 757 wing_c trap_a x10_press tide_b | 4 1 3 2
+maps/pillars 753 rushmine_a x10_space | 2 1
+maps/glacier 754 dart_b punch_b tide_b x9_wide | 2 4 1 3
+maps/caldera 755 boulder_c quill_b dart_a x8_press | 3 4 2 1
+work/terrains/spiral 752 rushmine_a x8_press wing_b trap_b | 2 3 4 1
+maps/glacier 754 quill_a x8_press | 2 1
+maps/pillars 754 x10_space wing_b | 2 1
+work/terrains/offset 757 guard_a x9_wide boulder_b tide_c | 3 2 4 1
+work/terrains/offset 754 flash_b rushmine_c x8_base guard_c | 4 1 3 2
+work/terrains/spiral 756 wing_a x10_base | 2 1
+work/terrains/offset 755 boulder_c wing_c echo_a x8_wide | 3 4 2 1
+work/terrains/spiral 756 wing_a x9_bait | 2 1
+work/terrains/offset 754 flash_b rushmine_c x9_base guard_c | 4 1 2 3
+maps/pillars 751 punch_c x10_base | 2 1
+work/terrains/spiral 751 x10_base dart_b guard_b wing_b | 2 1 3 4
+maps/pillars 754 x9_press ritual_c guard_b wing_a | 4 2 3 1
+maps/twin_bridge 755 echo_a ritual_c x10_wide tide_b | 4 2 3 1
+maps/glacier 754 quill_a x8_wide | 1 2
+maps/glacier 754 quill_a x9_wide | 1 2
+maps/pillars 758 x9_tight boulder_c | 1 2
+maps/glacier 752 punch_a x10_tight quill_c guard_a | 3 2 1 4
+maps/glacier 758 boulder_c x10_space | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x9_bait | 1 3 4 2
+work/terrains/spiral 757 x9_wide echo_b | 1 2
+work/terrains/offset 751 rushmine_a x9_wide | 2 1
+work/terrains/offset 754 x8_tight quill_b | 1 2
+work/terrains/spiral 755 x9_space quill_c | 1 2
+maps/twin_bridge 751 x8_tight flash_c | 1 2
+maps/twin_bridge 752 trap_a x10_wide | 2 1
+maps/pillars 758 x8_tight boulder_c | 2 1
+work/terrains/offset 758 dart_a ritual_a x8_bait rushmine_c | 1 2 3 4
+maps/pillars 755 rushmine_a x10_base dart_b boulder_c | 4 3 2 1
+work/terrains/offset 755 boulder_c wing_c echo_a x8_bait | 4 3 1 2
+maps/glacier 754 dart_b punch_b tide_b x8_bait | 4 2 1 3
+maps/pillars 755 rushmine_a x9_bait dart_b boulder_c | 3 4 2 1
+maps/pillars 751 punch_c x9_space | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x9_bait | 3 4 1 2
+maps/pillars 758 x8_press boulder_c | 1 2
+maps/pillars 752 x8_tight boulder_c | 1 2
+maps/caldera 751 trap_b x9_tight | 2 1
+maps/glacier 752 flash_a x9_press | 2 1
+maps/caldera 757 boulder_a x10_press guard_a quill_c | 2 3 1 4
+maps/twin_bridge 755 echo_a ritual_c x8_bait tide_b | 3 2 4 1
+maps/pillars 756 x10_space ritual_a | 2 1
+maps/glacier 757 x10_bait dart_a | 1 2
+maps/twin_bridge 757 x8_space quill_b | 1 2
+maps/pillars 753 rushmine_a x10_tight | 1 2
+maps/glacier 751 x10_press trap_c | 2 1
+maps/glacier 753 x10_bait dart_b | 1 2
+work/terrains/offset 756 x10_base tide_a punch_c quill_a | 2 1 3 4
+maps/pillars 758 x10_tight boulder_c | 2 1
+maps/twin_bridge 755 x10_base guard_c | 1 2
+maps/glacier 753 x9_wide dart_b | 1 2
+maps/glacier 753 x10_tight dart_b | 1 2
+maps/caldera 753 trap_a x8_wide | 1 2
+work/terrains/spiral 755 x8_bait boulder_c echo_b quill_b | 1 4 3 2
+maps/twin_bridge 752 echo_c guard_c quill_c x9_press | 1 3 4 2
+work/terrains/offset 756 x9_press tide_a punch_c quill_a | 4 3 1 2
+work/terrains/spiral 754 echo_a x9_wide | 2 1
+maps/glacier 758 ritual_a boulder_c tide_c x9_base | 2 1 4 3
+maps/twin_bridge 756 guard_b x9_bait | 2 1
+work/terrains/offset 753 guard_c x10_space flash_a ritual_a | 2 1 4 3
+work/terrains/spiral 758 trap_a x10_press | 2 1
+maps/glacier 756 rushmine_a x8_press | 1 2
+work/terrains/spiral 751 x8_bait quill_a | 1 2
+maps/twin_bridge 751 x10_space flash_c | 1 2
+maps/twin_bridge 754 dart_b x10_wide | 2 1
+work/terrains/offset 754 x10_base quill_b | 1 2
+maps/twin_bridge 754 dart_b x10_bait | 2 1
+work/terrains/offset 753 guard_c x9_bait flash_a ritual_a | 4 3 2 1
+maps/pillars 758 x10_bait quill_a tide_c flash_c | 1 4 3 2
+work/terrains/spiral 752 tide_b x8_base | 1 2
+work/terrains/spiral 753 dart_a flash_b x9_base tide_a | 1 4 2 3
+maps/pillars 757 rushmine_a tide_a wing_a x8_press | 1 2 3 4
+work/terrains/spiral 751 x9_bait dart_b guard_b wing_b | 2 3 1 4
+maps/pillars 751 dart_c x8_tight trap_c tide_a | 1 3 2 4
+maps/glacier 756 punch_a x8_wide boulder_a dart_b | 1 3 4 2
+maps/twin_bridge 753 x10_space ritual_c | 1 2
+work/terrains/spiral 751 x10_wide quill_a | 1 2
+maps/caldera 755 dart_c x8_tight | 1 2
+work/terrains/spiral 752 tide_b x10_tight | 2 1
+maps/caldera 752 x10_wide quill_a | 1 2
+maps/pillars 751 punch_c x8_base | 1 2
+maps/caldera 755 dart_c x10_space | 1 2
+maps/pillars 758 x10_space quill_a tide_c flash_c | 3 4 2 1
+maps/twin_bridge 755 x9_bait guard_c | 1 2
+maps/caldera 757 guard_c x9_base | 1 2
+maps/twin_bridge 757 x10_base ritual_b guard_c echo_a | 4 3 1 2
+maps/twin_bridge 756 guard_b x9_wide | 2 1
+maps/twin_bridge 758 echo_c x10_press ritual_b flash_b | 1 2 4 3
+maps/twin_bridge 756 guard_b x9_tight | 1 2
+maps/caldera 756 x8_space echo_b dart_a guard_a | 2 1 4 3
+work/terrains/spiral 756 echo_c x8_wide flash_a trap_a | 3 4 2 1
+work/terrains/spiral 754 echo_a x8_space | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x10_space | 2 4 1 3
+work/terrains/offset 754 flash_b rushmine_c x8_press guard_c | 4 3 1 2
+maps/glacier 754 quill_a x9_base | 2 1
+maps/twin_bridge 753 x8_space punch_b dart_c rushmine_a | 4 3 2 1
+maps/glacier 754 quill_a x10_press | 1 2
+work/terrains/offset 757 guard_a x10_press boulder_b tide_c | 2 3 4 1
+maps/twin_bridge 757 x9_base ritual_b guard_c echo_a | 1 2 4 3
+maps/glacier 754 quill_a x8_space | 1 2
+maps/glacier 756 punch_a x8_base boulder_a dart_b | 1 3 4 2
+work/terrains/offset 752 x9_tight punch_c | 1 2
+work/terrains/spiral 757 ritual_a quill_b x9_tight punch_a | 1 2 4 3
+maps/pillars 754 x9_bait ritual_c guard_b wing_a | 1 3 4 2
+maps/twin_bridge 754 dart_b x9_base | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x9_base | 3 4 1 2
+maps/caldera 752 x9_base trap_b ritual_c guard_a | 1 4 3 2
+maps/caldera 751 punch_c dart_a quill_a x10_bait | 4 1 3 2
+maps/caldera 753 dart_b x8_wide tide_a ritual_a | 3 4 2 1
+work/terrains/offset 756 x10_space tide_a punch_c quill_a | 1 4 2 3
+work/terrains/spiral 753 dart_a flash_b x9_tight tide_a | 3 1 4 2
+work/terrains/spiral 752 tide_b x10_wide | 1 2
+maps/pillars 756 x8_wide ritual_a | 1 2
+maps/caldera 753 trap_a x10_tight | 1 2
+maps/caldera 755 dart_c x8_bait | 1 2
+work/terrains/spiral 753 x9_press echo_a | 2 1
+maps/caldera 758 x8_tight guard_b | 2 1
+work/terrains/spiral 754 echo_a x8_tight | 2 1
+maps/twin_bridge 756 guard_b x8_base | 2 1
+maps/twin_bridge 753 x9_tight ritual_c | 1 2
+maps/pillars 755 rushmine_a x10_bait dart_b boulder_c | 3 2 1 4
+maps/caldera 751 trap_b x8_wide | 2 1
+work/terrains/offset 756 x9_space guard_c | 1 2
+maps/caldera 752 x9_wide trap_b ritual_c guard_a | 1 4 3 1
+maps/pillars 753 rushmine_a x8_space | 2 1
+maps/glacier 752 flash_a x10_press | 1 2
+work/terrains/offset 757 trap_b x10_wide | 1 1
+work/terrains/spiral 755 x10_space quill_c | 1 2
+maps/twin_bridge 756 flash_c guard_a punch_b x10_base | 1 4 3 2
+maps/twin_bridge 758 guard_a x10_tight | 2 1
+work/terrains/spiral 754 echo_a x10_press | 2 1
+work/terrains/spiral 755 x10_bait boulder_c echo_b quill_b | 1 4 3 2
+maps/twin_bridge 755 echo_a ritual_c x8_space tide_b | 3 2 4 1
+maps/twin_bridge 758 guard_a x9_tight | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x8_base | 2 4 3 1
+maps/caldera 756 x9_press echo_b dart_a guard_a | 1 4 2 3
+maps/pillars 753 rushmine_a x10_bait | 2 1
+maps/twin_bridge 752 echo_c guard_c quill_c x9_space | 2 3 4 1
+maps/glacier 753 x8_space dart_b | 2 1
+maps/pillars 754 x8_press wing_b | 1 2
+maps/glacier 755 x8_press boulder_a ritual_a echo_b | 1 4 2 3
+work/terrains/spiral 757 ritual_a quill_b x9_press punch_a | 2 3 4 1
+work/terrains/offset 754 x8_wide quill_b | 1 2
+maps/caldera 752 x8_bait quill_a | 1 2
+maps/caldera 751 punch_c dart_a quill_a x8_bait | 4 3 1 2
+work/terrains/spiral 751 x9_press dart_b guard_b wing_b | 4 1 3 2
+maps/caldera 754 boulder_b rushmine_a x9_tight quill_a | 2 1 3 4
+work/terrains/spiral 757 x8_wide echo_b | 1 2
+work/terrains/spiral 754 echo_a x9_base | 2 1
+work/terrains/spiral 757 x10_tight echo_b | 2 1
+maps/twin_bridge 758 echo_c x10_tight ritual_b flash_b | 4 1 2 3
+maps/glacier 758 boulder_c x10_base | 1 2
+maps/twin_bridge 752 echo_c guard_c quill_c x9_tight | 1 2 3 4
+maps/twin_bridge 758 guard_a x10_base | 2 1
+maps/glacier 755 x10_bait boulder_a ritual_a echo_b | 2 4 1 3
+maps/pillars 752 rushmine_c wing_c x8_wide quill_b | 1 4 3 2
+maps/pillars 756 x8_tight ritual_a | 2 1
+maps/caldera 752 x10_bait trap_b ritual_c guard_a | 2 4 3 1
+maps/pillars 755 rushmine_a x8_base dart_b boulder_c | 4 1 2 3
+work/terrains/spiral 753 x8_bait echo_a | 2 1
+work/terrains/spiral 755 x9_base quill_c | 1 2
+maps/twin_bridge 755 x8_space guard_c | 1 2
+maps/glacier 752 flash_a x8_tight | 2 1
+maps/caldera 754 x10_wide ritual_a | 2 1
+maps/glacier 754 quill_a x8_tight | 1 2
+work/terrains/spiral 752 rushmine_a x10_bait wing_b trap_b | 2 1 4 3
+maps/pillars 753 rushmine_a x8_tight | 1 2
+maps/glacier 756 rushmine_a x9_bait | 1 2
+maps/caldera 754 boulder_b rushmine_a x10_base quill_a | 3 4 1 2
+work/terrains/offset 753 echo_c x10_base | 1 2
+maps/glacier 758 boulder_c x10_wide | 2 1
+maps/caldera 752 x10_press trap_b ritual_c guard_a | 3 4 2 1
+maps/glacier 754 quill_a x9_bait | 2 1
+maps/twin_bridge 758 guard_a x8_wide | 2 1
+maps/glacier 752 punch_a x10_bait quill_c guard_a | 4 1 2 3
+work/terrains/spiral 756 echo_c x10_tight flash_a trap_a | 4 3 2 1
+maps/twin_bridge 753 x8_base punch_b dart_c rushmine_a | 3 4 2 1
+maps/pillars 754 x9_base wing_b | 1 2
+maps/caldera 753 dart_b x10_press tide_a ritual_a | 3 4 2 1
+maps/twin_bridge 753 x8_bait punch_b dart_c rushmine_a | 2 1 4 3
+maps/caldera 756 x8_tight rushmine_b | 1 2
+work/terrains/spiral 753 dart_a flash_b x9_bait tide_a | 3 1 2 4
+maps/caldera 751 punch_c dart_a quill_a x10_base | 4 1 3 2
+work/terrains/spiral 758 trap_a x10_bait | 2 1
+maps/pillars 751 punch_c x8_bait | 1 2
+maps/glacier 753 guard_b rushmine_a x8_bait quill_c | 4 3 2 1
+maps/pillars 751 dart_c x10_space trap_c tide_a | 3 4 2 1
+maps/caldera 758 x10_tight guard_b | 2 1
+work/terrains/spiral 755 x9_space boulder_c echo_b quill_b | 1 4 3 2
+maps/twin_bridge 757 x8_bait quill_b | 1 2
+maps/caldera 755 dart_c x10_base | 1 2
+work/terrains/offset 758 dart_a ritual_a x8_base rushmine_c | 1 3 2 4
+maps/twin_bridge 755 x8_base guard_c | 1 2
+maps/pillars 757 dart_b x10_wide | 2 1
+maps/twin_bridge 753 x8_tight punch_b dart_c rushmine_a | 1 3 4 2
+work/terrains/spiral 754 echo_a x9_press | 2 1
+work/terrains/spiral 754 echo_a x8_bait | 1 2
+maps/glacier 756 punch_a x9_press boulder_a dart_b | 3 1 4 2
+maps/twin_bridge 754 flash_c x9_wide trap_c guard_a | 3 2 1 4
+work/terrains/spiral 751 x9_space quill_a | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x8_press | 1 2 4 3
+maps/twin_bridge 758 echo_c x10_space ritual_b flash_b | 3 1 4 2
+maps/glacier 751 x10_space rushmine_b boulder_a flash_a | 1 3 2 4
+maps/twin_bridge 754 flash_c x9_bait trap_c guard_a | 2 1 3 4
+maps/caldera 758 x9_bait guard_b | 2 1
+maps/twin_bridge 752 trap_a x9_press | 1 2
+work/terrains/spiral 752 tide_b x10_base | 2 1
+maps/glacier 751 x10_tight trap_c | 2 1
+maps/pillars 757 rushmine_a tide_a wing_a x10_tight | 4 2 1 3
+maps/caldera 752 x8_tight trap_b ritual_c guard_a | 3 4 2 1
+maps/twin_bridge 756 guard_b x8_press | 2 1
+work/terrains/offset 752 x10_bait echo_c guard_b trap_b | 4 3 2 1
+work/terrains/spiral 755 x10_base boulder_c echo_b quill_b | 1 4 3 2
+maps/twin_bridge 754 dart_b x8_bait | 1 2
+maps/pillars 754 x9_tight wing_b | 1 2
+maps/twin_bridge 752 echo_c guard_c quill_c x9_base | 2 3 4 1
+maps/glacier 757 x9_base dart_a | 1 2
+maps/pillars 758 x10_wide quill_a tide_c flash_c | 2 4 1 3
+maps/pillars 751 dart_c x8_bait trap_c tide_a | 1 4 3 2
+work/terrains/spiral 751 x8_space quill_a | 1 2
+maps/glacier 755 x10_press boulder_a ritual_a echo_b | 1 2 4 3
+maps/caldera 755 dart_c x9_bait | 1 2
+work/terrains/spiral 756 wing_a x10_press | 2 1
+maps/glacier 754 quill_a x8_base | 2 1
+maps/caldera 756 x9_base rushmine_b | 1 2
+maps/twin_bridge 758 echo_c x8_base ritual_b flash_b | 2 1 4 3
+maps/pillars 754 x9_base ritual_c guard_b wing_a | 2 1 4 3
+work/terrains/offset 758 dart_a ritual_a x9_press rushmine_c | 4 1 3 2
+maps/glacier 757 wing_c trap_a x10_space tide_b | 3 1 4 2
+maps/caldera 758 x9_tight guard_b | 2 1
+maps/twin_bridge 752 echo_c guard_c quill_c x10_tight | 1 2 3 4
+work/terrains/spiral 754 guard_a dart_a boulder_c x10_press | 3 1 4 2
+maps/pillars 755 rushmine_a x9_tight | 1 2
+work/terrains/spiral 755 x9_press quill_c | 1 2
+work/terrains/spiral 757 ritual_a quill_b x10_bait punch_a | 2 3 1 4
+work/terrains/offset 754 x10_press quill_b | 2 1
+work/terrains/offset 757 guard_a x10_tight boulder_b tide_c | 3 1 4 2
+work/terrains/spiral 756 wing_a x9_space | 2 1
+maps/twin_bridge 751 trap_b rushmine_b x8_wide quill_b | 3 1 2 4
+maps/caldera 751 punch_c dart_a quill_a x10_tight | 4 3 2 1
+maps/pillars 755 rushmine_a x10_base | 1 2
+maps/twin_bridge 757 x10_space quill_b | 2 1
+maps/twin_bridge 753 x9_wide ritual_c | 1 2
+work/terrains/offset 752 x8_press echo_c guard_b trap_b | 3 4 2 1
+work/terrains/offset 753 echo_c x10_press | 1 2
+maps/twin_bridge 751 x9_space flash_c | 1 2
+maps/twin_bridge 755 echo_a ritual_c x10_tight tide_b | 1 4 3 2
+work/terrains/spiral 751 x10_wide dart_b guard_b wing_b | 4 3 2 1
+work/terrains/spiral 753 dart_a flash_b x10_press tide_a | 3 2 4 1
+maps/glacier 757 x8_base dart_a | 2 1
+work/terrains/offset 757 guard_a x8_tight boulder_b tide_c | 2 3 1 4
+work/terrains/spiral 756 echo_c x10_wide flash_a trap_a | 4 3 2 1
+maps/pillars 752 x9_base boulder_c | 2 1
+maps/twin_bridge 751 x8_press flash_c | 1 2
+maps/pillars 757 rushmine_a tide_a wing_a x8_base | 1 2 4 3
+maps/pillars 758 x10_press boulder_c | 1 2
+work/terrains/offset 755 boulder_c wing_c echo_a x10_tight | 4 1 2 3
+maps/caldera 754 x10_bait ritual_a | 2 1
+maps/caldera 751 trap_b x8_base | 2 1
+work/terrains/offset 753 echo_c x10_space | 2 1
+work/terrains/spiral 758 trap_a x9_space | 2 1
+maps/twin_bridge 756 guard_b x9_space | 2 1
+maps/twin_bridge 755 x8_tight guard_c | 1 2
+maps/twin_bridge 758 echo_c x8_tight ritual_b flash_b | 1 2 4 3
+maps/caldera 757 guard_c x10_space | 2 1
+maps/caldera 751 trap_b x10_space | 1 2
+work/terrains/spiral 756 echo_c x9_tight flash_a trap_a | 1 4 2 3
+work/terrains/offset 752 x8_tight punch_c | 2 1
+maps/pillars 753 rushmine_a x10_press | 2 1
+maps/twin_bridge 755 echo_a ritual_c x9_wide tide_b | 3 1 2 4
+maps/glacier 751 x8_base trap_c | 1 2
+maps/twin_bridge 757 x8_bait ritual_b guard_c echo_a | 3 2 4 1
+maps/caldera 756 x8_press echo_b dart_a guard_a | 1 4 3 2
+maps/twin_bridge 757 x8_tight quill_b | 1 2
+work/terrains/offset 757 trap_b x10_press | 2 1
+maps/twin_bridge 757 x9_bait ritual_b guard_c echo_a | 1 4 2 3
+maps/glacier 756 rushmine_a x8_base | 2 1
+maps/pillars 756 x10_bait ritual_a | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x8_space | 2 1 4 3
+work/terrains/spiral 751 x8_base dart_b guard_b wing_b | 4 1 3 2
+work/terrains/offset 755 boulder_c wing_c echo_a x9_wide | 2 4 3 1
+maps/twin_bridge 757 x10_bait ritual_b guard_c echo_a | 3 1 2 4
+maps/glacier 755 x9_press boulder_a ritual_a echo_b | 1 2 3 4
+maps/caldera 758 punch_c trap_a x8_press wing_c | 3 2 4 1
+maps/caldera 754 boulder_b rushmine_a x10_wide quill_a | 4 3 1 2
+maps/pillars 752 rushmine_c wing_c x9_space quill_b | 2 3 1 4
+maps/caldera 758 punch_c trap_a x8_wide wing_c | 4 1 3 2
+maps/glacier 756 punch_a x10_base boulder_a dart_b | 2 1 3 4
+work/terrains/spiral 752 rushmine_a x8_base wing_b trap_b | 4 1 3 2
+maps/twin_bridge 758 guard_a x8_bait | 2 1
+maps/twin_bridge 753 x9_bait punch_b dart_c rushmine_a | 2 3 4 1
+maps/twin_bridge 752 echo_c guard_c quill_c x10_bait | 3 1 2 4
+work/terrains/offset 754 x9_wide quill_b | 1 2
+work/terrains/spiral 751 x10_press dart_b guard_b wing_b | 3 1 4 2
+maps/pillars 757 rushmine_a tide_a wing_a x10_bait | 4 2 1 3
+maps/caldera 758 punch_c trap_a x10_base wing_c | 4 2 1 3
+maps/glacier 752 flash_a x10_space | 2 1
+work/terrains/offset 758 x9_press ritual_c | 2 1
+maps/pillars 755 rushmine_a x8_wide dart_b boulder_c | 1 4 3 2
+work/terrains/offset 753 guard_c x9_space flash_a ritual_a | 1 2 4 3
+work/terrains/offset 753 guard_c x10_wide flash_a ritual_a | 3 1 4 2
+maps/glacier 757 x8_space dart_a | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x9_wide | 1 2 4 3
+work/terrains/offset 752 x9_wide punch_c | 1 2
+work/terrains/spiral 757 x10_space echo_b | 1 2
+maps/glacier 751 x8_tight trap_c | 1 2
+work/terrains/offset 758 x9_space ritual_c | 1 2
+maps/caldera 751 punch_c dart_a quill_a x9_press | 1 2 3 4
+maps/twin_bridge 758 echo_c x9_press ritual_b flash_b | 4 1 3 2
+maps/pillars 755 rushmine_a x9_space | 1 2
+maps/pillars 752 rushmine_c wing_c x10_space quill_b | 1 3 4 2
+maps/twin_bridge 758 guard_a x8_base | 2 1
+maps/glacier 758 ritual_a boulder_c tide_c x8_space | 2 3 4 1
+maps/glacier 754 dart_b punch_b tide_b x8_base | 4 3 1 2
+maps/glacier 757 x10_space dart_a | 1 2
+maps/glacier 753 x9_base dart_b | 1 2
+work/terrains/offset 755 guard_b x9_tight | 2 1
+maps/twin_bridge 754 dart_b x8_tight | 1 2
+maps/caldera 755 boulder_c quill_b dart_a x9_press | 2 3 4 1
+maps/glacier 755 x8_tight ritual_b | 1 2
+work/terrains/spiral 752 rushmine_a x9_bait wing_b trap_b | 3 1 4 2
+maps/pillars 757 dart_b x9_space | 2 1
+maps/pillars 756 wing_b boulder_a x9_base ritual_b | 1 4 3 2
+work/terrains/offset 755 guard_b x10_press | 2 1
+maps/pillars 752 rushmine_c wing_c x9_bait quill_b | 3 4 1 2
+maps/caldera 752 x10_bait quill_a | 2 1
+maps/twin_bridge 753 x9_tight punch_b dart_c rushmine_a | 2 4 3 1
+work/terrains/spiral 751 x8_tight quill_a | 1 2
+maps/glacier 755 x10_base ritual_b | 1 2
+maps/twin_bridge 757 x8_tight ritual_b guard_c echo_a | 1 3 4 2
+work/terrains/offset 752 x8_space punch_c | 1 2
+work/terrains/spiral 755 x9_base boulder_c echo_b quill_b | 2 4 3 1
+work/terrains/spiral 756 echo_c x9_bait flash_a trap_a | 4 1 3 2
+maps/pillars 752 rushmine_c wing_c x10_press quill_b | 4 2 3 1
+maps/twin_bridge 753 x10_press punch_b dart_c rushmine_a | 1 2 3 4
+maps/pillars 751 dart_c x9_press trap_c tide_a | 1 2 3 4
+work/terrains/spiral 755 x9_press boulder_c echo_b quill_b | 1 4 3 2
+maps/glacier 755 x10_space boulder_a ritual_a echo_b | 1 3 2 4
+maps/twin_bridge 753 x10_space punch_b dart_c rushmine_a | 4 2 1 3
+maps/caldera 751 trap_b x9_wide | 1 2
+maps/pillars 754 x8_base wing_b | 2 1
+maps/caldera 756 x8_press rushmine_b | 1 2
+work/terrains/offset 753 echo_c x8_tight | 1 2
+maps/glacier 752 punch_a x8_bait quill_c guard_a | 4 1 3 2
+maps/pillars 751 punch_c x10_tight | 1 2
+maps/caldera 756 x8_wide rushmine_b | 1 2
+work/terrains/offset 757 guard_a x9_space boulder_b tide_c | 2 1 4 3
+work/terrains/spiral 756 echo_c x10_base flash_a trap_a | 4 3 2 1
+maps/caldera 756 x8_space rushmine_b | 2 1
+maps/glacier 751 x10_wide trap_c | 2 1
+maps/twin_bridge 751 x8_base flash_c | 1 2
+work/terrains/offset 758 dart_a ritual_a x10_wide rushmine_c | 4 2 1 3
+maps/caldera 752 x9_press trap_b ritual_c guard_a | 2 4 3 1
+maps/glacier 754 dart_b punch_b tide_b x10_bait | 3 4 2 1
+maps/pillars 752 rushmine_c wing_c x8_base quill_b | 2 1 4 3
+maps/pillars 752 x8_space boulder_c | 1 2
+maps/pillars 751 dart_c x9_wide trap_c tide_a | 4 3 1 2
+work/terrains/offset 751 ritual_a rushmine_b punch_a x8_space | 4 1 3 2
+work/terrains/offset 754 x8_press quill_b | 1 2
+maps/glacier 755 x10_press ritual_b | 1 2
+maps/glacier 751 x8_space rushmine_b boulder_a flash_a | 2 3 4 1
+maps/pillars 753 guard_c ritual_c wing_a x9_space | 2 1 4 3
+work/terrains/offset 756 x9_space tide_a punch_c quill_a | 4 1 3 2
+maps/caldera 753 dart_b x9_tight tide_a ritual_a | 3 4 1 2
+maps/twin_bridge 756 guard_b x10_wide | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x9_press | 3 2 4 1
+maps/pillars 755 rushmine_a x10_space | 1 2
+maps/twin_bridge 753 x8_wide ritual_c | 1 2
+maps/pillars 753 guard_c ritual_c wing_a x8_space | 3 2 4 1
+maps/pillars 756 x10_press ritual_a | 1 2
+maps/caldera 755 boulder_c quill_b dart_a x8_tight | 2 4 1 3
+maps/twin_bridge 752 trap_a x10_space | 1 2
+work/terrains/offset 753 guard_c x8_bait flash_a ritual_a | 1 3 2 4
+work/terrains/offset 752 x9_space punch_c | 2 1
+maps/twin_bridge 751 trap_b rushmine_b x9_base quill_b | 1 4 2 3
+work/terrains/spiral 753 x10_base echo_a | 2 1
+maps/pillars 754 x8_tight ritual_c guard_b wing_a | 1 3 4 2
+work/terrains/spiral 755 x8_press quill_c | 1 2
+work/terrains/spiral 757 ritual_a quill_b x9_wide punch_a | 2 4 3 1
+work/terrains/offset 757 trap_b x8_space | 1 2
+maps/twin_bridge 754 dart_b x8_wide | 1 2
+maps/pillars 756 wing_b boulder_a x9_wide ritual_b | 4 3 1 2
+maps/twin_bridge 751 trap_b rushmine_b x8_press quill_b | 4 1 2 3
+maps/pillars 753 guard_c ritual_c wing_a x10_tight | 3 1 2 4
+maps/glacier 758 ritual_a boulder_c tide_c x9_bait | 1 3 4 2
+maps/glacier 754 dart_b punch_b tide_b x9_space | 1 4 3 2
+work/terrains/spiral 758 trap_a x10_space | 2 1
+maps/glacier 757 x9_space dart_a | 2 1
+work/terrains/spiral 752 tide_b x9_bait | 2 1
+maps/pillars 754 x10_tight ritual_c guard_b wing_a | 1 4 2 3
+maps/glacier 753 guard_b rushmine_a x9_bait quill_c | 2 3 4 1
+maps/pillars 752 x10_base boulder_c | 1 2
+work/terrains/offset 757 trap_b x9_press | 2 1
+work/terrains/spiral 757 ritual_a quill_b x9_base punch_a | 1 3 2 4
+maps/pillars 757 rushmine_a tide_a wing_a x8_wide | 1 2 3 4
+maps/glacier 757 x8_bait dart_a | 1 2
+work/terrains/spiral 756 echo_c x8_space flash_a trap_a | 4 2 3 1
+maps/pillars 754 x10_press wing_b | 2 1
+work/terrains/offset 751 ritual_a rushmine_b punch_a x9_press | 4 3 2 1
+maps/glacier 755 x9_base ritual_b | 2 1
+maps/glacier 755 x10_wide boulder_a ritual_a echo_b | 2 3 1 4
+work/terrains/spiral 756 wing_a x10_bait | 2 1
+maps/pillars 754 x10_bait ritual_c guard_b wing_a | 3 2 4 1
+maps/glacier 754 dart_b punch_b tide_b x10_space | 2 4 3 1
+maps/pillars 756 x10_tight ritual_a | 1 2
+maps/pillars 757 dart_b x10_tight | 1 2
+work/terrains/spiral 757 ritual_a quill_b x10_tight punch_a | 1 2 4 3
+maps/glacier 758 ritual_a boulder_c tide_c x8_press | 1 4 3 2
+work/terrains/offset 752 x8_base punch_c | 1 2
+maps/caldera 751 punch_c dart_a quill_a x9_bait | 4 3 1 2
+work/terrains/offset 752 x8_wide punch_c | 2 1
+maps/glacier 755 x9_wide boulder_a ritual_a echo_b | 1 3 2 4
+maps/glacier 751 x9_press rushmine_b boulder_a flash_a | 1 3 4 2
+maps/caldera 757 guard_c x9_tight | 1 2
+maps/caldera 752 x9_tight trap_b ritual_c guard_a | 1 4 3 2
+maps/glacier 755 x9_bait ritual_b | 1 2
+maps/caldera 757 boulder_a x8_space guard_a quill_c | 3 2 1 4
+maps/glacier 757 wing_c trap_a x8_base tide_b | 4 1 3 2
+work/terrains/spiral 751 x9_base quill_a | 1 2
+work/terrains/offset 753 guard_c x10_press flash_a ritual_a | 2 4 1 3
+maps/pillars 751 dart_c x8_wide trap_c tide_a | 4 3 1 2
+maps/caldera 755 dart_c x9_space | 2 1
+maps/glacier 752 flash_a x9_space | 2 1
+work/terrains/spiral 753 dart_a flash_b x8_bait tide_a | 1 2 3 4
+work/terrains/offset 753 echo_c x9_space | 2 1
+maps/glacier 756 rushmine_a x9_space | 1 2
+work/terrains/offset 754 flash_b rushmine_c x9_space guard_c | 4 1 2 3
+maps/glacier 754 dart_b punch_b tide_b x8_space | 1 4 3 2
+maps/glacier 758 boulder_c x8_bait | 1 2
+maps/twin_bridge 756 flash_c guard_a punch_b x9_tight | 4 2 1 3
+maps/glacier 753 guard_b rushmine_a x10_space quill_c | 4 3 1 2
+work/terrains/spiral 752 rushmine_a x9_tight wing_b trap_b | 2 1 4 3
+maps/caldera 752 x10_space quill_a | 1 2
+work/terrains/offset 752 x10_press punch_c | 1 2
+maps/caldera 753 dart_b x8_base tide_a ritual_a | 4 3 2 1
+maps/glacier 751 x9_wide trap_c | 2 1
+maps/glacier 751 x8_press trap_c | 2 1
+work/terrains/offset 751 rushmine_a x10_space | 1 2
+work/terrains/offset 758 dart_a ritual_a x10_press rushmine_c | 1 2 4 3
+maps/pillars 757 rushmine_a tide_a wing_a x8_space | 3 2 4 1
+work/terrains/spiral 756 wing_a x8_space | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x8_bait | 3 1 2 4
+maps/glacier 758 ritual_a boulder_c tide_c x8_wide | 4 3 2 1
+maps/twin_bridge 751 trap_b rushmine_b x8_base quill_b | 4 1 2 3
+maps/pillars 751 dart_c x10_tight trap_c tide_a | 3 1 2 4
+work/terrains/spiral 752 tide_b x8_wide | 2 1
+work/terrains/spiral 753 dart_a flash_b x8_tight tide_a | 2 1 3 4
+maps/twin_bridge 755 x8_bait guard_c | 1 2
+maps/caldera 751 trap_b x10_wide | 2 1
+maps/caldera 754 x8_bait ritual_a | 2 1
+work/terrains/offset 757 trap_b x8_press | 1 2
+maps/twin_bridge 754 dart_b x10_space | 1 2
+maps/twin_bridge 757 x8_space ritual_b guard_c echo_a | 3 2 4 1
+work/terrains/spiral 755 x10_wide quill_c | 1 2
+work/terrains/offset 756 x8_wide guard_c | 1 2
+maps/pillars 751 dart_c x9_space trap_c tide_a | 3 4 2 1
+maps/glacier 751 x10_base trap_c | 1 2
+work/terrains/offset 751 rushmine_a x10_press | 2 1
+maps/twin_bridge 756 flash_c guard_a punch_b x8_space | 2 4 3 1
+maps/pillars 758 x10_base quill_a tide_c flash_c | 3 4 2 1
+work/terrains/spiral 752 tide_b x8_space | 2 1
+maps/glacier 758 ritual_a boulder_c tide_c x10_bait | 1 3 4 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x8_bait | 2 3 4 1
+maps/caldera 752 x8_base quill_a | 1 2
+maps/twin_bridge 753 x9_base punch_b dart_c rushmine_a | 3 4 1 2
+maps/glacier 757 wing_c trap_a x8_wide tide_b | 4 1 3 2
+work/terrains/offset 755 guard_b x10_bait | 2 1
+work/terrains/offset 751 rushmine_a x10_wide | 2 1
+work/terrains/offset 756 x8_base guard_c | 1 2
+maps/pillars 758 x9_press boulder_c | 2 1
+work/terrains/offset 757 trap_b x9_base | 1 2
+work/terrains/spiral 753 dart_a flash_b x8_base tide_a | 1 2 4 3
+work/terrains/offset 757 guard_a x9_press boulder_b tide_c | 1 3 4 2
+maps/pillars 755 rushmine_a x9_press dart_b boulder_c | 1 3 2 4
+maps/pillars 757 dart_b x9_bait | 1 2
+maps/twin_bridge 755 x8_press guard_c | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x8_base | 2 1 4 3
+maps/pillars 751 dart_c x10_press trap_c tide_a | 3 2 4 1
+maps/glacier 758 ritual_a boulder_c tide_c x10_wide | 3 4 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x10_space | 3 1 4 2
+maps/pillars 758 x9_wide quill_a tide_c flash_c | 3 4 2 1
+maps/caldera 754 x9_bait ritual_a | 1 2
+maps/glacier 752 punch_a x9_tight quill_c guard_a | 2 4 3 1
+maps/glacier 757 x9_bait dart_a | 1 2
+maps/pillars 751 dart_c x9_base trap_c tide_a | 3 4 2 1
+work/terrains/offset 758 x8_press ritual_c | 2 1
+maps/caldera 751 trap_b x10_bait | 1 2
+maps/twin_bridge 757 x9_tight ritual_b guard_c echo_a | 4 2 3 1
+maps/caldera 758 punch_c trap_a x10_press wing_c | 4 1 3 2
+maps/twin_bridge 755 echo_a ritual_c x8_base tide_b | 4 1 2 3
+work/terrains/spiral 756 wing_a x8_press | 2 1
+maps/glacier 752 flash_a x8_bait | 2 1
+maps/twin_bridge 756 flash_c guard_a punch_b x9_press | 2 4 3 1
+maps/glacier 754 quill_a x10_base | 2 1
+work/terrains/spiral 754 echo_a x10_wide | 2 1
+work/terrains/spiral 754 echo_a x8_base | 2 1
+work/terrains/spiral 757 ritual_a quill_b x10_base punch_a | 3 2 1 4
+work/terrains/spiral 757 ritual_a quill_b x8_bait punch_a | 1 4 3 2
+maps/twin_bridge 754 dart_b x9_wide | 1 2
+maps/twin_bridge 752 echo_c guard_c quill_c x8_base | 1 4 3 2
+work/terrains/offset 751 rushmine_a x10_bait | 1 2
+maps/glacier 758 boulder_c x9_wide | 2 1
+maps/glacier 755 x8_base boulder_a ritual_a echo_b | 2 1 3 4
+maps/pillars 757 rushmine_a tide_a wing_a x9_tight | 1 4 3 2
+maps/twin_bridge 754 flash_c x10_base trap_c guard_a | 2 3 1 4
+maps/caldera 757 guard_c x8_press | 2 1
+maps/twin_bridge 754 dart_b x10_base | 1 2
+maps/glacier 758 boulder_c x9_tight | 2 1
+work/terrains/offset 753 guard_c x9_base flash_a ritual_a | 3 2 1 4
+work/terrains/offset 756 x10_tight guard_c | 1 2
+maps/twin_bridge 751 x8_bait flash_c | 1 2
+maps/pillars 754 x10_bait wing_b | 1 2
+work/terrains/offset 751 rushmine_a x9_bait | 1 2
+maps/twin_bridge 757 x8_press quill_b | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x8_wide | 3 4 2 1
+maps/pillars 756 x9_press ritual_a | 1 2
+maps/twin_bridge 757 x10_tight ritual_b guard_c echo_a | 4 2 1 3
+maps/caldera 756 x9_tight echo_b dart_a guard_a | 4 3 2 1
+work/terrains/spiral 753 x9_bait echo_a | 2 1
+maps/caldera 755 dart_c x9_press | 1 2
+work/terrains/offset 758 x9_tight ritual_c | 1 2
+maps/twin_bridge 752 trap_a x8_press | 1 2
+maps/glacier 758 boulder_c x9_press | 2 1
+work/terrains/spiral 758 trap_a x9_base | 2 1
+maps/caldera 758 x8_wide guard_b | 2 1
+maps/pillars 757 rushmine_a tide_a wing_a x9_base | 2 1 4 3
+work/terrains/offset 754 flash_b rushmine_c x10_space guard_c | 2 4 1 3
+maps/pillars 752 x10_space boulder_c | 2 1
+work/terrains/offset 758 dart_a ritual_a x8_space rushmine_c | 1 2 4 3
+work/terrains/offset 754 x9_tight quill_b | 2 1
+maps/caldera 754 boulder_b rushmine_a x9_press quill_a | 3 2 1 4
+maps/pillars 755 rushmine_a x8_tight | 2 1
+work/terrains/spiral 755 x9_tight boulder_c echo_b quill_b | 2 4 3 1
+maps/caldera 753 dart_b x10_space tide_a ritual_a | 4 1 3 2
+work/terrains/offset 751 ritual_a rushmine_b punch_a x8_wide | 2 3 4 1
+maps/pillars 751 punch_c x8_space | 2 1
+maps/caldera 754 boulder_b rushmine_a x8_wide quill_a | 4 3 1 2
+work/terrains/offset 754 flash_b rushmine_c x8_space guard_c | 4 2 1 3
+work/terrains/offset 756 x8_press tide_a punch_c quill_a | 1 2 4 3
+work/terrains/spiral 751 x10_bait quill_a | 1 2
+work/terrains/spiral 755 x10_space boulder_c echo_b quill_b | 1 2 3 4
+maps/caldera 756 x9_space echo_b dart_a guard_a | 1 4 2 3
+work/terrains/offset 752 x9_space echo_c guard_b trap_b | 4 1 2 3
+work/terrains/spiral 756 echo_c x10_bait flash_a trap_a | 4 2 3 1
+maps/caldera 751 trap_b x9_press | 2 1
+maps/glacier 758 boulder_c x10_tight | 1 2
+maps/pillars 751 punch_c x9_base | 1 2
+maps/caldera 756 x10_press echo_b dart_a guard_a | 3 4 2 1
+maps/pillars 756 x10_wide ritual_a | 2 1
+maps/caldera 754 boulder_b rushmine_a x8_space quill_a | 4 3 1 2
+maps/glacier 755 x9_tight ritual_b | 2 1
+maps/caldera 758 punch_c trap_a x9_base wing_c | 2 1 3 4
+maps/glacier 751 x8_bait rushmine_b boulder_a flash_a | 1 2 3 4
+work/terrains/spiral 758 punch_c rushmine_b quill_a x8_bait | 3 2 4 1
+maps/caldera 756 x10_tight rushmine_b | 1 2
+work/terrains/offset 758 dart_a ritual_a x9_bait rushmine_c | 1 3 2 4
+work/terrains/offset 756 x10_bait tide_a punch_c quill_a | 1 2 3 4
+maps/glacier 758 ritual_a boulder_c tide_c x10_space | 3 4 1 2
+work/terrains/offset 757 trap_b x9_bait | 2 1
+maps/twin_bridge 758 echo_c x9_base ritual_b flash_b | 3 1 4 2
+work/terrains/spiral 758 punch_c rushmine_b quill_a x10_base | 3 2 4 1
+maps/glacier 757 wing_c trap_a x10_tight tide_b | 4 2 3 1
+maps/pillars 754 x8_space ritual_c guard_b wing_a | 1 2 3 4
+maps/twin_bridge 756 flash_c guard_a punch_b x9_space | 2 4 3 1
+maps/caldera 752 x8_space trap_b ritual_c guard_a | 3 4 1 2
+maps/caldera 753 trap_a x10_base | 1 2
+work/terrains/offset 757 guard_a x8_bait boulder_b tide_c | 1 2 4 3
+work/terrains/offset 756 x8_tight tide_a punch_c quill_a | 4 1 3 2
+work/terrains/offset 752 x8_bait punch_c | 2 1
+maps/caldera 751 punch_c dart_a quill_a x9_tight | 4 1 3 2
+maps/caldera 758 x9_press guard_b | 1 2
+maps/caldera 753 trap_a x8_space | 2 1
+maps/glacier 758 ritual_a boulder_c tide_c x9_space | 2 4 3 1
+maps/caldera 758 x8_space guard_b | 1 2
+work/terrains/spiral 757 x9_base echo_b | 1 2
+maps/glacier 756 rushmine_a x8_wide | 2 1
+work/terrains/spiral 752 rushmine_a x10_space wing_b trap_b | 3 2 4 1
+maps/glacier 752 punch_a x10_press quill_c guard_a | 1 3 4 2
+maps/twin_bridge 758 guard_a x9_wide | 1 2
+work/terrains/spiral 752 tide_b x10_bait | 2 1
+maps/caldera 753 dart_b x9_press tide_a ritual_a | 3 4 2 1
+work/terrains/spiral 751 x9_space dart_b guard_b wing_b | 2 4 3 1
+work/terrains/offset 752 x9_base punch_c | 1 2
+maps/caldera 756 x8_bait echo_b dart_a guard_a | 4 3 1 2
+maps/pillars 754 x10_base wing_b | 1 2
+maps/twin_bridge 753 x8_bait ritual_c | 1 2
+maps/pillars 753 rushmine_a x9_space | 1 2
+maps/glacier 751 x10_bait trap_c | 2 1
+work/terrains/offset 752 x10_wide echo_c guard_b trap_b | 4 3 1 2
+maps/caldera 755 dart_c x8_space | 1 2
+work/terrains/spiral 753 x9_base echo_a | 2 1
+work/terrains/spiral 756 echo_c x8_tight flash_a trap_a | 3 1 2 4
+work/terrains/spiral 757 x8_tight echo_b | 1 2
+work/terrains/offset 754 flash_b rushmine_c x10_bait guard_c | 1 2 4 3
+maps/caldera 756 x9_tight rushmine_b | 2 1
+work/terrains/offset 758 x10_tight ritual_c | 1 2
+work/terrains/offset 755 guard_b x8_base | 2 1
+maps/caldera 757 guard_c x10_bait | 2 1
+work/terrains/offset 758 x8_wide ritual_c | 1 2
+maps/twin_bridge 751 x10_wide flash_c | 1 2
+maps/pillars 753 guard_c ritual_c wing_a x9_wide | 3 1 4 2
+maps/glacier 751 x9_bait trap_c | 2 1
+maps/glacier 751 x8_base rushmine_b boulder_a flash_a | 4 1 2 3
+work/terrains/offset 758 dart_a ritual_a x10_base rushmine_c | 3 2 1 4
+maps/twin_bridge 752 echo_c guard_c quill_c x10_base | 2 1 4 3
+maps/caldera 757 boulder_a x8_wide guard_a quill_c | 4 1 2 3
+maps/twin_bridge 754 dart_b x9_space | 1 2
+maps/caldera 753 dart_b x9_space tide_a ritual_a | 4 2 1 3
+maps/pillars 753 guard_c ritual_c wing_a x9_tight | 3 1 2 4
+maps/pillars 756 wing_b boulder_a x8_space ritual_b | 1 4 2 3
+maps/caldera 751 punch_c dart_a quill_a x10_wide | 2 3 4 1
+maps/pillars 757 rushmine_a tide_a wing_a x9_space | 3 2 4 1
+work/terrains/spiral 758 trap_a x9_bait | 1 2
+maps/twin_bridge 751 trap_b rushmine_b x10_tight quill_b | 1 4 2 3
+maps/pillars 755 rushmine_a x10_tight dart_b boulder_c | 3 1 2 4
+work/terrains/offset 756 x8_press guard_c | 1 2
+maps/twin_bridge 753 x8_wide punch_b dart_c rushmine_a | 3 4 1 2
+maps/twin_bridge 752 trap_a x10_tight | 1 2
+maps/glacier 758 boulder_c x9_bait | 2 1
+maps/caldera 752 x9_bait trap_b ritual_c guard_a | 2 4 3 1
+work/terrains/spiral 758 punch_c rushmine_b quill_a x10_space | 2 3 4 1
+work/terrains/offset 753 echo_c x8_bait | 1 2
+maps/twin_bridge 756 flash_c guard_a punch_b x8_bait | 3 4 1 2
+maps/glacier 751 x10_press rushmine_b boulder_a flash_a | 3 4 2 1
+maps/pillars 757 dart_b x9_press | 1 2
+maps/glacier 753 guard_b rushmine_a x8_wide quill_c | 4 3 1 2
+work/terrains/spiral 752 rushmine_a x9_base wing_b trap_b | 4 3 2 1
+maps/pillars 758 x9_bait boulder_c | 1 2
+work/terrains/spiral 752 tide_b x8_bait | 2 1
+maps/twin_bridge 754 flash_c x10_wide trap_c guard_a | 4 2 1 3
+work/terrains/spiral 758 trap_a x10_tight | 2 1
+maps/caldera 757 boulder_a x8_bait guard_a quill_c | 3 2 1 4
+work/terrains/offset 751 rushmine_a x10_tight | 2 1
+maps/caldera 754 x8_space ritual_a | 1 2
+work/terrains/offset 755 boulder_c wing_c echo_a x9_tight | 2 4 3 1
+work/terrains/offset 752 x8_wide echo_c guard_b trap_b | 4 3 2 1
+maps/glacier 753 x8_tight dart_b | 1 2
+work/terrains/spiral 755 x8_space boulder_c echo_b quill_b | 1 4 2 3
+maps/glacier 755 x9_base boulder_a ritual_a echo_b | 1 3 2 4
+work/terrains/spiral 751 x8_space dart_b guard_b wing_b | 4 2 3 1
+maps/twin_bridge 752 trap_a x9_base | 1 2
+maps/caldera 756 x8_wide echo_b dart_a guard_a | 4 3 2 1
+maps/twin_bridge 753 x10_wide ritual_c | 1 2
+maps/twin_bridge 753 x10_tight ritual_c | 1 2
+maps/glacier 758 ritual_a boulder_c tide_c x8_bait | 1 4 2 3
+maps/glacier 758 boulder_c x8_tight | 2 1
+work/terrains/offset 758 x8_tight ritual_c | 1 2
+work/terrains/offset 758 x10_press ritual_c | 1 2
+maps/pillars 756 x9_base ritual_a | 2 1
+maps/pillars 756 wing_b boulder_a x10_tight ritual_b | 3 4 1 2
+maps/glacier 757 x10_base dart_a | 2 1
+maps/twin_bridge 752 trap_a x9_wide | 1 2
+maps/glacier 758 boulder_c x8_wide | 1 2
+maps/glacier 751 x9_space rushmine_b boulder_a flash_a | 1 2 3 4
+work/terrains/spiral 751 x10_tight quill_a | 1 2
+work/terrains/spiral 757 ritual_a quill_b x8_base punch_a | 2 4 3 1
+maps/glacier 751 x9_base trap_c | 2 1
+maps/caldera 758 punch_c trap_a x10_tight wing_c | 4 1 3 2
+work/terrains/spiral 754 echo_a x10_base | 2 1
+maps/glacier 756 punch_a x9_tight boulder_a dart_b | 3 1 4 2
+work/terrains/offset 751 ritual_a rushmine_b punch_a x8_base | 1 3 4 2
+maps/pillars 757 dart_b x8_base | 2 1
+work/terrains/offset 754 flash_b rushmine_c x9_wide guard_c | 2 3 1 4
+work/terrains/offset 754 x10_tight quill_b | 1 2
+work/terrains/spiral 756 wing_a x10_wide | 2 1
+maps/twin_bridge 755 x9_base guard_c | 1 2
+work/terrains/offset 758 dart_a ritual_a x9_space rushmine_c | 2 1 4 3
+maps/pillars 752 x9_wide boulder_c | 2 1
+work/terrains/spiral 751 x8_press dart_b guard_b wing_b | 1 2 4 3
+maps/caldera 754 x8_wide ritual_a | 1 2
+maps/glacier 757 wing_c trap_a x10_bait tide_b | 2 4 3 1
+work/terrains/spiral 755 x10_press boulder_c echo_b quill_b | 3 4 2 1
+work/terrains/spiral 756 echo_c x8_press flash_a trap_a | 1 3 2 4
+maps/pillars 755 rushmine_a x9_tight dart_b boulder_c | 4 1 2 3
+maps/caldera 753 dart_b x8_bait tide_a ritual_a | 3 4 1 2
+maps/pillars 758 x9_base boulder_c | 2 1
+maps/glacier 753 x8_press dart_b | 1 2
+maps/caldera 752 x8_base trap_b ritual_c guard_a | 1 2 4 3
+work/terrains/spiral 753 x9_wide echo_a | 1 2
+work/terrains/spiral 752 tide_b x8_tight | 1 2
+work/terrains/spiral 753 x10_bait echo_a | 2 1
+maps/caldera 753 trap_a x9_wide | 1 2
+maps/pillars 753 rushmine_a x9_press | 2 1
+maps/pillars 757 dart_b x8_tight | 1 2
+maps/twin_bridge 754 flash_c x10_press trap_c guard_a | 3 2 4 1
+maps/twin_bridge 756 flash_c guard_a punch_b x10_bait | 1 3 4 2
+maps/glacier 753 guard_b rushmine_a x10_wide quill_c | 3 4 2 1
+work/terrains/offset 752 x9_press punch_c | 2 1
+maps/glacier 754 quill_a x9_space | 2 1
+maps/pillars 755 rushmine_a x10_bait | 1 2
+maps/pillars 753 guard_c ritual_c wing_a x8_wide | 2 4 3 1
+work/terrains/spiral 756 wing_a x8_wide | 2 1
+work/terrains/spiral 756 wing_a x8_base | 2 1
+maps/pillars 751 punch_c x9_tight | 2 1
+maps/glacier 751 x9_press trap_c | 2 1
+work/terrains/spiral 752 tide_b x10_space | 2 1
+work/terrains/spiral 758 trap_a x10_wide | 2 1
+maps/twin_bridge 758 guard_a x8_tight | 2 1
+maps/pillars 756 wing_b boulder_a x8_bait ritual_b | 3 4 2 1
+maps/caldera 758 punch_c trap_a x10_space wing_c | 4 1 3 2
+maps/twin_bridge 755 echo_a ritual_c x10_base tide_b | 1 3 4 2
+maps/glacier 752 punch_a x8_press quill_c guard_a | 2 4 3 1
+maps/glacier 755 x10_bait ritual_b | 1 2
+maps/pillars 751 dart_c x8_space trap_c tide_a | 3 4 2 1
+maps/glacier 758 boulder_c x10_bait | 2 1
+maps/glacier 756 rushmine_a x8_bait | 2 1
+maps/twin_bridge 758 guard_a x9_space | 2 1
+work/terrains/spiral 753 x10_space echo_a | 1 2
+maps/glacier 758 ritual_a boulder_c tide_c x9_tight | 2 3 4 1
+maps/twin_bridge 758 echo_c x10_wide ritual_b flash_b | 2 1 4 3
+maps/caldera 751 trap_b x8_bait | 1 2
+maps/pillars 752 x10_wide boulder_c | 1 2
+maps/caldera 752 x8_tight quill_a | 2 1
+work/terrains/offset 755 guard_b x10_space | 2 1
+maps/caldera 752 x8_wide quill_a | 1 2
+maps/pillars 754 x8_space wing_b | 2 1
+maps/pillars 758 x8_base quill_a tide_c flash_c | 1 4 2 3
+maps/caldera 753 trap_a x10_space | 2 1
+work/terrains/offset 751 ritual_a rushmine_b punch_a x9_wide | 2 4 3 1
+work/terrains/spiral 753 x10_wide echo_a | 2 1
+maps/caldera 757 guard_c x8_wide | 1 2
+maps/pillars 757 dart_b x8_wide | 1 2
+maps/pillars 755 rushmine_a x8_bait dart_b boulder_c | 2 4 1 3
+maps/caldera 751 punch_c dart_a quill_a x8_wide | 3 1 2 4
+maps/glacier 756 rushmine_a x10_space | 1 2
+maps/glacier 757 wing_c trap_a x9_wide tide_b | 4 2 1 3
+maps/twin_bridge 753 x10_bait punch_b dart_c rushmine_a | 2 1 3 4
+work/terrains/offset 755 boulder_c wing_c echo_a x10_base | 2 4 3 1
+maps/glacier 758 boulder_c x10_press | 2 1
+maps/caldera 757 boulder_a x10_wide guard_a quill_c | 4 2 3 1
+maps/glacier 752 flash_a x8_wide | 2 1
+maps/pillars 756 x9_space ritual_a | 1 2
+maps/glacier 758 boulder_c x8_press | 2 1
+work/terrains/spiral 753 x8_tight echo_a | 1 2
+maps/caldera 756 x10_wide echo_b dart_a guard_a | 2 3 4 1
+maps/pillars 752 x9_press boulder_c | 1 2
+work/terrains/offset 755 boulder_c wing_c echo_a x10_bait | 4 1 3 2
+maps/pillars 755 rushmine_a x9_base | 1 2
+maps/caldera 753 dart_b x8_tight tide_a ritual_a | 3 4 1 2
+maps/twin_bridge 754 flash_c x8_tight trap_c guard_a | 1 2 4 3
+maps/glacier 754 dart_b punch_b tide_b x9_tight | 1 4 3 2
+work/terrains/offset 755 boulder_c wing_c echo_a x10_wide | 3 4 1 2
+maps/glacier 756 punch_a x9_bait boulder_a dart_b | 2 4 3 1
+maps/pillars 753 rushmine_a x10_wide | 1 2
+work/terrains/spiral 756 echo_c x8_bait flash_a trap_a | 4 1 2 3
+work/terrains/spiral 752 rushmine_a x10_tight wing_b trap_b | 2 3 4 1
+work/terrains/spiral 752 rushmine_a x8_space wing_b trap_b | 2 3 4 1
+maps/pillars 752 rushmine_c wing_c x10_tight quill_b | 3 2 1 4
+work/terrains/offset 752 x10_space echo_c guard_b trap_b | 2 3 4 1
+work/terrains/offset 754 x10_wide quill_b | 1 2
+maps/twin_bridge 754 dart_b x10_tight | 2 1
+work/terrains/offset 751 ritual_a rushmine_b punch_a x10_base | 1 4 2 3
+maps/glacier 756 rushmine_a x9_press | 2 1
+work/terrains/offset 756 x8_bait tide_a punch_c quill_a | 2 1 4 3
+maps/caldera 753 dart_b x9_base tide_a ritual_a | 4 2 1 3
+maps/twin_bridge 751 x9_wide flash_c | 1 2
+maps/twin_bridge 752 trap_a x9_tight | 1 2
+maps/twin_bridge 754 dart_b x9_bait | 1 2
+maps/twin_bridge 758 echo_c x10_bait ritual_b flash_b | 4 1 3 2
+work/terrains/spiral 758 punch_c rushmine_b quill_a x10_bait | 3 1 4 2
+maps/caldera 751 punch_c dart_a quill_a x8_base | 4 1 3 2
+maps/glacier 758 ritual_a boulder_c tide_c x9_wide | 2 4 1 3
+work/terrains/offset 755 guard_b x9_press | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x10_tight | 3 4 2 1
+maps/glacier 752 flash_a x8_press | 2 1
+maps/glacier 754 quill_a x8_bait | 1 2
+work/terrains/spiral 752 rushmine_a x8_tight wing_b trap_b | 4 1 2 3
+maps/pillars 752 x8_base boulder_c | 1 2
+maps/glacier 753 x9_tight dart_b | 1 2
+work/terrains/spiral 758 punch_c rushmine_b quill_a x8_base | 3 2 4 1
+work/terrains/offset 753 echo_c x9_wide | 1 2
+maps/twin_bridge 758 guard_a x10_bait | 2 1
+maps/pillars 751 punch_c x9_bait | 1 2
+work/terrains/offset 756 x9_bait tide_a punch_c quill_a | 2 3 1 4
+maps/caldera 758 punch_c trap_a x9_space wing_c | 4 1 2 3
+maps/twin_bridge 755 echo_a ritual_c x9_base tide_b | 1 3 4 2
+maps/pillars 753 guard_c ritual_c wing_a x10_wide | 3 2 4 1
+maps/glacier 751 x9_tight rushmine_b boulder_a flash_a | 4 2 1 3
+maps/twin_bridge 756 guard_b x8_bait | 1 2
+maps/caldera 758 x9_wide guard_b | 2 1
+maps/caldera 758 x10_bait guard_b | 1 2
+maps/twin_bridge 755 x8_wide guard_c | 2 1
+maps/twin_bridge 752 trap_a x9_space | 1 2
+work/terrains/offset 754 flash_b rushmine_c x8_wide guard_c | 3 1 2 4
+maps/pillars 757 rushmine_a tide_a wing_a x9_press | 4 2 3 1
+work/terrains/offset 755 guard_b x8_wide | 1 2
+maps/glacier 753 guard_b rushmine_a x9_press quill_c | 2 1 3 4
+work/terrains/spiral 752 rushmine_a x9_space wing_b trap_b | 3 1 4 2
+maps/twin_bridge 757 x10_press quill_b | 1 2
+maps/glacier 754 quill_a x9_tight | 2 1
+maps/caldera 751 trap_b x8_tight | 1 2
+maps/pillars 756 x8_base ritual_a | 2 1
+work/terrains/offset 757 trap_b x8_bait | 1 2
+maps/glacier 751 x8_wide trap_c | 2 1
+maps/twin_bridge 757 x9_wide ritual_b guard_c echo_a | 1 3 4 2
+maps/caldera 751 punch_c dart_a quill_a x9_wide | 3 1 2 4
+maps/caldera 758 x10_base guard_b | 2 1
+maps/twin_bridge 756 flash_c guard_a punch_b x8_press | 2 4 1 3
+maps/pillars 756 x10_base ritual_a | 2 1
+work/terrains/spiral 753 x8_wide echo_a | 1 2
+work/terrains/offset 758 dart_a ritual_a x10_tight rushmine_c | 3 1 2 4
+maps/caldera 753 dart_b x10_tight tide_a ritual_a | 3 4 1 2
+work/terrains/spiral 755 x10_tight quill_c | 1 2
+maps/glacier 753 guard_b rushmine_a x10_bait quill_c | 1 4 2 3
+maps/twin_bridge 752 echo_c guard_c quill_c x9_wide | 1 2 3 4
+maps/twin_bridge 757 x9_bait quill_b | 1 2
+work/terrains/spiral 751 x8_tight dart_b guard_b wing_b | 2 1 3 4
+maps/caldera 756 x8_tight echo_b dart_a guard_a | 4 2 1 3
+maps/glacier 754 dart_b punch_b tide_b x9_bait | 1 4 2 3
+work/terrains/spiral 751 x8_wide dart_b guard_b wing_b | 3 1 4 2
+maps/caldera 755 boulder_c quill_b dart_a x10_press | 2 4 3 1
+maps/pillars 757 dart_b x9_base | 1 2
+work/terrains/offset 751 rushmine_a x8_bait | 2 1
+maps/caldera 753 dart_b x9_wide tide_a ritual_a | 4 3 2 1
+maps/caldera 755 dart_c x9_tight | 2 1
+maps/caldera 753 dart_b x8_space tide_a ritual_a | 4 2 1 3
+maps/glacier 751 x9_bait rushmine_b boulder_a flash_a | 4 1 3 2
+work/terrains/offset 758 dart_a ritual_a x9_wide rushmine_c | 3 1 2 4
+work/terrains/offset 751 ritual_a rushmine_b punch_a x10_space | 4 1 3 2
+maps/caldera 757 guard_c x10_wide | 1 2
+maps/twin_bridge 755 echo_a ritual_c x8_press tide_b | 2 1 4 3
+work/terrains/offset 758 x8_base ritual_c | 2 1
+work/terrains/offset 756 x10_wide tide_a punch_c quill_a | 1 4 3 2
+maps/glacier 757 x8_wide dart_a | 1 2
+maps/pillars 757 dart_b x10_space | 1 2
+work/terrains/offset 751 rushmine_a x8_wide | 2 1
+maps/twin_bridge 756 flash_c guard_a punch_b x8_base | 2 4 3 1
+maps/glacier 751 x8_tight rushmine_b boulder_a flash_a | 2 4 3 1
+maps/pillars 758 x10_press quill_a tide_c flash_c | 1 4 3 2
+maps/twin_bridge 754 flash_c x8_base trap_c guard_a | 2 3 1 4
+work/terrains/spiral 755 x9_bait boulder_c echo_b quill_b | 1 4 3 2
+maps/caldera 755 dart_c x9_wide | 2 1
+maps/pillars 758 x10_tight quill_a tide_c flash_c | 3 4 2 1
+work/terrains/spiral 752 rushmine_a x10_base wing_b trap_b | 2 4 3 1
+maps/pillars 753 guard_c ritual_c wing_a x10_press | 3 1 2 4
+maps/glacier 753 x9_space dart_b | 2 1
+maps/glacier 752 flash_a x9_bait | 2 1
+work/terrains/spiral 754 guard_a dart_a boulder_c x10_bait | 3 2 4 1
+maps/twin_bridge 752 trap_a x8_bait | 1 2
+maps/glacier 755 x10_base boulder_a ritual_a echo_b | 4 1 2 3
+maps/glacier 757 x9_tight dart_a | 1 2
+maps/twin_bridge 752 trap_a x8_tight | 1 2
+maps/caldera 755 dart_c x10_press | 1 2
+maps/glacier 756 rushmine_a x10_base | 1 2
+maps/glacier 757 x8_press dart_a | 2 1
+maps/caldera 757 boulder_a x8_base guard_a quill_c | 2 1 3 4
+work/terrains/spiral 752 rushmine_a x8_bait wing_b trap_b | 3 2 4 1
+work/terrains/offset 752 x10_tight echo_c guard_b trap_b | 3 1 4 2
+maps/caldera 758 x10_press guard_b | 2 1
+maps/twin_bridge 752 trap_a x10_base | 2 1
+work/terrains/spiral 754 echo_a x9_space | 2 1
+maps/glacier 755 x8_wide boulder_a ritual_a echo_b | 2 3 1 4
+work/terrains/offset 755 boulder_c wing_c echo_a x10_space | 4 2 1 3
+work/terrains/offset 756 x10_space guard_c | 1 2
+maps/caldera 757 guard_c x9_bait | 2 1
+maps/twin_bridge 755 echo_a ritual_c x8_wide tide_b | 4 1 3 2
+work/terrains/offset 751 ritual_a rushmine_b punch_a x9_space | 2 3 4 1
+maps/twin_bridge 754 dart_b x9_tight | 1 2
+maps/twin_bridge 758 guard_a x9_bait | 2 1
+maps/pillars 755 rushmine_a x8_press | 2 1
+maps/caldera 754 boulder_b rushmine_a x8_bait quill_a | 1 4 2 3
+work/terrains/offset 754 x8_bait quill_b | 2 1
+maps/twin_bridge 751 trap_b rushmine_b x10_bait quill_b | 1 2 4 3
+maps/twin_bridge 754 flash_c x8_bait trap_c guard_a | 2 1 3 4
+maps/pillars 752 x8_bait boulder_c | 1 2
+maps/glacier 754 dart_b punch_b tide_b x9_press | 1 4 2 3
+maps/twin_bridge 755 echo_a ritual_c x8_tight tide_b | 3 2 4 1
+maps/glacier 756 punch_a x8_tight boulder_a dart_b | 2 1 4 3
+maps/glacier 758 ritual_a boulder_c tide_c x10_base | 4 2 3 1
+maps/pillars 754 x8_wide wing_b | 1 2
+maps/glacier 753 guard_b rushmine_a x8_tight quill_c | 1 2 3 4
+work/terrains/spiral 751 x10_tight dart_b guard_b wing_b | 4 1 3 2
+maps/caldera 755 boulder_c quill_b dart_a x10_wide | 3 4 1 2
+maps/caldera 752 x10_space trap_b ritual_c guard_a | 1 4 3 2
+maps/pillars 758 x9_press quill_a tide_c flash_c | 3 4 2 1
+maps/caldera 753 trap_a x9_bait | 1 2
+maps/twin_bridge 752 echo_c guard_c quill_c x10_wide | 2 3 1 4
+work/terrains/spiral 758 trap_a x10_base | 2 1
+maps/pillars 755 rushmine_a x9_base dart_b boulder_c | 4 3 2 1
+maps/pillars 756 wing_b boulder_a x9_press ritual_b | 2 4 1 3
+maps/twin_bridge 751 x10_bait flash_c | 1 2
+work/terrains/spiral 752 rushmine_a x10_wide wing_b trap_b | 3 2 4 1
+work/terrains/spiral 755 x8_press boulder_c echo_b quill_b | 3 4 2 1
+work/terrains/offset 755 boulder_c wing_c echo_a x9_bait | 3 4 2 1
+work/terrains/offset 752 x9_wide echo_c guard_b trap_b | 3 1 4 2
+work/terrains/offset 756 x10_press tide_a punch_c quill_a | 2 1 4 3
+maps/caldera 757 guard_c x9_press | 2 1
+maps/pillars 753 guard_c ritual_c wing_a x9_base | 2 4 3 1
+work/terrains/spiral 752 tide_b x10_press | 2 1
+maps/caldera 756 x8_base echo_b dart_a guard_a | 1 2 4 3
+maps/pillars 754 x9_press wing_b | 2 1
+work/terrains/spiral 753 x10_tight echo_a | 2 1
+maps/caldera 756 x10_space rushmine_b | 2 1
+maps/glacier 753 guard_b rushmine_a x10_press quill_c | 1 3 2 4
+maps/caldera 757 guard_c x10_press | 1 2
+maps/glacier 755 x8_bait boulder_a ritual_a echo_b | 1 2 4 3
+work/terrains/offset 754 x9_base quill_b | 1 2
+work/terrains/spiral 751 x8_press quill_a | 1 2
+maps/twin_bridge 751 x9_press flash_c | 1 2
+maps/pillars 752 rushmine_c wing_c x10_bait quill_b | 2 3 1 4
+maps/caldera 757 boulder_a x10_space guard_a quill_c | 3 1 2 4
+maps/caldera 758 punch_c trap_a x8_base wing_c | 2 1 3 4
+work/terrains/offset 756 x10_press guard_c | 2 1
+maps/pillars 754 x9_space ritual_c guard_b wing_a | 2 3 1 4
+maps/glacier 754 dart_b punch_b tide_b x9_base | 1 4 2 3
+work/terrains/spiral 754 echo_a x9_bait | 1 2
+maps/pillars 751 punch_c x9_press | 1 2
+work/terrains/offset 753 guard_c x8_base flash_a ritual_a | 4 1 3 2
+maps/caldera 757 boulder_a x9_wide guard_a quill_c | 4 3 1 2
+work/terrains/offset 755 guard_b x9_space | 2 1
+work/terrains/spiral 756 wing_a x8_bait | 2 1
+maps/caldera 754 x9_tight ritual_a | 1 2
+maps/twin_bridge 758 echo_c x9_bait ritual_b flash_b | 3 1 4 2
+maps/caldera 754 x8_press ritual_a | 1 2
+maps/pillars 757 rushmine_a tide_a wing_a x10_space | 3 2 4 1
+maps/pillars 751 punch_c x10_bait | 1 2
+maps/glacier 755 x8_bait ritual_b | 1 2
+maps/pillars 752 rushmine_c wing_c x9_tight quill_b | 2 4 3 1
+work/terrains/offset 754 flash_b rushmine_c x10_tight guard_c | 2 4 1 3
+work/terrains/spiral 755 x9_wide quill_c | 1 2
+maps/caldera 758 punch_c trap_a x8_bait wing_c | 4 1 3 2
+maps/pillars 758 x10_wide boulder_c | 1 2
+maps/twin_bridge 754 flash_c x9_tight trap_c guard_a | 4 3 1 2
+maps/glacier 754 dart_b punch_b tide_b x10_tight | 1 4 2 3
+maps/glacier 751 x10_base rushmine_b boulder_a flash_a | 2 1 4 3
+maps/glacier 756 rushmine_a x10_tight | 1 2
+maps/caldera 752 x8_press quill_a | 1 2
+work/terrains/offset 754 flash_b rushmine_c x10_base guard_c | 4 3 1 2
+maps/caldera 758 x10_space guard_b | 1 2
+work/terrains/offset 753 guard_c x9_tight flash_a ritual_a | 1 3 4 2
+maps/twin_bridge 753 x9_space ritual_c | 1 2
+work/terrains/spiral 758 punch_c rushmine_b quill_a x9_space | 1 2 4 3
+maps/glacier 756 rushmine_a x9_base | 2 1
+maps/glacier 752 flash_a x10_tight | 2 1
+work/terrains/spiral 757 x9_press echo_b | 1 2
+work/terrains/offset 755 guard_b x10_base | 2 1
+maps/glacier 756 rushmine_a x10_wide | 2 1
+work/terrains/offset 751 rushmine_a x9_space | 1 2
+maps/caldera 753 trap_a x9_base | 1 2
+maps/twin_bridge 756 flash_c guard_a punch_b x8_wide | 2 1 3 4
+work/terrains/offset 754 x9_space quill_b | 1 2
+maps/pillars 758 x8_tight quill_a tide_c flash_c | 2 4 3 1
+maps/pillars 757 dart_b x8_press | 1 2
+maps/caldera 753 trap_a x9_tight | 1 2
+maps/glacier 756 punch_a x10_wide boulder_a dart_b | 4 1 3 2
+maps/pillars 752 x10_tight boulder_c | 1 2
+maps/glacier 758 boulder_c x9_space | 2 1
+work/terrains/spiral 751 x8_bait dart_b guard_b wing_b | 4 1 2 3
+work/terrains/offset 755 boulder_c wing_c echo_a x9_space | 3 1 4 2
+maps/glacier 753 x8_wide dart_b | 1 2
+work/terrains/offset 756 x10_base guard_c | 1 2
+maps/caldera 754 boulder_b rushmine_a x8_base quill_a | 3 4 1 2
+maps/caldera 751 trap_b x8_space | 1 2
+maps/twin_bridge 758 echo_c x8_bait ritual_b flash_b | 3 2 4 1
+work/terrains/spiral 753 dart_a flash_b x8_space tide_a | 1 3 2 4
+work/terrains/offset 758 x8_space ritual_c | 2 1
+work/terrains/offset 757 guard_a x10_base boulder_b tide_c | 2 1 3 4
+maps/glacier 752 punch_a x9_space quill_c guard_a | 3 1 4 2
+work/terrains/spiral 751 x10_press quill_a | 1 2
+work/terrains/spiral 756 echo_c x8_base flash_a trap_a | 4 3 1 2
+maps/pillars 753 guard_c ritual_c wing_a x8_bait | 1 4 3 2
+maps/glacier 758 ritual_a boulder_c tide_c x10_tight | 2 4 1 3
+work/terrains/offset 756 x10_tight tide_a punch_c quill_a | 4 1 3 2
+maps/twin_bridge 755 x10_bait guard_c | 1 2
+maps/pillars 755 rushmine_a x9_wide | 1 2
+work/terrains/offset 757 trap_b x10_space | 2 1
+work/terrains/offset 754 flash_b rushmine_c x8_tight guard_c | 2 1 3 4
+maps/glacier 754 dart_b punch_b tide_b x10_press | 1 4 2 3
+work/terrains/spiral 753 x9_tight echo_a | 1 2
+work/terrains/spiral 751 x10_base quill_a | 1 2
+work/terrains/offset 757 trap_b x8_base | 1 2
+work/terrains/offset 756 x9_press guard_c | 2 1
+work/terrains/offset 751 ritual_a rushmine_b punch_a x8_bait | 4 2 1 3
+maps/pillars 753 rushmine_a x9_bait | 1 2
+work/terrains/offset 754 flash_b rushmine_c x9_press guard_c | 2 3 1 4
+maps/pillars 758 x10_base boulder_c | 1 2
+maps/glacier 757 x9_press dart_a | 2 1
+maps/twin_bridge 758 echo_c x8_wide ritual_b flash_b | 4 1 2 3
+maps/caldera 753 trap_a x8_press | 1 2
+maps/twin_bridge 757 x8_wide ritual_b guard_c echo_a | 2 4 3 1
+maps/twin_bridge 756 guard_b x9_base | 1 2
+work/terrains/spiral 755 x8_space quill_c | 1 2
+maps/caldera 751 trap_b x9_space | 1 2
+maps/pillars 751 dart_c x8_base trap_c tide_a | 2 4 3 1
+maps/caldera 751 punch_c dart_a quill_a x9_base | 4 2 3 1
+work/terrains/spiral 755 x8_tight quill_c | 1 2
+maps/glacier 753 x9_press dart_b | 1 2
+maps/glacier 758 ritual_a boulder_c tide_c x10_press | 1 4 2 3
+work/terrains/offset 753 echo_c x9_press | 1 2
+maps/glacier 755 x8_wide ritual_b | 1 2
+maps/caldera 756 x8_base rushmine_b | 1 2
+maps/caldera 756 x8_bait rushmine_b | 2 1
+work/terrains/spiral 751 x9_press quill_a | 1 2
+work/terrains/offset 757 trap_b x9_space | 1 2
+maps/caldera 753 dart_b x9_bait tide_a ritual_a | 3 4 1 2
+work/terrains/offset 755 guard_b x8_press | 2 1
+work/terrains/spiral 758 punch_c rushmine_b quill_a x8_press | 3 1 4 2
+work/terrains/spiral 753 dart_a flash_b x8_press tide_a | 3 2 4 1
+maps/twin_bridge 758 echo_c x8_space ritual_b flash_b | 2 1 4 3
+maps/glacier 756 rushmine_a x8_space | 1 2
+maps/pillars 756 wing_b boulder_a x9_tight ritual_b | 4 2 3 1
+maps/caldera 757 boulder_a x8_press guard_a quill_c | 3 1 2 4
+maps/glacier 755 x10_tight boulder_a ritual_a echo_b | 1 4 2 3
+maps/caldera 757 guard_c x10_base | 2 1
+maps/caldera 758 punch_c trap_a x9_bait wing_c | 2 4 3 1
+maps/twin_bridge 758 guard_a x8_press | 2 1
+maps/glacier 754 quill_a x10_bait | 2 1
+maps/pillars 757 rushmine_a tide_a wing_a x10_base | 4 3 2 1
+maps/twin_bridge 754 flash_c x9_press trap_c guard_a | 2 3 4 1
+maps/caldera 752 x10_base quill_a | 1 2
+work/terrains/offset 751 rushmine_a x8_space | 2 1
+maps/twin_bridge 751 x8_space flash_c | 1 2
+maps/glacier 751 x8_bait trap_c | 2 1
+maps/twin_bridge 754 flash_c x8_space trap_c guard_a | 4 2 1 2
+work/terrains/spiral 751 x9_wide quill_a | 1 2
+work/terrains/offset 752 x8_base echo_c guard_b trap_b | 3 4 2 1
+maps/twin_bridge 754 dart_b x8_base | 2 1
+maps/caldera 751 punch_c dart_a quill_a x8_space | 4 2 1 3
+maps/pillars 751 punch_c x8_wide | 1 2
+work/terrains/offset 753 echo_c x9_base | 1 2
+maps/caldera 758 x9_base guard_b | 1 2
+work/terrains/offset 751 rushmine_a x9_tight | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x10_base | 3 4 1 2
+maps/pillars 756 wing_b boulder_a x9_bait ritual_b | 4 1 2 3
+maps/twin_bridge 756 flash_c guard_a punch_b x10_wide | 3 4 1 2
+maps/pillars 754 x8_base ritual_c guard_b wing_a | 2 4 1 3
+maps/pillars 755 rushmine_a x8_space | 2 1
+work/terrains/offset 755 guard_b x10_wide | 2 1
+maps/glacier 758 ritual_a boulder_c tide_c x8_tight | 2 4 3 1
+work/terrains/spiral 753 dart_a flash_b x9_press tide_a | 3 1 4 2
+maps/glacier 751 x10_tight rushmine_b boulder_a flash_a | 1 2 4 3
+maps/pillars 751 punch_c x10_wide | 2 1
+work/terrains/offset 758 x10_bait ritual_c | 1 2
+work/terrains/spiral 755 x8_base boulder_c echo_b quill_b | 2 4 3 1
+maps/pillars 757 rushmine_a tide_a wing_a x8_bait | 4 1 3 2
+maps/caldera 755 dart_c x8_press | 2 1
+maps/glacier 752 punch_a x9_press quill_c guard_a | 4 2 3 1
+maps/pillars 752 rushmine_c wing_c x8_space quill_b | 3 4 2 1
+maps/caldera 754 boulder_b rushmine_a x8_tight quill_a | 4 3 1 2
+maps/caldera 758 punch_c trap_a x8_tight wing_c | 1 2 4 3
+maps/glacier 756 punch_a x10_space boulder_a dart_b | 3 2 4 1
+maps/twin_bridge 753 x8_tight ritual_c | 1 2
+work/terrains/offset 754 flash_b rushmine_c x9_tight guard_c | 3 1 2 4
+maps/twin_bridge 753 x10_base ritual_c | 2 1
+work/terrains/spiral 757 x10_wide echo_b | 2 1
+maps/caldera 754 x10_press ritual_a | 2 1
+maps/glacier 752 punch_a x9_bait quill_c guard_a | 3 2 4 1
+maps/glacier 757 wing_c trap_a x10_base tide_b | 2 4 3 1
+work/terrains/spiral 758 trap_a x8_bait | 1 2
+work/terrains/offset 751 ritual_a rushmine_b punch_a x9_base | 3 4 1 2
+work/terrains/spiral 753 x8_base echo_a | 2 1
+maps/twin_bridge 753 x9_base ritual_c | 1 2
+maps/caldera 754 x9_base ritual_a | 1 2
+maps/pillars 755 rushmine_a x10_space dart_b boulder_c | 1 2 3 4
+maps/pillars 756 wing_b boulder_a x10_base ritual_b | 1 2 3 4
+work/terrains/offset 757 trap_b x10_base | 1 2
+maps/pillars 755 rushmine_a x8_wide | 2 1
+maps/caldera 754 boulder_b rushmine_a x10_tight quill_a | 2 1 3 4
+maps/glacier 758 boulder_c x9_base | 1 2
+work/terrains/offset 754 x10_bait quill_b | 1 2
+work/terrains/offset 751 ritual_a rushmine_b punch_a x10_tight | 2 4 1 3
+maps/caldera 751 punch_c dart_a quill_a x8_press | 4 2 1 3
+work/terrains/spiral 752 tide_b x9_base | 2 1
+work/terrains/offset 753 guard_c x9_press flash_a ritual_a | 3 1 4 2
+work/terrains/offset 755 guard_b x8_bait | 2 1
+maps/glacier 753 guard_b rushmine_a x9_base quill_c | 4 3 1 2
+maps/twin_bridge 756 guard_b x8_wide | 2 1
+work/terrains/offset 753 guard_c x10_tight flash_a ritual_a | 4 3 2 1
+maps/pillars 752 x9_bait boulder_c | 1 2
+maps/pillars 755 rushmine_a x8_tight dart_b boulder_c | 3 2 1 4
+maps/glacier 758 boulder_c x8_base | 2 1
+maps/twin_bridge 755 echo_a ritual_c x9_bait tide_b | 3 1 4 2
+work/terrains/offset 754 x9_press quill_b | 1 2
+maps/glacier 752 flash_a x8_base | 2 1
+maps/pillars 753 rushmine_a x9_tight | 1 2
+work/terrains/offset 752 x10_base punch_c | 2 1
+maps/glacier 755 x9_space boulder_a ritual_a echo_b | 1 3 2 4
+maps/glacier 752 punch_a x10_base quill_c guard_a | 1 3 4 2
+work/terrains/spiral 757 x9_tight echo_b | 2 1
+maps/pillars 754 x9_wide wing_b | 2 1
+maps/glacier 753 x10_wide dart_b | 2 1
+maps/pillars 755 rushmine_a x9_bait | 1 2
+work/terrains/offset 757 trap_b x8_tight | 1 2
+maps/caldera 753 trap_a x9_space | 1 2
+work/terrains/offset 751 ritual_a rushmine_b punch_a x10_press | 1 4 3 2
+maps/pillars 752 rushmine_c wing_c x8_tight quill_b | 1 4 3 2
+maps/twin_bridge 751 x10_base flash_c | 1 2
+work/terrains/spiral 758 trap_a x9_tight | 2 1
+maps/twin_bridge 753 x8_press ritual_c | 1 2
+maps/caldera 751 punch_c dart_a quill_a x8_tight | 1 2 3 4
+maps/twin_bridge 751 x9_base flash_c | 1 2
+maps/twin_bridge 752 trap_a x10_press | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x9_base | 3 2 4 1
+maps/pillars 755 rushmine_a x10_tight | 1 2
+work/terrains/offset 752 x10_base echo_c guard_b trap_b | 3 4 1 2
+maps/glacier 752 punch_a x10_wide quill_c guard_a | 1 3 4 2
+work/terrains/spiral 758 punch_c rushmine_b quill_a x10_tight | 4 1 3 2
+maps/caldera 752 x9_bait quill_a | 1 2
+maps/caldera 752 x10_tight quill_a | 1 2
+maps/twin_bridge 752 trap_a x10_bait | 1 2
+work/terrains/offset 756 x9_bait guard_c | 1 2
+maps/twin_bridge 752 trap_a x8_wide | 1 2
+maps/caldera 753 trap_a x8_bait | 2 1
+maps/glacier 753 guard_b rushmine_a x9_tight quill_c | 2 1 3 4
+maps/caldera 752 x10_wide trap_b ritual_c guard_a | 3 4 2 1
+maps/caldera 753 trap_a x9_press | 1 2
+work/terrains/spiral 755 x8_wide quill_c | 1 2
+work/terrains/offset 756 x8_space tide_a punch_c quill_a | 4 1 3 2
+maps/pillars 758 x8_bait quill_a tide_c flash_c | 3 4 1 2
+maps/twin_bridge 753 x9_bait ritual_c | 1 2
+maps/caldera 752 x10_base trap_b ritual_c guard_a | 3 4 2 1
+work/terrains/offset 755 guard_b x10_tight | 2 1
+maps/caldera 757 guard_c x8_bait | 2 1
+work/terrains/spiral 752 rushmine_a x10_press wing_b trap_b | 3 2 4 1
+work/terrains/offset 752 x10_bait punch_c | 1 2
+maps/glacier 755 x8_tight boulder_a ritual_a echo_b | 1 2 4 3
+maps/twin_bridge 755 x9_wide guard_c | 1 2
+maps/pillars 751 punch_c x10_press | 2 1
+maps/pillars 752 x9_tight boulder_c | 1 2
+maps/twin_bridge 751 trap_b rushmine_b x9_press quill_b | 4 1 2 3
+maps/twin_bridge 755 echo_a ritual_c x10_press tide_b | 2 4 3 1
+maps/caldera 758 punch_c trap_a x8_space wing_c | 1 3 2 4
+maps/glacier 755 x10_tight ritual_b | 1 2
+work/terrains/offset 757 trap_b x8_wide | 1 2
+maps/pillars 753 rushmine_a x9_wide | 2 1
+work/terrains/spiral 753 dart_a flash_b x8_wide tide_a | 1 2 4 3
+maps/twin_bridge 751 trap_b rushmine_b x9_wide quill_b | 4 2 1 3
+maps/caldera 757 boulder_a x10_base guard_a quill_c | 4 2 1 3
+maps/twin_bridge 758 guard_a x9_base | 2 1
+maps/glacier 752 punch_a x10_space quill_c guard_a | 1 3 4 2
+maps/caldera 751 trap_b x9_base | 2 1
+maps/pillars 753 guard_c ritual_c wing_a x8_press | 3 4 1 2
+work/terrains/offset 754 flash_b rushmine_c x10_press guard_c | 3 2 1 4
+work/terrains/offset 758 dart_a ritual_a x8_wide rushmine_c | 2 3 1 4
+maps/twin_bridge 754 dart_b x8_space | 1 2
+maps/glacier 753 x10_space dart_b | 1 2
+maps/caldera 757 guard_c x8_base | 1 2
+maps/caldera 757 boulder_a x10_bait guard_a quill_c | 3 1 2 4
+maps/pillars 752 x8_wide boulder_c | 1 2
+maps/pillars 753 guard_c ritual_c wing_a x10_base | 3 2 4 1
+maps/pillars 751 punch_c x9_wide | 1 2
+maps/caldera 756 x10_bait rushmine_b | 2 1
+maps/glacier 756 punch_a x10_tight boulder_a dart_b | 1 2 4 3
+maps/glacier 756 rushmine_a x10_bait | 1 2
+work/terrains/offset 757 guard_a x8_base boulder_b tide_c | 2 1 3 4
+work/terrains/spiral 757 ritual_a quill_b x8_press punch_a | 1 4 3 2
+maps/twin_bridge 755 x9_press guard_c | 1 2
+work/terrains/offset 751 rushmine_a x8_tight | 1 2
+work/terrains/spiral 753 dart_a flash_b x10_space tide_a | 4 3 2 1
+maps/pillars 757 dart_b x8_space | 2 1
+maps/caldera 756 x9_space rushmine_b | 2 1
+work/terrains/spiral 751 x8_wide quill_a | 1 2
+maps/glacier 751 x10_wide rushmine_b boulder_a flash_a | 1 3 2 4
+maps/caldera 754 boulder_b rushmine_a x8_press quill_a | 4 1 2 3
+maps/twin_bridge 757 x9_wide quill_b | 1 2
+maps/pillars 755 rushmine_a x8_base | 1 2
+work/terrains/offset 753 echo_c x9_bait | 1 2
+maps/pillars 754 x10_space ritual_c guard_b wing_a | 1 4 2 3
+maps/caldera 755 dart_c x10_wide | 1 2
+work/terrains/offset 753 guard_c x8_press flash_a ritual_a | 2 3 1 4
+work/terrains/offset 753 echo_c x10_tight | 1 2
+work/terrains/spiral 757 x8_base echo_b | 2 1
+maps/twin_bridge 755 x10_space guard_c | 1 2
+maps/twin_bridge 754 flash_c x8_press trap_c guard_a | 3 1 2 4
+maps/pillars 758 x8_space boulder_c | 1 2
+work/terrains/offset 756 x10_bait guard_c | 1 2
+work/terrains/spiral 756 echo_c x9_press flash_a trap_a | 4 2 3 1
+maps/caldera 758 punch_c trap_a x10_bait wing_c | 4 2 1 3
+maps/caldera 754 x9_press ritual_a | 1 2
+maps/glacier 756 punch_a x9_space boulder_a dart_b | 1 3 4 2
+maps/glacier 755 x8_space ritual_b | 2 1
+work/terrains/spiral 753 dart_a flash_b x9_wide tide_a | 1 2 3 4
+work/terrains/spiral 755 x8_wide boulder_c echo_b quill_b | 1 4 2 3
+maps/caldera 751 trap_b x9_bait | 1 2
+maps/glacier 755 x8_press ritual_b | 2 1
+maps/pillars 754 x10_wide ritual_c guard_b wing_a | 1 4 2 3
+maps/glacier 753 x10_base dart_b | 1 2
+work/terrains/spiral 755 x8_tight boulder_c echo_b quill_b | 1 4 3 2
+maps/caldera 756 x9_bait rushmine_b | 2 1
+work/terrains/spiral 751 x8_base quill_a | 1 2
+maps/twin_bridge 751 trap_b rushmine_b x9_tight quill_b | 3 4 2 1
+maps/twin_bridge 752 echo_c guard_c quill_c x8_bait | 2 4 3 1
+work/terrains/spiral 754 echo_a x8_press | 2 1
+maps/glacier 755 x8_space boulder_a ritual_a echo_b | 1 4 2 3
+work/terrains/offset 753 guard_c x10_bait flash_a ritual_a | 1 4 3 2
+maps/pillars 758 x8_base boulder_c | 1 2
+maps/twin_bridge 758 guard_a x10_press | 1 2
+work/terrains/offset 755 boulder_c wing_c echo_a x8_tight | 2 4 1 3
+work/terrains/spiral 756 wing_a x9_wide | 2 1
+work/terrains/offset 758 dart_a ritual_a x8_press rushmine_c | 1 2 3 4
+work/terrains/spiral 753 x8_press echo_a | 1 1
+maps/glacier 752 flash_a x9_base | 2 1
+maps/pillars 754 x9_bait wing_b | 2 1
+maps/pillars 755 rushmine_a x10_wide | 2 1
+maps/pillars 753 rushmine_a x10_base | 1 2
+maps/twin_bridge 757 x10_space ritual_b guard_c echo_a | 1 3 4 1
+work/terrains/offset 751 ritual_a rushmine_b punch_a x10_wide | 3 2 4 1
+maps/caldera 755 boulder_c quill_b dart_a x10_bait | 2 4 3 1
+maps/twin_bridge 754 flash_c x8_wide trap_c guard_a | 4 3 1 2
+work/terrains/spiral 758 punch_c rushmine_b quill_a x10_press | 4 1 3 2
+maps/glacier 752 punch_a x9_base quill_c guard_a | 3 2 4 1
+work/terrains/offset 752 x10_press echo_c guard_b trap_b | 3 4 2 1
+work/terrains/offset 758 dart_a ritual_a x9_base rushmine_c | 1 3 2 4
+work/terrains/offset 752 x9_base echo_c guard_b trap_b | 3 4 2 1
+maps/pillars 753 guard_c ritual_c wing_a x9_bait | 3 1 4 2
+work/terrains/spiral 757 x8_press echo_b | 2 1
+maps/twin_bridge 751 x9_bait flash_c | 1 2
+work/terrains/spiral 757 ritual_a quill_b x9_bait punch_a | 2 3 1 4
+maps/twin_bridge 752 echo_c guard_c quill_c x8_wide | 4 1 3 2
+work/terrains/spiral 758 trap_a x8_space | 2 1
+work/terrains/spiral 751 x9_tight quill_a | 1 2
+work/terrains/spiral 758 punch_c rushmine_b quill_a x9_bait | 2 1 4 3
+maps/glacier 753 guard_b rushmine_a x10_tight quill_c | 3 4 1 2
+work/terrains/offset 757 guard_a x9_tight boulder_b tide_c | 4 1 2 3
+work/terrains/spiral 753 x9_space echo_a | 1 2
+maps/caldera 754 x10_tight ritual_a | 1 2
+maps/twin_bridge 754 flash_c x10_space trap_c guard_a | 1 3 2 4
+maps/caldera 751 trap_b x10_base | 1 2
+maps/caldera 755 boulder_c quill_b dart_a x10_tight | 4 2 3 1
+maps/caldera 752 x9_wide quill_a | 1 2
+maps/twin_bridge 754 flash_c x10_tight trap_c guard_a | 3 1 2 4
+maps/twin_bridge 756 guard_b x10_bait | 2 1
+maps/glacier 754 dart_b punch_b tide_b x8_press | 1 4 2 3
+maps/glacier 751 x10_bait rushmine_b boulder_a flash_a | 1 3 4 2
+maps/twin_bridge 752 trap_a x8_base | 2 1
+maps/twin_bridge 754 dart_b x10_press | 2 1
+maps/pillars 753 guard_c ritual_c wing_a x10_space | 1 2 4 3
+work/terrains/spiral 757 ritual_a quill_b x8_space punch_a | 1 4 3 2
+maps/pillars 754 x9_wide ritual_c guard_b wing_a | 3 4 1 2
+maps/pillars 757 dart_b x10_press | 1 2
+work/terrains/spiral 756 wing_a x10_tight | 2 1
+work/terrains/offset 752 x10_space punch_c | 2 1
+maps/caldera 752 x9_space trap_b ritual_c guard_a | 1 4 3 2
+maps/pillars 757 dart_b x10_base | 1 2
+work/terrains/offset 753 echo_c x9_tight | 2 1
+work/terrains/offset 752 x9_tight echo_c guard_b trap_b | 1 4 3 2
+maps/pillars 751 dart_c x9_bait trap_c tide_a | 1 3 2 4
+work/terrains/offset 758 x10_space ritual_c | 1 2
+work/terrains/offset 756 x9_tight guard_c | 1 2
+maps/caldera 754 x9_space ritual_a | 2 1
+maps/pillars 756 wing_b boulder_a x8_wide ritual_b | 2 3 1 4
+maps/twin_bridge 758 guard_a x10_space | 2 1
+maps/glacier 757 wing_c trap_a x8_tight tide_b | 1 2 4 3
+maps/twin_bridge 757 x10_press ritual_b guard_c echo_a | 4 2 3 1
+work/terrains/spiral 758 trap_a x8_base | 2 1
+work/terrains/spiral 756 echo_c x10_space flash_a trap_a | 4 1 3 2
+maps/glacier 756 rushmine_a x8_tight | 1 2
+maps/glacier 756 punch_a x10_press boulder_a dart_b | 4 1 2 3
+maps/twin_bridge 757 x9_press ritual_b guard_c echo_a | 3 4 1 2
+maps/caldera 755 boulder_c quill_b dart_a x9_space | 1 3 2 4
+work/terrains/spiral 757 x9_bait echo_b | 2 1
+maps/twin_bridge 756 flash_c guard_a punch_b x8_tight | 2 3 4 1
+maps/glacier 757 x10_press dart_a | 1 2
+maps/twin_bridge 757 x10_bait quill_b | 1 2
+maps/pillars 756 x8_press ritual_a | 1 2
+work/terrains/spiral 758 punch_c rushmine_b quill_a x9_wide | 1 2 4 3
+work/terrains/offset 756 x8_tight guard_c | 2 1
+work/terrains/spiral 757 x8_bait echo_b | 2 1
+work/terrains/spiral 758 punch_c rushmine_b quill_a x8_space | 2 1 4 3
+work/terrains/spiral 752 tide_b x8_press | 2 1
+maps/pillars 758 x9_base quill_a tide_c flash_c | 2 4 1 3
+maps/twin_bridge 751 trap_b rushmine_b x9_bait quill_b | 1 2 3 4
+work/terrains/offset 752 x9_press echo_c guard_b trap_b | 3 4 2 1
+maps/caldera 756 x10_press rushmine_b | 2 1
+maps/pillars 758 x9_wide boulder_c | 2 1
+maps/pillars 752 rushmine_c wing_c x9_base quill_b | 1 4 3 2
+maps/pillars 754 x9_space wing_b | 1 2
+work/terrains/offset 755 boulder_c wing_c echo_a x9_press | 3 4 2 1
+maps/pillars 753 rushmine_a x9_base | 1 2
+maps/glacier 755 x10_space ritual_b | 2 1
+maps/caldera 755 boulder_c quill_b dart_a x8_space | 2 3 4 1
+maps/caldera 758 x8_bait guard_b | 1 2
+work/terrains/spiral 758 trap_a x8_tight | 2 1
+work/terrains/spiral 757 x9_space echo_b | 2 1
+maps/glacier 753 x8_bait dart_b | 1 2
+work/terrains/offset 753 echo_c x8_wide | 1 2
+maps/pillars 755 rushmine_a x8_press dart_b boulder_c | 4 1 2 3
+work/terrains/offset 751 ritual_a rushmine_b punch_a x8_press | 4 2 3 1
+maps/caldera 756 x9_press rushmine_b | 1 2
+maps/pillars 758 x10_space boulder_c | 2 1
+maps/glacier 752 punch_a x8_space quill_c guard_a | 2 1 3 4
+maps/glacier 751 x9_tight trap_c | 2 1
+maps/twin_bridge 753 x10_tight punch_b dart_c rushmine_a | 2 3 1 4
+maps/caldera 757 boulder_a x10_tight guard_a quill_c | 3 1 2 4
+maps/twin_bridge 757 x9_space ritual_b guard_c echo_a | 1 2 3 4
+maps/twin_bridge 751 trap_b rushmine_b x8_tight quill_b | 2 1 4 3
+work/terrains/spiral 753 dart_a flash_b x10_base tide_a | 1 2 3 4
+maps/twin_bridge 756 guard_b x10_base | 2 1
+maps/caldera 752 x9_press quill_a | 1 2
+maps/pillars 752 x10_bait boulder_c | 1 2
+maps/pillars 754 x8_wide ritual_c guard_b wing_a | 1 3 2 4
+maps/pillars 758 x8_wide quill_a tide_c flash_c | 1 4 3 2
+maps/glacier 753 x8_base dart_b | 1 2
+maps/glacier 756 punch_a x8_space boulder_a dart_b | 1 4 3 2
+maps/twin_bridge 751 x10_tight flash_c | 1 2
+maps/glacier 756 punch_a x9_wide boulder_a dart_b | 4 2 3 1
+maps/pillars 756 x8_bait ritual_a | 1 2
+work/terrains/offset 754 x8_base quill_b | 1 2
+maps/twin_bridge 756 guard_b x10_tight | 2 1
+maps/glacier 756 rushmine_a x9_wide | 2 1
+maps/caldera 754 x8_base ritual_a | 1 2
+maps/caldera 755 dart_c x10_bait | 1 2
+maps/twin_bridge 756 guard_b x8_tight | 2 1
+maps/twin_bridge 755 echo_a ritual_c x9_press tide_b | 3 4 2 1
+work/terrains/spiral 758 punch_c rushmine_b quill_a x8_tight | 3 2 4 1
+maps/twin_bridge 756 flash_c guard_a punch_b x10_space | 1 4 2 3
+maps/glacier 755 x9_press ritual_b | 2 1
+maps/twin_bridge 754 flash_c x10_bait trap_c guard_a | 3 1 2 4
+work/terrains/spiral 758 punch_c rushmine_b quill_a x10_wide | 2 1 4 3
+maps/glacier 751 x8_wide rushmine_b boulder_a flash_a | 3 4 2 1
+work/terrains/offset 752 x8_tight echo_c guard_b trap_b | 1 4 2 3
+work/terrains/offset 756 x8_base tide_a punch_c quill_a | 2 1 4 3
+maps/pillars 756 x9_bait ritual_a | 1 2
+maps/glacier 752 flash_a x10_base | 2 1
+maps/twin_bridge 757 x8_press ritual_b guard_c echo_a | 3 2 4 1
+maps/glacier 754 dart_b punch_b tide_b x8_wide | 1 3 2 4
+maps/caldera 757 boulder_a x9_base guard_a quill_c | 4 1 2 3
+work/terrains/offset 751 ritual_a rushmine_b punch_a x8_tight | 3 4 1 2
+maps/twin_bridge 755 echo_a ritual_c x10_space tide_b | 4 1 3 2
+maps/pillars 758 x8_wide boulder_c | 2 1
+maps/glacier 757 wing_c trap_a x8_press tide_b | 1 4 3 2
+work/terrains/offset 758 x10_wide ritual_c | 2 1
+maps/glacier 756 punch_a x9_base boulder_a dart_b | 1 4 3 2
+maps/glacier 757 x8_tight dart_a | 1 2
+maps/twin_bridge 756 guard_b x9_press | 1 2
+maps/twin_bridge 758 echo_c x9_tight ritual_b flash_b | 2 1 3 4
+maps/glacier 751 x8_space trap_c | 2 1
+work/terrains/offset 751 ritual_a rushmine_b punch_a x10_bait | 1 4 3 2
+maps/glacier 751 x8_press rushmine_b boulder_a flash_a | 4 1 3 2
+maps/glacier 752 punch_a x8_tight quill_c guard_a | 2 3 4 1
+maps/twin_bridge 757 x10_wide quill_b | 1 2
+work/terrains/offset 757 guard_a x10_space boulder_b tide_c | 2 1 4 3
+maps/pillars 752 rushmine_c wing_c x8_press quill_b | 2 4 1 3
+maps/twin_bridge 752 echo_c guard_c quill_c x8_space | 1 2 4 3
+work/terrains/offset 757 guard_a x9_bait boulder_b tide_c | 1 4 3 2
+work/terrains/offset 753 guard_c x8_wide flash_a ritual_a | 2 1 4 3
+maps/glacier 758 boulder_c x8_space | 2 1
+maps/twin_bridge 755 x9_tight guard_c | 2 1
+maps/twin_bridge 756 flash_c guard_a punch_b x10_tight | 2 4 3 1
+maps/caldera 751 trap_b x8_press | 1 2
+maps/caldera 754 x10_base ritual_a | 1 2
+maps/caldera 751 punch_c dart_a quill_a x9_space | 2 3 1 4
+maps/glacier 755 x9_tight boulder_a ritual_a echo_b | 1 3 2 4
+maps/twin_bridge 757 x9_base quill_b | 1 2
+maps/twin_bridge 752 echo_c guard_c quill_c x9_bait | 4 1 2 3
+maps/glacier 752 punch_a x8_wide quill_c guard_a | 3 2 4 1
+work/terrains/spiral 756 echo_c x9_space flash_a trap_a | 4 3 2 1
+maps/caldera 758 x10_wide guard_b | 2 1
+work/terrains/offset 752 x10_wide punch_c | 1 2
+work/terrains/offset 756 x9_base tide_a punch_c quill_a | 1 2 4 3
+maps/glacier 756 rushmine_a x10_press | 2 1
+maps/twin_bridge 755 x10_wide guard_c | 1 2
+maps/caldera 752 x8_space quill_a | 1 2
+maps/glacier 757 wing_c trap_a x9_space tide_b | 3 1 4 2
+work/terrains/spiral 751 x9_base dart_b guard_b wing_b | 1 3 4 2
+maps/glacier 753 guard_b rushmine_a x9_wide quill_c | 4 3 1 2
+work/terrains/offset 757 trap_b x10_tight | 1 2
+maps/caldera 751 trap_b x10_press | 1 2
+work/terrains/offset 758 dart_a ritual_a x8_tight rushmine_c | 2 1 3 4
+maps/glacier 753 guard_b rushmine_a x9_space quill_c | 3 4 2 1
+work/terrains/offset 758 x9_wide ritual_c | 2 1
+maps/caldera 752 x10_press quill_a | 1 2
+maps/glacier 752 punch_a x8_base quill_c guard_a | 3 1 4 2
+work/terrains/spiral 758 trap_a x8_press | 2 1
+maps/glacier 753 guard_b rushmine_a x8_press quill_c | 2 3 1 4
+maps/pillars 757 rushmine_a tide_a wing_a x8_tight | 3 1 4 2
+work/terrains/spiral 755 x10_press quill_c | 1 2
+work/terrains/spiral 753 dart_a flash_b x10_tight tide_a | 1 2 3 4
+maps/glacier 751 x9_base rushmine_b boulder_a flash_a | 4 2 3 1
+work/terrains/spiral 757 x10_bait echo_b | 1 2
+maps/glacier 755 x9_wide ritual_b | 1 2
+work/terrains/spiral 754 echo_a x8_wide | 2 1
+maps/pillars 754 x8_press ritual_c guard_b wing_a | 2 4 3 1
+maps/caldera 754 boulder_b rushmine_a x10_bait quill_a | 4 1 3 2
+maps/pillars 755 rushmine_a x10_press | 1 2
+maps/caldera 753 trap_a x8_base | 1 2
+work/terrains/spiral 752 rushmine_a x9_wide wing_b trap_b | 3 2 4 1
+maps/glacier 753 guard_b rushmine_a x8_space quill_c | 3 1 4 2
+maps/caldera 758 punch_c trap_a x10_wide wing_c | 3 2 4 1
+maps/twin_bridge 756 flash_c guard_a punch_b x10_press | 3 2 1 4
+work/terrains/offset 757 trap_b x10_bait | 1 2
+maps/glacier 755 x8_base ritual_b | 2 1
+maps/pillars 753 rushmine_a x8_base | 1 2
+work/terrains/offset 756 x9_wide tide_a punch_c quill_a | 1 4 3 2
+work/terrains/offset 755 boulder_c wing_c echo_a x8_space | 4 1 2 3
+work/terrains/spiral 752 tide_b x9_tight | 2 1
+maps/twin_bridge 751 x10_press flash_c | 1 2
+maps/glacier 758 ritual_a boulder_c tide_c x9_press | 3 1 2 4
+work/terrains/offset 754 flash_b rushmine_c x10_wide guard_c | 4 3 1 2
+work/terrains/spiral 752 tide_b x9_press | 2 1
+maps/caldera 754 boulder_b rushmine_a x10_press quill_a | 2 4 3 1
+work/terrains/offset 757 trap_b x9_tight | 1 2
+maps/glacier 753 guard_b rushmine_a x10_base quill_c | 4 2 3 1
+work/terrains/spiral 751 x10_space quill_a | 1 2
+work/terrains/spiral 751 x9_wide dart_b guard_b wing_b | 4 1 3 2
+maps/glacier 756 punch_a x8_press boulder_a dart_b | 1 2 4 3
+maps/pillars 755 rushmine_a x8_space dart_b boulder_c | 1 3 4 2
+work/terrains/spiral 757 x8_space echo_b | 1 2
+maps/glacier 757 wing_c trap_a x9_bait tide_b | 1 4 3 2
+work/terrains/offset 753 echo_c x10_bait | 2 1
+work/terrains/offset 755 guard_b x9_base | 1 2
+maps/glacier 752 flash_a x8_space | 2 1
+work/terrains/spiral 756 wing_a x8_tight | 2 1
+maps/twin_bridge 751 x8_wide flash_c | 1 2
+maps/pillars 755 rushmine_a x9_wide dart_b boulder_c | 4 1 2 3
+maps/caldera 757 boulder_a x9_bait guard_a quill_c | 3 1 2 4
+work/terrains/spiral 758 punch_c rushmine_b quill_a x8_wide | 3 2 4 1
+maps/pillars 756 x9_tight ritual_a | 2 1
+maps/pillars 758 x9_space quill_a tide_c flash_c | 1 4 3 2
+work/terrains/offset 753 echo_c x8_space | 2 1
+maps/pillars 758 x8_bait boulder_c | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x10_wide | 2 1 3 4
+maps/pillars 757 dart_b x10_bait | 1 2
+work/terrains/spiral 758 trap_a x9_wide | 2 1
+maps/glacier 756 punch_a x10_bait boulder_a dart_b | 2 1 4 3
+maps/twin_bridge 755 echo_a ritual_c x10_bait tide_b | 4 1 2 3
+maps/pillars 758 x9_tight quill_a tide_c flash_c | 1 4 2 3
+work/terrains/spiral 755 x10_wide boulder_c echo_b quill_b | 1 4 3 2
+work/terrains/offset 757 guard_a x10_wide boulder_b tide_c | 2 3 4 1
+work/terrains/spiral 757 ritual_a quill_b x8_wide punch_a | 3 4 2 1
+maps/twin_bridge 752 echo_c guard_c quill_c x8_press | 3 4 2 1
+maps/caldera 757 boulder_a x9_space guard_a quill_c | 3 4 1 2
+work/terrains/offset 752 x8_bait echo_c guard_b trap_b | 1 4 3 2
+work/terrains/spiral 754 echo_a x9_tight | 2 1
+maps/twin_bridge 753 x9_space punch_b dart_c rushmine_a | 2 3 4 1
+work/terrains/offset 751 ritual_a rushmine_b punch_a x9_tight | 2 1 3 4
+maps/glacier 758 ritual_a boulder_c tide_c x8_base | 3 1 2 4
+maps/glacier 757 wing_c trap_a x9_press tide_b | 1 3 4 2
+maps/caldera 754 boulder_b rushmine_a x9_space quill_a | 4 2 1 3
+maps/twin_bridge 757 x9_tight quill_b | 1 2
+maps/glacier 757 wing_c trap_a x10_wide tide_b | 4 1 3 2
+work/terrains/offset 756 x9_tight tide_a punch_c quill_a | 4 1 3 2
+work/terrains/spiral 757 ritual_a quill_b x9_space punch_a | 3 4 1 2
+maps/twin_bridge 757 x9_press quill_b | 1 2
+work/terrains/spiral 751 x9_bait quill_a | 1 2
+maps/pillars 756 x9_wide ritual_a | 2 1
+maps/twin_bridge 758 echo_c x9_space ritual_b flash_b | 4 1 3 2
+work/terrains/spiral 754 echo_a x10_space | 2 1
+maps/caldera 756 x10_wide rushmine_b | 2 1
+maps/pillars 757 rushmine_a tide_a wing_a x9_bait | 4 2 3 1
+work/terrains/spiral 751 x10_bait dart_b guard_b wing_b | 4 1 2 3
+work/terrains/spiral 755 x8_base quill_c | 1 2
+work/terrains/spiral 753 dart_a flash_b x9_space tide_a | 4 3 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x8_wide | 3 1 4 2
+work/terrains/offset 755 boulder_c wing_c echo_a x8_press | 2 4 3 1
+maps/twin_bridge 754 flash_c x9_base trap_c guard_a | 4 1 3 2
+work/terrains/offset 758 dart_a ritual_a x10_bait rushmine_c | 3 1 4 2
+work/terrains/spiral 756 wing_a x9_press | 2 1
+maps/glacier 752 flash_a x9_wide | 2 1
+maps/twin_bridge 751 trap_b rushmine_b x10_space quill_b | 3 2 1 4
+maps/pillars 756 wing_b boulder_a x8_press ritual_b | 4 1 2 3
+maps/pillars 752 x10_press boulder_c | 1 2
+maps/pillars 751 dart_c x10_bait trap_c tide_a | 1 4 3 2
+work/terrains/offset 753 echo_c x10_wide | 1 2
+maps/twin_bridge 758 echo_c x8_press ritual_b flash_b | 3 1 4 2
+maps/caldera 758 punch_c trap_a x9_wide wing_c | 3 2 4 1
+maps/pillars 757 rushmine_a tide_a wing_a x10_press | 3 2 4 1
+maps/pillars 751 punch_c x10_space | 1 2
+work/terrains/spiral 757 ritual_a quill_b x8_tight punch_a | 1 4 3 2
+maps/glacier 757 x10_tight dart_a | 2 1
+work/terrains/offset 756 x9_base guard_c | 1 2
+work/terrains/spiral 752 rushmine_a x9_press wing_b trap_b | 4 1 2 3
+maps/caldera 757 guard_c x10_tight | 1 2
+work/terrains/offset 758 x10_base ritual_c | 1 2
+maps/caldera 757 guard_c x8_tight | 2 1
+maps/twin_bridge 755 x9_space guard_c | 1 2
+maps/twin_bridge 751 trap_b rushmine_b x8_space quill_b | 3 1 2 4
+maps/pillars 756 wing_b boulder_a x8_base ritual_b | 1 4 3 2
+maps/caldera 757 guard_c x8_space | 2 1
+maps/caldera 753 trap_a x10_wide | 2 1
+maps/pillars 753 rushmine_a x8_wide | 2 1
+maps/twin_bridge 752 trap_a x9_bait | 2 1
+maps/pillars 757 dart_b x9_wide | 2 1
+maps/twin_bridge 753 x8_space ritual_c | 1 2
+work/terrains/offset 751 rushmine_a x9_press | 1 2
+maps/pillars 755 rushmine_a x9_press | 1 2
+work/terrains/offset 753 echo_c x8_press | 2 1
+maps/caldera 756 x9_bait echo_b dart_a guard_a | 4 3 1 2
+maps/twin_bridge 756 flash_c guard_a punch_b x9_wide | 3 4 2 1
+maps/twin_bridge 753 x9_press ritual_c | 1 2
+maps/glacier 753 x9_bait dart_b | 1 2
+maps/glacier 752 punch_a x9_wide quill_c guard_a | 1 2 4 3
+work/terrains/spiral 758 punch_c rushmine_b quill_a x9_tight | 3 2 4 1
+maps/caldera 755 boulder_c quill_b dart_a x9_tight | 1 3 2 4
+maps/glacier 754 dart_b punch_b tide_b x8_tight | 2 4 3 1
+maps/caldera 755 dart_c x10_tight | 1 2
+work/terrains/offset 751 rushmine_a x10_base | 2 1
+maps/twin_bridge 756 guard_b x8_space | 1 2
+work/terrains/offset 755 guard_b x8_space | 1 2
+maps/glacier 754 dart_b punch_b tide_b x10_base | 3 4 1 2
+maps/pillars 752 x9_space boulder_c | 1 2
+work/terrains/spiral 755 x8_bait quill_c | 1 2
+maps/caldera 756 x9_wide rushmine_b | 2 1
+maps/caldera 756 x10_base rushmine_b | 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x9_space | 3 2 4 1
+work/terrains/spiral 755 x9_tight quill_c | 1 2
+work/terrains/spiral 756 echo_c x9_wide flash_a trap_a | 3 4 2 1
+maps/glacier 752 flash_a x10_bait | 2 1
+work/terrains/offset 758 dart_a ritual_a x9_tight rushmine_c | 3 2 1 4
+work/terrains/spiral 753 x10_press echo_a | 2 1
+maps/twin_bridge 753 x10_bait ritual_c | 1 2
+maps/pillars 754 x10_press ritual_c guard_b wing_a | 2 3 1 4
+maps/pillars 754 x10_base ritual_c guard_b wing_a | 1 4 3 2
+work/terrains/spiral 754 echo_a x10_bait | 1 2
+maps/caldera 758 x9_space guard_b | 1 2
+maps/pillars 756 wing_b boulder_a x10_wide ritual_b | 3 4 1 2
+maps/twin_bridge 751 trap_b rushmine_b x10_wide quill_b | 1 4 3 2
+maps/caldera 753 dart_b x10_wide tide_a ritual_a | 4 2 3 1
+work/terrains/offset 754 x10_space quill_b | 1 2
+maps/caldera 752 x8_wide trap_b ritual_c guard_a | 1 4 2 3
+maps/glacier 753 guard_b rushmine_a x8_base quill_c | 3 1 2 4
+work/terrains/spiral 756 wing_a x9_base | 2 1
+maps/twin_bridge 754 dart_b x8_press | 2 1
+maps/twin_bridge 753 x9_wide punch_b dart_c rushmine_a | 3 4 2 1
+work/terrains/spiral 757 x10_press echo_b | 2 1
+maps/caldera 751 punch_c dart_a quill_a x10_press | 1 2 3 4
+work/terrains/spiral 752 tide_b x9_wide | 1 2
+maps/caldera 755 dart_c x8_base | 1 2
+maps/pillars 751 dart_c x10_base trap_c tide_a | 3 4 1 2
+maps/twin_bridge 753 x10_press ritual_c | 1 2
+work/terrains/spiral 753 dart_a flash_b x10_bait tide_a | 2 1 4 3
+work/terrains/spiral 754 guard_a dart_a boulder_c x8_tight | 3 2 4 1
+work/terrains/spiral 756 echo_c x10_press flash_a trap_a | 3 4 2 1
+maps/twin_bridge 753 x10_wide punch_b dart_c rushmine_a | 3 2 4 1
+maps/twin_bridge 751 x9_tight flash_c | 1 2
+work/terrains/offset 756 x8_space guard_c | 2 1
+work/terrains/offset 751 rushmine_a x8_press | 2 1
+work/terrains/offset 755 guard_b x9_bait | 2 1
+maps/pillars 753 guard_c ritual_c wing_a x9_press | 1 3 2 4
+maps/pillars 758 x9_space boulder_c | 2 1
+maps/pillars 754 x9_tight ritual_c guard_b wing_a | 1 3 4 2
+maps/pillars 756 wing_b boulder_a x10_bait ritual_b | 1 4 3 2
+maps/caldera 753 trap_a x10_bait | 1 2
+maps/twin_bridge 756 flash_c guard_a punch_b x9_base | 1 2 3 4
+maps/glacier 757 wing_c trap_a x8_space tide_b | 3 4 2 1
+maps/twin_bridge 757 x10_wide ritual_b guard_c echo_a | 3 1 4 2
+maps/caldera 753 dart_b x8_press tide_a ritual_a | 4 3 1 2
+work/terrains/spiral 755 x10_base quill_c | 1 2
+maps/caldera 752 x9_base quill_a | 1 2
+work/terrains/offset 755 boulder_c wing_c echo_a x8_base | 4 3 2 1
+work/terrains/offset 751 ritual_a rushmine_b punch_a x9_bait | 3 4 1 2
+maps/caldera 757 guard_c x9_wide | 2 1
+maps/twin_bridge 755 x10_tight guard_c | 1 2
+work/terrains/spiral 758 trap_a x8_wide | 2 1
+work/terrains/offset 752 x10_tight punch_c | 2 1
+work/terrains/spiral 756 echo_c x9_base flash_a trap_a | 4 1 2 3
+work/terrains/offset 753 guard_c x8_tight flash_a ritual_a | 2 4 3 1
+maps/pillars 753 guard_c ritual_c wing_a x8_base | 1 3 2 4
+maps/twin_bridge 751 trap_b rushmine_b x9_space quill_b | 1 4 3 2
+work/terrains/offset 753 guard_c x9_wide flash_a ritual_a | 1 2 3 4
+maps/caldera 752 x10_tight trap_b ritual_c guard_a | 2 3 4 1
+work/terrains/spiral 757 ritual_a quill_b x10_press punch_a | 1 4 3 2
+maps/caldera 753 dart_b x10_bait tide_a ritual_a | 4 3 2 1
+work/terrains/offset 755 guard_b x9_wide | 2 1
+work/terrains/spiral 751 x10_space dart_b guard_b wing_b | 2 4 3 1
+maps/twin_bridge 754 flash_c x9_space trap_c guard_a | 3 2 1 4
+work/terrains/offset 752 x9_bait punch_c | 1 2
+work/terrains/offset 757 guard_a x8_space boulder_b tide_c | 2 1 4 3
+maps/pillars 753 guard_c ritual_c wing_a x8_tight | 4 3 2 1
+work/terrains/offset 757 guard_a x10_bait boulder_b tide_c | 2 1 3 4
+maps/glacier 754 quill_a x10_tight | 2 1
+maps/twin_bridge 757 x8_base ritual_b guard_c echo_a | 2 3 4 1
+work/terrains/offset 756 x8_wide tide_a punch_c quill_a | 2 4 1 3
+work/terrains/offset 758 dart_a ritual_a x10_space rushmine_c | 2 1 3 4
+maps/caldera 754 boulder_b rushmine_a x9_bait quill_a | 3 2 1 4
+maps/twin_bridge 753 x9_press punch_b dart_c rushmine_a | 4 3 1 2
+maps/pillars 751 dart_c x10_wide trap_c tide_a | 4 2 3 1
+maps/caldera 756 x10_tight echo_b dart_a guard_a | 1 3 4 2
+maps/glacier 754 quill_a x9_press | 2 1
+maps/twin_bridge 756 guard_b x10_space | 2 1
+maps/glacier 756 rushmine_a x9_tight | 1 1
+work/terrains/offset 755 boulder_c wing_c echo_a x9_base | 3 1 2 4
+maps/pillars 752 rushmine_c wing_c x10_base quill_b | 2 4 1 3
+maps/glacier 753 x10_press dart_b | 1 2
+maps/pillars 751 punch_c x8_press | 1 2
+maps/pillars 754 x8_bait wing_b | 2 1
+maps/pillars 757 rushmine_a tide_a wing_a x9_wide | 2 3 1 4
+maps/twin_bridge 751 trap_b rushmine_b x10_press quill_b | 1 3 2 4
+maps/twin_bridge 754 dart_b x9_press | 2 1
+maps/pillars 753 rushmine_a x8_press | 2 1
+maps/glacier 754 quill_a x10_space | 2 1
+maps/caldera 754 x8_tight ritual_a | 1 2
+work/terrains/offset 756 x9_wide guard_c | 2 1
+maps/caldera 752 x9_space quill_a | 1 2
+work/terrains/offset 753 echo_c x8_base | 1 2
+maps/twin_bridge 757 x10_tight quill_b | 1 2
+maps/caldera 756 x10_base echo_b dart_a guard_a | 4 1 2 3
+maps/glacier 754 quill_a x10_wide | 2 1
+maps/pillars 751 dart_c x8_press trap_c tide_a | 2 1 4 3
+work/terrains/spiral 755 x10_bait quill_c | 1 2
+maps/caldera 754 boulder_b rushmine_a x9_wide quill_a | 4 3 1 2
+work/terrains/spiral 754 guard_a dart_a boulder_c x10_base | 2 3 4 1
+maps/twin_bridge 756 guard_b x10_press | 1 2
+maps/twin_bridge 758 guard_a x10_wide | 2 1
+maps/twin_bridge 752 echo_c guard_c quill_c x8_tight | 1 4 3 2
+maps/caldera 757 guard_c x9_space | 2 1
+work/terrains/offset 752 x9_bait echo_c guard_b trap_b | 4 3 2 1
+work/terrains/offset 758 x8_bait ritual_c | 1 2
+work/terrains/spiral 757 x10_base echo_b | 2 1
+maps/pillars 752 x8_press boulder_c | 1 2
+maps/caldera 757 boulder_a x9_tight guard_a quill_c | 3 2 1 4
+work/terrains/spiral 758 punch_c rushmine_b quill_a x9_press | 2 3 4 1

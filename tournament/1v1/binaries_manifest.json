@@ -1,0 +1,62 @@
+{
+  "claude_opus": {
+    "rel_path": "contestants/claude_opus/submission/bot.exe",
+    "sha256": "f5755e2774dc322f832b74e24338a05bd38d55c090d3405c8adfccc68afc9ebc",
+    "size": 2680886
+  },
+  "claude_sonnet": {
+    "rel_path": "contestants/claude_sonnet/submission/bot.exe",
+    "sha256": "4f53de545a3aa00474b9c3571dec3b9c39e32fbaaee8e61e9c469bfc15278ab0",
+    "size": 2667620
+  },
+  "deepseek": {
+    "rel_path": "contestants/deepseek/submission/bot.exe",
+    "sha256": "ef94dd7872a7e3f6216ebc1c95f4a06f315db89c3359427ba6e3c3ba9014174d",
+    "size": 2673934
+  },
+  "doubao": {
+    "rel_path": "contestants/doubao/submission/bot.exe",
+    "sha256": "b4b3c094e185c2d824dac5ef90fa7e1946708252096f21e63574f332e5e872ee",
+    "size": 2668378
+  },
+  "gemini_hydrogen": {
+    "rel_path": "contestants/gemini_hydrogen/submission/bot.exe",
+    "sha256": "fe3c4966d0880e89d4091ae0c5bb2cb3d27d248ec22825591371dba9eb6fb02c",
+    "size": 2694967
+  },
+  "gemini_neon": {
+    "rel_path": "contestants/gemini_neon/submission/bot.exe",
+    "sha256": "a111e24e04be7c5f0687d8b73a428248d48983adadcdf3d5821ccb21630dda39",
+    "size": 2735012
+  },
+  "glm_5_4": {
+    "rel_path": "contestants/glm_5_4/submission/bot.exe",
+    "sha256": "c3f0fa818c8e6cb36e66062401e7797b2d59716018fe562a6ac7a5171b181542",
+    "size": 2668088
+  },
+  "gpt_astra": {
+    "rel_path": "contestants/gpt_astra/submission/bot.exe",
+    "sha256": "307eb1672dd639c54fe28fb74c5c65b998708dff5807edf33f09a2bf97a59e0c",
+    "size": 2702505
+  },
+  "gpt_sol": {
+    "rel_path": "contestants/gpt_sol/submission/bot.exe",
+    "sha256": "6791e6209a80775a636a8f77a01c0ae44479d07ba4c9c8536e1755c00fabdb87",
+    "size": 2759960
+  },
+  "kimi_3_1": {
+    "rel_path": "contestants/kimi_3_1/submission/bot.exe",
+    "sha256": "d37edf48b6ae24f9ccd19c5b7f0522e6c33a369668ab8fa8d3d4c581b6833bd7",
+    "size": 2666745
+  },
+  "minimax4": {
+    "rel_path": "contestants/minimax4/submission/bot.exe",
+    "sha256": "984f3dd56e19706e2da1c093d86899af80cd481cb979885cb6b2abd846249b29",
+    "size": 2671281
+  },
+  "step5": {
+    "rel_path": "contestants/step5/submission/bot.exe",
+    "sha256": "7f541b59722f8c901e37c746ee6ea92634f82c329c97bc18e82520746a3b922b",
+    "size": 2669260
+  }
+}

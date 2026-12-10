@@ -1,0 +1,12 @@
+WARLOCK_MAP 1
+name fault
+bounds 36
+island -7.3 1.2 4.8
+island 6.9 -.8 4.5
+island 1.1 7.7 3.5
+bridge 3.6 .95 520
+wall -6.2 2.6 1.1
+wall 6.1 -1.0 .85
+wall -3.9 .8 .62
+ice -5.4 -.4 2
+ice 5.9 1.5 2.2

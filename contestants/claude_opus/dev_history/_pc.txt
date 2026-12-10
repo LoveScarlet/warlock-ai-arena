@@ -1,0 +1,50 @@
+516:     double posCost(Vec p, int k, double R, int tick, const Observation& obs, const std::vector<int>& enemies,
+517:                    const std::vector<Vec>& eNow, int tgt) const {
+518:         const double Rk = ringAt(R, k);
+519:         const double m = margin(p, Rk, tick + k);
+520:         double c = 0;
+521:         if (m < 0) c += 250 + 60 * (-m);
+522:         else if (m < 4.0) c += (4.0 - m) * (4.0 - m) * 7;
+523: 
+524:         const bool ffa = enemies.size() > 1;
+525:         const double pmin = ffa ? PREF_MIN + FFA_PMIN_ADD : PREF_MIN;
+526:         const double pmax = ffa ? PREF_MAX + 2.0 : PREF_MAX;
+527:         const double centerW = ffa ? CENTER_W * FFA_CENTER : CENTER_W;
+528:         for (int s : enemies) {
+529:             const Vec ep = eNow[s];
+530:             const double d = norm(p - ep);
+531:             const double w = (s == tgt) ? 1.0 : 0.6;
+532:             if (d < 16) {
+533:                 const Vec dir = unit(p - ep);
+534:                 const double esc = escapeDist(p, dir, Rk, tick + k, 13.5);
+535:                 c += w * std::max(0.0, 12.5 - esc) * 4.5;
+536:             }
+537:             const double closeW = CLOSE_SCALE ? std::clamp(Rk / 12.0, 0.35, 1.0) : 1.0;
+538:             if (s == tgt) {
+539:                 if (d < pmin) c += (pmin - d) * 8 * closeW;
+540:                 else if (d > pmax) c += (d - pmax) * 2.5;
+541:             } else if (d < pmin) c += (pmin - d) * FFA_OTHER_W * closeW;
+542:         }
+543:         c += centerW * std::max(0.0, 11.0 - m);
+544:         if (!obs.runes.empty()) {
+545:             const auto& r = obs.runes.front();
+546:             if (margin(r.pos, Rk, tick + k) > 1.2) {
+547:                 const double dMe = norm(p - r.pos);
+548:                 double dE = 1e9;
+549:                 for (int s : enemies) dE = std::min(dE, norm(eNow[s] - r.pos));
+550:                 const double myNow = norm(obs.self().pos - r.pos);
+551:                 if (myNow < dE + RUNE_SLACK) c -= RUNE_W * std::max(0.0, 1 - dMe / 18.0) + (dMe < 1.3 ? 10 : 0);
+552:             }
+553:         }
+554:         return c;
+555:     }
+556: 
+557:     // ---------- aiming ----------
+558:     Vec selfAfter(const PlayerView& me, Vec input, int w, double R, int tick) const {
+559:         Vec path[40];
+560:         simSelf(me, input, w, w, R, tick, path);
+561:         return path[w];
+562:     }
+563:     // returns hit quality in [0,1] (0 = cannot), fills aim target
+564:     double aimShot(int s, const PlayerView& me, const PlayerView& e, Vec input, const Observation& obs, Vec& aim, Vec* hitAt = nullptr) const {
+565:         const Skill& sk = SKILLS[s];

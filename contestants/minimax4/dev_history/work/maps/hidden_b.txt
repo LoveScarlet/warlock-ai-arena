@@ -1,0 +1,10 @@
+WARLOCK_MAP 1
+name hidden_b
+bounds 34
+island -9.0  0.0 4.0
+island  9.0  0.0 4.0
+island  0.0  8.5 3.4
+island  0.0 -8.5 3.4
+bridge 3.0 1.2 600
+wall -9.0  0.0 1.0
+wall  9.0  0.0 1.0

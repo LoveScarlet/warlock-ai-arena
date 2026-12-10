@@ -1,0 +1,21 @@
+games=16 wins=10 avg_ticks=748
+ME
+  fireball      casts= 231 hits=  56 rate=0.24 dmg=  648.0
+  frostbolt     casts= 242 hits=  60 rate=0.25 dmg=  300.0
+  magma_orb     casts= 112 hits=  21 rate=0.19 dmg=  269.5
+  meteor        casts=  85 hits=   9 rate=0.11 dmg=  282.4
+  lava kills by ME: 6
+  refl_bounced by ME: 0
+  refl_absorbed by ME: 0
+  refl_wall by ME: 31
+  refl_rush by ME: 0
+OPP
+  fireball      casts= 231 hits=  74 rate=0.32 dmg=  780.0
+  frostbolt     casts= 226 hits=  62 rate=0.27 dmg=  310.0
+  magma_orb     casts= 111 hits=  17 rate=0.15 dmg=  206.5
+  teleport      casts=  74 hits=   0 rate=0.00 dmg=    0.0
+  lava kills by OPP: 5
+  refl_bounced by OPP: 0
+  refl_absorbed by OPP: 0
+  refl_wall by OPP: 80
+  refl_rush by OPP: 0

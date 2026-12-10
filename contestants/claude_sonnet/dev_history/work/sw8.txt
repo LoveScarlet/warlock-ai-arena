@@ -1,0 +1,4 @@
+workers=6
+N2_ASB         total W46 L18 | vs frost_magma: W22 L10 cald:4-4 glac:8-0 pill:5-3 twin:5-3 f0 || vs shield_barrage: W24 L8 cald:6-2 glac:8-0 pill:5-3 twin:5-3 f0  (30s)
+N2_ARB         total W53 L11 | vs frost_magma: W27 L5 cald:6-2 glac:8-0 pill:6-2 twin:7-1 f0 || vs shield_barrage: W26 L6 cald:6-2 glac:8-0 pill:5-3 twin:7-1 f0  (33s)
+DONE

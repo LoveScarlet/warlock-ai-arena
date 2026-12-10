@@ -1,0 +1,36 @@
+errors=0
+TOTAL build\v1.exe: wins 2/24 = 0.08  avg_rank 1.92
+TOTAL fm: wins 22/24 = 0.92  avg_rank 1.08
+  caldera      build\v1.exe: 0/6
+  caldera      fm: 6/6
+  glacier      build\v1.exe: 2/6
+  glacier      fm: 4/6
+  pillars      build\v1.exe: 0/6
+  pillars      fm: 6/6
+  twin_bridge  build\v1.exe: 0/6
+  twin_bridge  fm: 6/6
+
+caldera s1 rot0 ticks=902 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp147:t0:b0:-
+caldera s1 rot1 ticks=934 fm:r1:hp68:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+caldera s2 rot0 ticks=767 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp160:t0:b0:-
+caldera s2 rot1 ticks=1079 fm:r1:hp95:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+caldera s3 rot0 ticks=820 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp107:t0:b0:-
+caldera s3 rot1 ticks=959 fm:r1:hp103:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+glacier s1 rot0 ticks=860 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp8:t0:b0:-
+glacier s1 rot1 ticks=927 fm:r1:hp143:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+glacier s2 rot0 ticks=778 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp127:t0:b0:-
+glacier s2 rot1 ticks=650 fm:r2:hp0:t0:b0:- build\v1.exe:r1:hp146:t0:b0:-
+glacier s3 rot0 ticks=764 build\v1.exe:r1:hp148:t0:b0:- fm:r2:hp0:t0:b0:-
+glacier s3 rot1 ticks=636 fm:r1:hp54:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+pillars s1 rot0 ticks=775 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp157:t0:b0:-
+pillars s1 rot1 ticks=729 fm:r1:hp138:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+pillars s2 rot0 ticks=757 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp160:t0:b0:-
+pillars s2 rot1 ticks=960 fm:r1:hp76:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+pillars s3 rot0 ticks=838 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp160:t0:b0:-
+pillars s3 rot1 ticks=755 fm:r1:hp160:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+twin_bridge s1 rot0 ticks=1058 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp19:t0:b0:-
+twin_bridge s1 rot1 ticks=1038 fm:r1:hp5:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+twin_bridge s2 rot0 ticks=959 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp101:t0:b0:-
+twin_bridge s2 rot1 ticks=883 fm:r1:hp160:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-
+twin_bridge s3 rot0 ticks=861 build\v1.exe:r2:hp0:t0:b0:- fm:r1:hp155:t0:b0:-
+twin_bridge s3 rot1 ticks=830 fm:r1:hp82:t0:b0:- build\v1.exe:r2:hp0:t0:b0:-

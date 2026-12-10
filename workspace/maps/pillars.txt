@@ -1,0 +1,23 @@
+WARLOCK_MAP 1
+name pillars
+bounds 36
+# Inner 6-pillar ring
+wall -3.8 -2.2 0.85
+wall  3.8  2.2 0.85
+wall -3.8  2.2 0.85
+wall  3.8 -2.2 0.85
+wall  0.0  4.4 0.90
+wall  0.0 -4.4 0.90
+# Outer 4 L-shaped stone wall clusters (12 pillars)
+wall -7.5  4.0 0.85
+wall -7.5  5.5 0.85
+wall -6.0  5.5 0.85
+wall  7.5 -4.0 0.85
+wall  7.5 -5.5 0.85
+wall  6.0 -5.5 0.85
+wall  7.5  4.0 0.85
+wall  7.5  5.5 0.85
+wall  6.0  5.5 0.85
+wall -7.5 -4.0 0.85
+wall -7.5 -5.5 0.85
+wall -6.0 -5.5 0.85

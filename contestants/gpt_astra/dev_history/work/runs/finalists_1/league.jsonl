@@ -1,0 +1,360 @@
+{"map": "pillars", "seed": 232, "ranks": {"v2_punch": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v2_punch": 2, "v2_blink": 1}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v2_punch": 1, "v2_blink": 2, "v7b_tide": 3, "v7c_trap": 4}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v8_trap": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v2_blink": 2, "v7c_trap": 3, "v7b_tide": 4, "v2_punch": 1}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v7b_tide": 1, "v2_punch": 4, "v7c_trap": 2, "v2_blink": 3}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v2_blink": 3, "v7b_tide": 2, "v2_punch": 4, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v8_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v8_trap": 4, "v2_blink": 1, "v7c_trap": 3, "v7b_tide": 2}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v8_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v2_punch": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v2_blink": 3, "v8_trap": 2, "v7c_trap": 1, "v7b_tide": 4}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v2_punch": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v7b_tide": 4, "v7c_trap": 2, "v2_blink": 1, "v8_trap": 3}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v8_trap": 1, "v2_punch": 4, "v7c_trap": 2, "v2_blink": 3}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v7c_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v2_punch": 3, "v7b_tide": 2, "v8_trap": 1, "v2_blink": 4}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v7c_trap": 3, "v8_trap": 2, "v7b_tide": 1, "v2_punch": 4}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v7b_tide": 2, "v2_blink": 1}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v8_trap": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v2_blink": 4, "v7b_tide": 3, "v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v7c_trap": 1, "v2_punch": 2, "v7b_tide": 4, "v2_blink": 3}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v7c_trap": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v7b_tide": 3, "v8_trap": 2, "v7c_trap": 1, "v2_blink": 4}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v2_punch": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v7c_trap": 4, "v2_blink": 3, "v7b_tide": 2, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v2_punch": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v7c_trap": 1, "v8_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v2_blink": 4, "v7b_tide": 3, "v8_trap": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v8_trap": 3, "v7b_tide": 1, "v2_punch": 2, "v2_blink": 4}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v2_punch": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v7b_tide": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v8_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v7c_trap": 2, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v8_trap": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v2_punch": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v8_trap": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v7c_trap": 1, "v2_blink": 2, "v7b_tide": 3, "v8_trap": 4}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v2_punch": 2, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v7b_tide": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v2_blink": 4, "v8_trap": 1, "v7b_tide": 2, "v2_punch": 3}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v7b_tide": 1, "v2_punch": 2}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v8_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v7b_tide": 2, "v8_trap": 4, "v2_blink": 1, "v7c_trap": 3}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v2_punch": 1, "v7c_trap": 3, "v2_blink": 2, "v7b_tide": 4}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v7c_trap": 3, "v8_trap": 1, "v7b_tide": 2, "v2_punch": 4}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v2_punch": 4, "v8_trap": 2, "v7c_trap": 3, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v7c_trap": 3, "v2_punch": 2, "v2_blink": 4, "v7b_tide": 1}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v7b_tide": 4, "v7c_trap": 1, "v2_punch": 2, "v2_blink": 3}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v8_trap": 1, "v2_blink": 2, "v2_punch": 3, "v7c_trap": 4}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v8_trap": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v2_punch": 2, "v7b_tide": 1, "v8_trap": 4, "v7c_trap": 3}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v2_punch": 4, "v7c_trap": 2, "v7b_tide": 1, "v8_trap": 3}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v2_punch": 4, "v2_blink": 2, "v7c_trap": 1, "v7b_tide": 3}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v7c_trap": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v2_blink": 4, "v7c_trap": 1, "v7b_tide": 3, "v8_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v2_punch": 4, "v8_trap": 1, "v7b_tide": 3, "v7c_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v7b_tide": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v2_blink": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v8_trap": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v8_trap": 2, "v2_punch": 4, "v2_blink": 1, "v7b_tide": 3}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v8_trap": 1, "v2_punch": 3, "v2_blink": 4, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v2_punch": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v7c_trap": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v7c_trap": 3, "v2_blink": 1, "v2_punch": 4, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v7b_tide": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v2_punch": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v7c_trap": 3, "v2_blink": 2, "v7b_tide": 1, "v2_punch": 4}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v2_punch": 2, "v7c_trap": 1, "v2_blink": 4, "v8_trap": 3}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v2_punch": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v7c_trap": 3, "v7b_tide": 4, "v8_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v2_blink": 2, "v8_trap": 1, "v7b_tide": 4, "v7c_trap": 3}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v2_punch": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v7b_tide": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v2_punch": 2, "v2_blink": 3, "v7c_trap": 4, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v2_punch": 4, "v7c_trap": 3, "v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v8_trap": 1, "v7c_trap": 2, "v2_blink": 3, "v2_punch": 4}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v8_trap": 1, "v7b_tide": 4, "v7c_trap": 2, "v2_punch": 3}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v7b_tide": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v8_trap": 2, "v2_blink": 1}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v7c_trap": 3, "v2_punch": 4, "v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v7b_tide": 2, "v2_blink": 1}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v7b_tide": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v7b_tide": 3, "v2_blink": 4, "v7c_trap": 2, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v8_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v7b_tide": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v7b_tide": 1, "v8_trap": 4, "v7c_trap": 3, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v7c_trap": 2, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v7c_trap": 2, "v2_punch": 4, "v7b_tide": 3, "v8_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v2_punch": 4, "v2_blink": 2, "v8_trap": 3, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v7c_trap": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v8_trap": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v2_punch": 1, "v8_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v2_blink": 4, "v8_trap": 1, "v7c_trap": 3, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v7c_trap": 3, "v7b_tide": 2, "v2_punch": 4, "v2_blink": 1}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v8_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v2_blink": 3, "v7b_tide": 2, "v2_punch": 4, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v8_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v2_punch": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v2_punch": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v7b_tide": 1, "v2_punch": 2}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v2_blink": 1, "v8_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v8_trap": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v7c_trap": 4, "v8_trap": 1, "v2_blink": 3, "v7b_tide": 2}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v2_blink": 3, "v7c_trap": 4, "v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v8_trap": 4, "v7b_tide": 2, "v7c_trap": 3, "v2_blink": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v2_punch": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v8_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v7b_tide": 2, "v8_trap": 3, "v2_punch": 1, "v2_blink": 4}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v7c_trap": 2, "v8_trap": 1, "v7b_tide": 3, "v2_punch": 4}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v2_blink": 1, "v2_punch": 2}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v7b_tide": 2, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v8_trap": 2, "v7b_tide": 3, "v2_punch": 1, "v2_blink": 4}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v7c_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v7c_trap": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v7b_tide": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v8_trap": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v7b_tide": 4, "v2_blink": 3, "v8_trap": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v8_trap": 2, "v7c_trap": 4, "v2_punch": 3, "v2_blink": 1}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v2_punch": 4, "v8_trap": 1, "v2_blink": 3, "v7b_tide": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v2_punch": 4, "v2_blink": 3, "v8_trap": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v8_trap": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v2_blink": 2, "v7c_trap": 3, "v2_punch": 4, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v8_trap": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v7c_trap": 4, "v8_trap": 2, "v2_blink": 3, "v2_punch": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v8_trap": 2, "v2_punch": 4, "v2_blink": 3, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v2_punch": 3, "v2_blink": 4, "v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v2_punch": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v8_trap": 4, "v2_blink": 3, "v7c_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v2_punch": 4, "v7c_trap": 2, "v2_blink": 3, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v7b_tide": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v8_trap": 2, "v2_blink": 1, "v7c_trap": 3, "v7b_tide": 4}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v7c_trap": 1, "v8_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v7b_tide": 1, "v2_punch": 2}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v7b_tide": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v7c_trap": 3, "v2_punch": 1, "v2_blink": 4, "v8_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v7c_trap": 2, "v2_blink": 1}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v7b_tide": 2, "v2_punch": 1, "v2_blink": 3, "v8_trap": 4}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v8_trap": 1, "v7b_tide": 3, "v2_punch": 2, "v7c_trap": 4}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v7b_tide": 1, "v7c_trap": 4, "v8_trap": 3, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v2_blink": 2, "v7b_tide": 1, "v8_trap": 4, "v7c_trap": 3}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v8_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v7b_tide": 1, "v2_punch": 4, "v7c_trap": 2, "v2_blink": 3}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v2_blink": 2, "v7b_tide": 3, "v8_trap": 1, "v2_punch": 4}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v2_blink": 2, "v7b_tide": 3, "v2_punch": 4, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v8_trap": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v7b_tide": 2, "v2_punch": 1}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v2_punch": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v2_punch": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v2_blink": 1, "v7b_tide": 2, "v2_punch": 4, "v7c_trap": 3}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v8_trap": 4, "v2_punch": 3, "v2_blink": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v7c_trap": 1, "v2_blink": 3, "v7b_tide": 2, "v2_punch": 4}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v7b_tide": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v7c_trap": 3, "v7b_tide": 4, "v2_punch": 2, "v2_blink": 1}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v7b_tide": 1, "v2_punch": 2}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v8_trap": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v2_punch": 1, "v8_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v2_punch": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v7b_tide": 4, "v8_trap": 1, "v2_punch": 3, "v7c_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v7b_tide": 3, "v8_trap": 4, "v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v2_blink": 2, "v7c_trap": 1, "v7b_tide": 4, "v2_punch": 3}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v2_punch": 3, "v8_trap": 2, "v7c_trap": 4, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v8_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v2_blink": 2, "v8_trap": 4, "v7b_tide": 1, "v2_punch": 3}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v2_punch": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v7b_tide": 2, "v2_blink": 1}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v8_trap": 1, "v2_punch": 2, "v7c_trap": 3, "v7b_tide": 4}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v7b_tide": 1, "v2_punch": 4, "v8_trap": 3, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v2_blink": 2, "v7c_trap": 1, "v2_punch": 3, "v8_trap": 4}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "pillars", "seed": 233, "ranks": {"v2_blink": 3, "v7b_tide": 2, "v7c_trap": 4, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v7c_trap": 1, "v2_blink": 2, "v8_trap": 4, "v2_punch": 3}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v7b_tide": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v8_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v7c_trap": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v2_punch": 2, "v2_blink": 1, "v7c_trap": 3, "v8_trap": 4}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v2_blink": 3, "v7c_trap": 1, "v8_trap": 2, "v7b_tide": 4}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v7b_tide": 2, "v8_trap": 3, "v2_punch": 4, "v2_blink": 1}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v8_trap": 1, "v2_punch": 4, "v2_blink": 3, "v7b_tide": 2}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v8_trap": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v2_punch": 2, "v8_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v8_trap": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v2_punch": 3, "v2_blink": 4, "v7b_tide": 2, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v7b_tide": 1, "v2_punch": 4, "v2_blink": 3, "v7c_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v7c_trap": 1, "v8_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v7c_trap": 2, "v8_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v2_punch": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v8_trap": 1, "v2_blink": 3, "v7c_trap": 2, "v2_punch": 4}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v7b_tide": 3, "v2_punch": 4, "v8_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v8_trap": 3, "v7c_trap": 4, "v7b_tide": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v7c_trap": 1, "v7b_tide": 2, "v2_punch": 4, "v2_blink": 3}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v7b_tide": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v2_punch": 2, "v7c_trap": 4, "v8_trap": 1, "v7b_tide": 3}, "bad": 0}
+{"map": "glacier", "seed": 229, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v2_punch": 1, "v8_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v2_blink": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v2_punch": 4, "v7c_trap": 2, "v7b_tide": 2, "v8_trap": 1}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v7b_tide": 2, "v2_punch": 4, "v7c_trap": 3, "v2_blink": 1}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v8_trap": 4, "v7b_tide": 2, "v2_punch": 3, "v2_blink": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v7b_tide": 1, "v2_punch": 2}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "glacier", "seed": 233, "ranks": {"v7b_tide": 2, "v8_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v8_trap": 1, "v2_blink": 3, "v7b_tide": 2, "v7c_trap": 4}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v7c_trap": 4, "v7b_tide": 2, "v8_trap": 1, "v2_blink": 3}, "bad": 0}
+{"map": "twin_bridge", "seed": 229, "ranks": {"v8_trap": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v2_punch": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "pillars", "seed": 232, "ranks": {"v2_punch": 3, "v7c_trap": 4, "v8_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v8_trap": 4, "v2_punch": 1, "v7c_trap": 3, "v7b_tide": 2}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v2_blink": 2, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v8_trap": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v7c_trap": 2, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 232, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v2_blink": 2, "v2_punch": 1}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v7c_trap": 1, "v2_blink": 4, "v8_trap": 2, "v2_punch": 3}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v2_punch": 4, "v7b_tide": 2, "v8_trap": 3, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v2_blink": 3, "v7c_trap": 1, "v2_punch": 4, "v7b_tide": 2}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v7b_tide": 4, "v8_trap": 3, "v2_blink": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v7b_tide": 2, "v2_punch": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v7b_tide": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 231, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "glacier", "seed": 230, "ranks": {"v7c_trap": 4, "v2_blink": 1, "v8_trap": 3, "v7b_tide": 2}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v8_trap": 2, "v2_blink": 1}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v7c_trap": 4, "v8_trap": 3, "v2_punch": 2, "v2_blink": 1}, "bad": 0}
+{"map": "caldera", "seed": 233, "ranks": {"v7b_tide": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v8_trap": 2, "v7c_trap": 1, "v7b_tide": 4, "v2_punch": 3}, "bad": 0}
+{"map": "glacier", "seed": 231, "ranks": {"v7b_tide": 2, "v2_punch": 3, "v7c_trap": 4, "v8_trap": 1}, "bad": 0}
+{"map": "caldera", "seed": 228, "ranks": {"v8_trap": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v2_punch": 1, "v2_blink": 2}, "bad": 0}
+{"map": "caldera", "seed": 230, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v7c_trap": 1, "v2_punch": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v7c_trap": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v7b_tide": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 229, "ranks": {"v2_blink": 1, "v7b_tide": 2}, "bad": 0}
+{"map": "pillars", "seed": 229, "ranks": {"v7c_trap": 1, "v2_blink": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 233, "ranks": {"v7b_tide": 1, "v2_punch": 4, "v2_blink": 2, "v8_trap": 3}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v2_blink": 2, "v7b_tide": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 230, "ranks": {"v7b_tide": 1, "v7c_trap": 2}, "bad": 0}
+{"map": "twin_bridge", "seed": 232, "ranks": {"v7b_tide": 1, "v8_trap": 2}, "bad": 0}
+{"map": "glacier", "seed": 232, "ranks": {"v7c_trap": 2, "v2_punch": 1}, "bad": 0}
+{"map": "caldera", "seed": 231, "ranks": {"v7b_tide": 1, "v2_punch": 3, "v2_blink": 2, "v7c_trap": 4}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v2_punch": 2, "v7c_trap": 1}, "bad": 0}
+{"map": "twin_bridge", "seed": 228, "ranks": {"v2_punch": 3, "v7c_trap": 1, "v8_trap": 2, "v7b_tide": 4}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v2_punch": 1, "v8_trap": 2}, "bad": 0}
+{"map": "pillars", "seed": 231, "ranks": {"v2_blink": 1, "v7b_tide": 2, "v8_trap": 3, "v7c_trap": 4}, "bad": 0}
+{"map": "glacier", "seed": 228, "ranks": {"v2_blink": 2, "v8_trap": 1, "v2_punch": 4, "v7c_trap": 3}, "bad": 0}
+{"map": "pillars", "seed": 230, "ranks": {"v7b_tide": 2, "v8_trap": 1}, "bad": 0}
+{"map": "pillars", "seed": 228, "ranks": {"v7b_tide": 3, "v2_punch": 4, "v8_trap": 1, "v2_blink": 2}, "bad": 0}

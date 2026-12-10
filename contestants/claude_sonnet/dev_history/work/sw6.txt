@@ -1,0 +1,3 @@
+workers=6
+N2_AMB         total W40 L24 | vs frost_magma: W22 L10 cald:4-4 glac:6-2 pill:6-2 twin:6-2 f0 || vs shield_barrage: W18 L14 cald:5-3 glac:6-2 pill:2-6 twin:5-3 f0  (149s)
+DONE

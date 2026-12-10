@@ -1,0 +1,4 @@
+{"map": "shelf", "n": 4, "seed": 263, "seat": 2, "op": 0, "rank": 1, "hp": 54.9, "ticks": 831, "lava": 97.2, "bad": 0, "opp": "v7b_tide,v2_punch,v2_blink"}
+{"map": "fault", "n": 4, "seed": 263, "seat": 0, "op": 0, "rank": 2, "hp": 0, "ticks": 965, "lava": 104.8, "bad": 0, "opp": "v2_punch,v2_blink,v7b_tide"}
+{"map": "offset", "n": 4, "seed": 263, "seat": 3, "op": 0, "rank": 3, "hp": 0, "ticks": 961, "lava": 30.6, "bad": 0, "opp": "v7b_tide,v2_punch,v2_blink"}
+{"map": "spiral", "n": 4, "seed": 263, "seat": 1, "op": 0, "rank": 3, "hp": 0, "ticks": 771, "lava": 38.4, "bad": 0, "opp": "v2_blink,v7b_tide,v2_punch"}

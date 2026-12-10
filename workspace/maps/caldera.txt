@@ -1,0 +1,3 @@
+WARLOCK_MAP 1
+name caldera
+bounds 36

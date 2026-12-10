@@ -1,0 +1,28 @@
+errors=0
+TOTAL submission\bot.exe: wins 10/16 = 0.62  avg_rank 1.38
+TOTAL fm: wins 6/16 = 0.38  avg_rank 1.62
+  caldera      fm: 0/4
+  caldera      submission\bot.exe: 4/4
+  glacier      fm: 2/4
+  glacier      submission\bot.exe: 2/4
+  pillars      fm: 2/4
+  pillars      submission\bot.exe: 2/4
+  twin_bridge  fm: 2/4
+  twin_bridge  submission\bot.exe: 2/4
+
+caldera s7 rot0 ticks=874 submission\bot.exe:r1:hp116:t0:b0:- fm:r2:hp0:t0:b0:-
+caldera s7 rot1 ticks=498 fm:r2:hp0:t0:b0:- submission\bot.exe:r1:hp143:t0:b0:-
+caldera s8 rot0 ticks=694 submission\bot.exe:r1:hp155:t0:b0:- fm:r2:hp0:t0:b0:-
+caldera s8 rot1 ticks=988 fm:r2:hp0:t0:b0:- submission\bot.exe:r1:hp36:t0:b0:-
+glacier s7 rot0 ticks=788 submission\bot.exe:r1:hp143:t0:b0:- fm:r2:hp0:t0:b0:-
+glacier s7 rot1 ticks=755 fm:r1:hp110:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:-
+glacier s8 rot0 ticks=862 submission\bot.exe:r2:hp0:t0:b0:- fm:r1:hp134:t0:b0:-
+glacier s8 rot1 ticks=840 fm:r2:hp0:t0:b0:- submission\bot.exe:r1:hp133:t0:b0:-
+pillars s7 rot0 ticks=923 submission\bot.exe:r2:hp0:t0:b0:- fm:r1:hp77:t0:b0:-
+pillars s7 rot1 ticks=962 fm:r2:hp0:t0:b0:- submission\bot.exe:r1:hp87:t0:b0:-
+pillars s8 rot0 ticks=1104 submission\bot.exe:r2:hp0:t0:b0:- fm:r1:hp86:t0:b0:-
+pillars s8 rot1 ticks=958 fm:r2:hp0:t0:b0:- submission\bot.exe:r1:hp78:t0:b0:-
+twin_bridge s7 rot0 ticks=882 submission\bot.exe:r1:hp110:t0:b0:- fm:r2:hp0:t0:b0:-
+twin_bridge s7 rot1 ticks=773 fm:r1:hp160:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:-
+twin_bridge s8 rot0 ticks=940 submission\bot.exe:r2:hp0:t0:b0:- fm:r1:hp94:t0:b0:-
+twin_bridge s8 rot1 ticks=769 fm:r2:hp0:t0:b0:- submission\bot.exe:r1:hp113:t0:b0:-

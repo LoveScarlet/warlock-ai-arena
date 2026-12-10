@@ -1,0 +1,4 @@
+sweep D seeds=1-20 start 02:16:53
+str25      STRAFE_W=2.5                             total 136/320 = 0.425 | fm 58/160 [caldera=18/40; glacier=28/40; pillars=5/40; twin_bridge=7/40] sb 78/160 [caldera=24/40; glacier=21/40; pillars=8/40; twin_bridge=25/40]  (02:21:01)
+pref59     PREF_MIN=5.0,PREF_MAX=9.0                total 151/320 = 0.472 | fm 71/160 [caldera=16/40; glacier=28/40; pillars=13/40; twin_bridge=14/40] sb 80/160 [caldera=20/40; glacier=27/40; pillars=12/40; twin_bridge=21/40]  (02:24:01)
+done 02:24:01

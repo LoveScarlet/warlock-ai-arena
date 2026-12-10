@@ -1,0 +1,6 @@
+keys=['seat', 'team', 'alive', 'hp', 'pos', 'velocity', 'knockback', 'cast', 'cast_end', 'aim', 'target', 'gcd_end', 'shield_end', 'slow_end', 'armor_end', 'rush_end', 'lava']
+n=7: d=0.0: hit0.48 err1.09 | d=0.5: hit0.52 err1.02 | d=0.8: hit0.67 err0.92 | d=0.9: hit0.65 err0.91 | d=0.94: hit0.65 err0.93 | d=0.97: hit0.63 err0.95 | d=1.0: hit0.61 err0.99
+n=10: d=0.0: hit0.32 err1.53 | d=0.5: hit0.34 err1.47 | d=0.8: hit0.38 err1.37 | d=0.9: hit0.44 err1.34 | d=0.94: hit0.46 err1.37 | d=0.97: hit0.44 err1.42 | d=1.0: hit0.39 err1.51
+n=13: d=0.0: hit0.21 err1.92 | d=0.5: hit0.22 err1.87 | d=0.8: hit0.26 err1.77 | d=0.9: hit0.28 err1.75 | d=0.94: hit0.31 err1.79 | d=0.97: hit0.30 err1.86 | d=1.0: hit0.24 err2.02
+n=17: d=0.0: hit0.14 err2.37 | d=0.5: hit0.15 err2.32 | d=0.8: hit0.16 err2.23 | d=0.9: hit0.16 err2.22 | d=0.94: hit0.19 err2.27 | d=0.97: hit0.19 err2.39 | d=1.0: hit0.14 err2.67
+n=27: d=0.0: hit0.09 err3.25 | d=0.5: hit0.10 err3.19 | d=0.8: hit0.11 err3.07 | d=0.9: hit0.08 err3.03 | d=0.94: hit0.06 err3.13 | d=0.97: hit0.05 err3.40 | d=1.0: hit0.04 err4.13

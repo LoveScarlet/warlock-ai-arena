@@ -1,0 +1,13 @@
+WARLOCK_MAP 1
+name twin_bridge
+bounds 36
+island -6.3 0 5.2
+island  6.3 0 5.2
+bridge 2.9 1.35 880
+# Island cover pillars (3 per island)
+wall -4.8  2.2 0.80
+wall -4.8 -2.2 0.80
+wall -8.0  0.0 0.95
+wall  4.8  2.2 0.80
+wall  4.8 -2.2 0.80
+wall  8.0  0.0 0.95

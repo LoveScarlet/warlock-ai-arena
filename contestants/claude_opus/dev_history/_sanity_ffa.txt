@@ -1,0 +1,33 @@
+errors=0
+TOTAL submission\bot.exe: wins 3/16 = 0.19  avg_rank 2.56
+TOTAL fm: wins 6/16 = 0.38  avg_rank 2.31
+TOTAL sb: wins 4/16 = 0.25  avg_rank 2.62
+  caldera      fm: 2/4
+  caldera      sb: 1/4
+  caldera      submission\bot.exe: 1/4
+  glacier      fm: 1/4
+  glacier      sb: 1/4
+  glacier      submission\bot.exe: 2/4
+  pillars      fm: 2/4
+  pillars      sb: 1/4
+  pillars      submission\bot.exe: 0/4
+  twin_bridge  fm: 1/4
+  twin_bridge  sb: 1/4
+  twin_bridge  submission\bot.exe: 0/4
+
+caldera s3 rot0 ticks=1027 submission\bot.exe:r4:hp0:t0:b0:- fm:r2:hp0:t0:b0:- sb:r3:hp0:t0:b0:- fm:r1:hp89:t0:b0:-
+caldera s3 rot1 ticks=1124 fm:r3:hp0:t0:b0:- sb:r4:hp0:t0:b0:- fm:r2:hp0:t0:b0:- submission\bot.exe:r1:hp70:t0:b0:-
+caldera s3 rot2 ticks=1029 sb:r1:hp77:t0:b0:- fm:r3:hp0:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:- fm:r4:hp0:t0:b0:-
+caldera s3 rot3 ticks=1182 fm:r4:hp0:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:- fm:r1:hp3:t0:b0:- sb:r3:hp0:t0:b0:-
+glacier s3 rot0 ticks=919 submission\bot.exe:r3:hp0:t0:b0:- fm:r2:hp0:t0:b0:- sb:r4:hp0:t0:b0:- fm:r1:hp148:t0:b0:-
+glacier s3 rot1 ticks=960 fm:r2:hp0:t0:b0:- sb:r1:hp119:t0:b0:- fm:r4:hp0:t0:b0:- submission\bot.exe:r3:hp0:t0:b0:-
+glacier s3 rot2 ticks=1014 sb:r3:hp0:t0:b0:- fm:r4:hp0:t0:b0:- submission\bot.exe:r1:hp79:t0:b0:- fm:r2:hp0:t0:b0:-
+glacier s3 rot3 ticks=1072 fm:r3:hp0:t0:b0:- submission\bot.exe:r1:hp17:t0:b0:- fm:r2:hp0:t0:b0:- sb:r4:hp0:t0:b0:-
+pillars s3 rot0 ticks=1118 submission\bot.exe:r2:hp0:t0:b0:- fm:r4:hp0:t0:b0:- sb:r3:hp0:t0:b0:- fm:r1:hp21:t0:b0:-
+pillars s3 rot1 ticks=1035 fm:r1:hp132:t0:b0:- sb:r3:hp0:t0:b0:- fm:r4:hp0:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:-
+pillars s3 rot2 ticks=959 sb:r4:hp0:t0:b0:- fm:r2:hp0:t0:b0:- submission\bot.exe:r3:hp0:t0:b0:- fm:r1:hp148:t0:b0:-
+pillars s3 rot3 ticks=886 fm:r3:hp0:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:- fm:r4:hp0:t0:b0:- sb:r1:hp116:t0:b0:-
+twin_bridge s3 rot0 ticks=1000 submission\bot.exe:r4:hp0:t0:b0:- fm:r1:hp160:t0:b0:- sb:r3:hp0:t0:b0:- fm:r2:hp0:t0:b0:-
+twin_bridge s3 rot1 ticks=943 fm:r2:hp0:t0:b0:- sb:r1:hp95:t0:b0:- fm:r4:hp0:t0:b0:- submission\bot.exe:r3:hp0:t0:b0:-
+twin_bridge s3 rot2 ticks=1060 sb:r2:hp0:t0:b0:- fm:r3:hp0:t0:b0:- submission\bot.exe:r4:hp0:t0:b0:- fm:r1:hp160:t0:b0:-
+twin_bridge s3 rot3 ticks=951 fm:r1:hp160:t0:b0:- submission\bot.exe:r4:hp0:t0:b0:- fm:r3:hp0:t0:b0:- sb:r2:hp0:t0:b0:-

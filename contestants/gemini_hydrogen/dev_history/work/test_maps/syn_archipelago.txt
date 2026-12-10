@@ -1,0 +1,12 @@
+WARLOCK_MAP 1
+name syn_archipelago
+bounds 36
+island  0.0  0.0 3.2
+island -7.5  0.0 4.0
+island  7.5  0.0 4.0
+island  0.0  7.5 3.6
+island  0.0 -7.5 3.6
+bridge 4.2 1.1 560
+ice 0.0 0.0 2.4
+wall -7.5 0.0 0.85
+wall  7.5 0.0 0.85

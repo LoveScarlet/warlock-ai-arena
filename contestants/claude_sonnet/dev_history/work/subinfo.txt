@@ -1,0 +1,6 @@
+01:47:27
+cpp 28921 01:45:53
+exe 2667620 01:46:03
+notes 7374 01:47:16
+same_as_work_copy True
+bot.cpp,bot.exe,notes.md

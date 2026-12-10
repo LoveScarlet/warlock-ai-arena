@@ -1,0 +1,4 @@
+sweep FG seeds=11-20 start 02:28:29
+fin                                                 | ME: wins 27/160 = 0.17  avg_rank 2.57 | fm: wins 43/160 = 0.27  avg_rank 2.48 | sb: wins 44/160 = 0.28  avg_rank 2.56 | [caldera=8/40; glacier=8/40; pillars=9/40; twin_bridge=2/40]  (02:30:04)
+both       FFA_OTHER_W=8.0                          | ME: wins 41/160 = 0.26  avg_rank 2.33 | fm: wins 43/160 = 0.27  avg_rank 2.48 | sb: wins 43/160 = 0.27  avg_rank 2.53 | [caldera=17/40; glacier=11/40; pillars=6/40; twin_bridge=7/40]  (02:31:38)
+done 02:31:38

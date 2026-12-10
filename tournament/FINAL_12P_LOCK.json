@@ -1,0 +1,579 @@
+{
+  "locked_at": "2026-12-10 22:50:38+08:00",
+  "status": "FINAL_LOCKED_12P",
+  "total_matches": 27720,
+  "matches_1v1": 15840,
+  "matches_4p_ffa": 11880,
+  "errors_1v1": 0,
+  "errors_4p_ffa": 0,
+  "astra_final_audit": {
+    "bot_cpp_sha256": "83b3635be4deffffd193402ac2e610c9baeed203ddb30098741b647084fd3878",
+    "bot_exe_sha256": "307eb1672dd639c54fe28fb74c5c65b998708dff5807edf33f09a2bf97a59e0c",
+    "notes_md_sha256": "3507f703d767d50ae02cdb161ec6c1a592bfbc068f9cf7cdab9a9763ad1d9ec6",
+    "notes_mtime": "2026-12-10 22:45:29",
+    "binary_matched_pretest": true,
+    "repo_boundary_clean": true
+  },
+  "skill_popularity": {
+    "爆裂魔雷": 6,
+    "闪现": 5,
+    "寒冰箭": 4,
+    "疾风冲锋": 4,
+    "闪电链": 4,
+    "奥术追踪弹": 3,
+    "反射护盾": 2,
+    "回旋飞刃": 2,
+    "烈风推波": 2,
+    "天降陨石": 1,
+    "引力黑洞": 1,
+    "御风微步": 1,
+    "熔岩重球": 1
+  },
+  "niche_skills_le2": [
+    "反射护盾",
+    "回旋飞刃",
+    "天降陨石",
+    "引力黑洞",
+    "御风微步",
+    "烈风推波",
+    "熔岩重球"
+  ],
+  "standings_strict_composite": [
+    {
+      "id": "gpt_astra",
+      "name": "GPT-6.2 Astra",
+      "skills": [
+        "天降陨石",
+        "奥术追踪弹",
+        "爆裂魔雷"
+      ],
+      "niche_skills": [
+        "天降陨石"
+      ],
+      "niche_mult": 1.2,
+      "v1_w": 2224,
+      "v1_l": 416,
+      "v1_d": 0,
+      "v1_wr": 84.24,
+      "ffa_first": 2611.0,
+      "ffa_win_pct": 65.93,
+      "ffa_avg_rank": 1.536,
+      "ffa_pts_pct": 82.12,
+      "raw_composite": 83.18,
+      "strict_bonus_composite": 98.2,
+      "raw_rank": 1,
+      "final_rank": 2
+    },
+    {
+      "id": "gemini_neon",
+      "name": "Gemini 4 Neon",
+      "skills": [
+        "引力黑洞",
+        "奥术追踪弹",
+        "御风微步"
+      ],
+      "niche_skills": [
+        "引力黑洞",
+        "御风微步"
+      ],
+      "niche_mult": 1.4,
+      "v1_w": 2071,
+      "v1_l": 568,
+      "v1_d": 1,
+      "v1_wr": 78.47,
+      "ffa_first": 2000.5,
+      "ffa_win_pct": 50.52,
+      "ffa_avg_rank": 1.853,
+      "ffa_pts_pct": 71.57,
+      "raw_composite": 75.02,
+      "strict_bonus_composite": 100.81,
+      "raw_rank": 2,
+      "final_rank": 1
+    },
+    {
+      "id": "claude_opus",
+      "name": "Claude Opus 5.5",
+      "skills": [
+        "爆裂魔雷",
+        "闪电链",
+        "闪现"
+      ],
+      "niche_skills": [],
+      "niche_mult": 1.0,
+      "v1_w": 1740,
+      "v1_l": 900,
+      "v1_d": 0,
+      "v1_wr": 65.91,
+      "ffa_first": 1449.5,
+      "ffa_win_pct": 36.6,
+      "ffa_avg_rank": 1.966,
+      "ffa_pts_pct": 67.8,
+      "raw_composite": 66.85,
+      "strict_bonus_composite": 66.85,
+      "raw_rank": 3,
+      "final_rank": 4
+    },
+    {
+      "id": "gemini_hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "skills": [
+        "寒冰箭",
+        "爆裂魔雷",
+        "闪现"
+      ],
+      "niche_skills": [],
+      "niche_mult": 1.0,
+      "v1_w": 1642,
+      "v1_l": 996,
+      "v1_d": 2,
+      "v1_wr": 62.23,
+      "ffa_first": 1713.5,
+      "ffa_win_pct": 43.27,
+      "ffa_avg_rank": 1.973,
+      "ffa_pts_pct": 67.56,
+      "raw_composite": 64.9,
+      "strict_bonus_composite": 64.9,
+      "raw_rank": 4,
+      "final_rank": 5
+    },
+    {
+      "id": "gpt_sol",
+      "name": "GPT-6.2 Sol",
+      "skills": [
+        "烈风推波",
+        "回旋飞刃",
+        "疾风冲锋"
+      ],
+      "niche_skills": [
+        "烈风推波",
+        "回旋飞刃"
+      ],
+      "niche_mult": 1.4,
+      "v1_w": 1386,
+      "v1_l": 1253,
+      "v1_d": 1,
+      "v1_wr": 52.52,
+      "ffa_first": 1188.0,
+      "ffa_win_pct": 30.0,
+      "ffa_avg_rank": 2.322,
+      "ffa_pts_pct": 55.93,
+      "raw_composite": 54.22,
+      "strict_bonus_composite": 70.73,
+      "raw_rank": 5,
+      "final_rank": 3
+    },
+    {
+      "id": "claude_sonnet",
+      "name": "Claude Sonnet 5.5",
+      "skills": [
+        "奥术追踪弹",
+        "疾风冲锋",
+        "回旋飞刃"
+      ],
+      "niche_skills": [
+        "回旋飞刃"
+      ],
+      "niche_mult": 1.2,
+      "v1_w": 1583,
+      "v1_l": 1056,
+      "v1_d": 1,
+      "v1_wr": 59.98,
+      "ffa_first": 727.5,
+      "ffa_win_pct": 18.37,
+      "ffa_avg_rank": 2.788,
+      "ffa_pts_pct": 40.41,
+      "raw_composite": 50.19,
+      "strict_bonus_composite": 58.03,
+      "raw_rank": 6,
+      "final_rank": 6
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "skills": [
+        "疾风冲锋",
+        "烈风推波",
+        "爆裂魔雷"
+      ],
+      "niche_skills": [
+        "烈风推波"
+      ],
+      "niche_mult": 1.2,
+      "v1_w": 1462,
+      "v1_l": 1178,
+      "v1_d": 0,
+      "v1_wr": 55.38,
+      "ffa_first": 656.0,
+      "ffa_win_pct": 16.57,
+      "ffa_avg_rank": 2.77,
+      "ffa_pts_pct": 41.0,
+      "raw_composite": 48.19,
+      "strict_bonus_composite": 55.38,
+      "raw_rank": 7,
+      "final_rank": 7
+    },
+    {
+      "id": "glm_5_4",
+      "name": "GLM-5.4",
+      "skills": [
+        "寒冰箭",
+        "闪电链",
+        "反射护盾"
+      ],
+      "niche_skills": [
+        "反射护盾"
+      ],
+      "niche_mult": 1.2,
+      "v1_w": 1012,
+      "v1_l": 1626,
+      "v1_d": 2,
+      "v1_wr": 38.37,
+      "ffa_first": 482.0,
+      "ffa_win_pct": 12.17,
+      "ffa_avg_rank": 2.831,
+      "ffa_pts_pct": 38.96,
+      "raw_composite": 38.66,
+      "strict_bonus_composite": 43.71,
+      "raw_rank": 8,
+      "final_rank": 8
+    },
+    {
+      "id": "minimax4",
+      "name": "MiniMax-4",
+      "skills": [
+        "闪现",
+        "闪电链",
+        "爆裂魔雷"
+      ],
+      "niche_skills": [],
+      "niche_mult": 1.0,
+      "v1_w": 1004,
+      "v1_l": 1636,
+      "v1_d": 0,
+      "v1_wr": 38.03,
+      "ffa_first": 340.5,
+      "ffa_win_pct": 8.6,
+      "ffa_avg_rank": 2.891,
+      "ffa_pts_pct": 36.97,
+      "raw_composite": 37.5,
+      "strict_bonus_composite": 37.5,
+      "raw_rank": 9,
+      "final_rank": 9
+    },
+    {
+      "id": "kimi_3_1",
+      "name": "Kimi K3.1",
+      "skills": [
+        "爆裂魔雷",
+        "闪电链",
+        "闪现"
+      ],
+      "niche_skills": [],
+      "niche_mult": 1.0,
+      "v1_w": 1033,
+      "v1_l": 1606,
+      "v1_d": 1,
+      "v1_wr": 39.15,
+      "ffa_first": 352.5,
+      "ffa_win_pct": 8.9,
+      "ffa_avg_rank": 2.95,
+      "ffa_pts_pct": 35.0,
+      "raw_composite": 37.08,
+      "strict_bonus_composite": 37.08,
+      "raw_rank": 10,
+      "final_rank": 10
+    },
+    {
+      "id": "step5",
+      "name": "Step-5",
+      "skills": [
+        "疾风冲锋",
+        "反射护盾",
+        "寒冰箭"
+      ],
+      "niche_skills": [
+        "反射护盾"
+      ],
+      "niche_mult": 1.2,
+      "v1_w": 406,
+      "v1_l": 2234,
+      "v1_d": 0,
+      "v1_wr": 15.38,
+      "ffa_first": 203.0,
+      "ffa_win_pct": 5.13,
+      "ffa_avg_rank": 2.948,
+      "ffa_pts_pct": 35.08,
+      "raw_composite": 25.23,
+      "strict_bonus_composite": 27.28,
+      "raw_rank": 11,
+      "final_rank": 11
+    },
+    {
+      "id": "doubao",
+      "name": "豆包-2.1 Pro",
+      "skills": [
+        "熔岩重球",
+        "寒冰箭",
+        "闪现"
+      ],
+      "niche_skills": [
+        "熔岩重球"
+      ],
+      "niche_mult": 1.2,
+      "v1_w": 273,
+      "v1_l": 2367,
+      "v1_d": 0,
+      "v1_wr": 10.34,
+      "ffa_first": 156.0,
+      "ffa_win_pct": 3.94,
+      "ffa_avg_rank": 3.172,
+      "ffa_pts_pct": 27.6,
+      "raw_composite": 18.97,
+      "strict_bonus_composite": 20.4,
+      "raw_rank": 12,
+      "final_rank": 12
+    }
+  ],
+  "submissions_manifest": {
+    "claude_opus": {
+      "bot.cpp": {
+        "rel_path": "contestants/claude_opus/submission/bot.cpp",
+        "size": 39578,
+        "mtime": "2026-12-08 02:31:49",
+        "sha256": "667feab7aa290eed1cdf52045ef51379155668466bb85fcefc483c4782455cb5"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/claude_opus/submission/bot.exe",
+        "size": 2680886,
+        "mtime": "2026-12-08 02:31:54",
+        "sha256": "f5755e2774dc322f832b74e24338a05bd38d55c090d3405c8adfccc68afc9ebc"
+      },
+      "notes.md": {
+        "rel_path": "contestants/claude_opus/submission/notes.md",
+        "size": 9635,
+        "mtime": "2026-12-08 02:32:26",
+        "sha256": "e331352744c8eda7b3eebbbfbf8e18b4287b77d5b865dcc19fc820e1db603bf2"
+      }
+    },
+    "claude_sonnet": {
+      "bot.cpp": {
+        "rel_path": "contestants/claude_sonnet/submission/bot.cpp",
+        "size": 28921,
+        "mtime": "2026-12-08 01:45:53",
+        "sha256": "cc79e5e5587c582111ec3b8c8fbd028a498b9ca388b23ea54959592aeb86bd7f"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/claude_sonnet/submission/bot.exe",
+        "size": 2667620,
+        "mtime": "2026-12-08 01:46:03",
+        "sha256": "4f53de545a3aa00474b9c3571dec3b9c39e32fbaaee8e61e9c469bfc15278ab0"
+      },
+      "notes.md": {
+        "rel_path": "contestants/claude_sonnet/submission/notes.md",
+        "size": 7443,
+        "mtime": "2026-12-08 01:47:57",
+        "sha256": "aec707a57b993895546eb3e21233169e8990e82031d6f0d8811f4a13f623b2d5"
+      }
+    },
+    "deepseek": {
+      "bot.cpp": {
+        "rel_path": "contestants/deepseek/submission/bot.cpp",
+        "size": 21804,
+        "mtime": "2026-12-07 16:20:55",
+        "sha256": "0e843ce436c6eff27385e8d2018bad651215b27abc0563d81013f0979a4f6481"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/deepseek/submission/bot.exe",
+        "size": 2673934,
+        "mtime": "2026-12-07 16:22:59",
+        "sha256": "ef94dd7872a7e3f6216ebc1c95f4a06f315db89c3359427ba6e3c3ba9014174d"
+      },
+      "notes.md": {
+        "rel_path": "contestants/deepseek/submission/notes.md",
+        "size": 12296,
+        "mtime": "2026-12-07 16:36:24",
+        "sha256": "fe50fc77d07c5b6ab459ee38fea65d17627f835c18c7218f6f6fd416d73db5b0"
+      }
+    },
+    "doubao": {
+      "bot.cpp": {
+        "rel_path": "contestants/doubao/submission/bot.cpp",
+        "size": 32213,
+        "mtime": "2026-12-07 18:26:24",
+        "sha256": "b16802b83a5ef74b9de7d9a7dcc77df42337425413403b9518f29054369835b7"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/doubao/submission/bot.exe",
+        "size": 2668378,
+        "mtime": "2026-12-07 18:30:14",
+        "sha256": "b4b3c094e185c2d824dac5ef90fa7e1946708252096f21e63574f332e5e872ee"
+      },
+      "notes.md": {
+        "rel_path": "contestants/doubao/submission/notes.md",
+        "size": 13986,
+        "mtime": "2026-12-07 18:29:51",
+        "sha256": "c4fa2edcefb3b4ed0c1eed35af0aaf52c407892c94b0fe49b0b01178edae135e"
+      }
+    },
+    "gemini_hydrogen": {
+      "bot.cpp": {
+        "rel_path": "contestants/gemini_hydrogen/submission/bot.cpp",
+        "size": 48785,
+        "mtime": "2026-12-07 23:58:21",
+        "sha256": "bc7dded4ef0d8bc0f93708b178ac3e5f07170b1a75745665bebb37d3978fd568"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/gemini_hydrogen/submission/bot.exe",
+        "size": 2694967,
+        "mtime": "2026-12-07 23:58:42",
+        "sha256": "fe3c4966d0880e89d4091ae0c5bb2cb3d27d248ec22825591371dba9eb6fb02c"
+      },
+      "notes.md": {
+        "rel_path": "contestants/gemini_hydrogen/submission/notes.md",
+        "size": 14351,
+        "mtime": "2026-12-08 00:04:08",
+        "sha256": "e5c08e0463d49dae486245d75c971cb90a985e49cc54de777b6623d9f115b2eb"
+      }
+    },
+    "gemini_neon": {
+      "bot.cpp": {
+        "rel_path": "contestants/gemini_neon/submission/bot.cpp",
+        "size": 82606,
+        "mtime": "2026-12-07 23:00:35",
+        "sha256": "d417dad86845eb4314de23b435837d242f84030b149ee5659a3bbea2bf93fc02"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/gemini_neon/submission/bot.exe",
+        "size": 2735012,
+        "mtime": "2026-12-07 23:00:43",
+        "sha256": "a111e24e04be7c5f0687d8b73a428248d48983adadcdf3d5821ccb21630dda39"
+      },
+      "notes.md": {
+        "rel_path": "contestants/gemini_neon/submission/notes.md",
+        "size": 16150,
+        "mtime": "2026-12-07 23:04:53",
+        "sha256": "7c50d1de948dcc5d4b98dbbb86f645cfdf735c28ac7456643b9df13b554ecfc8"
+      }
+    },
+    "glm_5_4": {
+      "bot.cpp": {
+        "rel_path": "contestants/glm_5_4/submission/bot.cpp",
+        "size": 24686,
+        "mtime": "2026-12-08 00:37:37",
+        "sha256": "67470c1637a7427468895b375ced9bb1fecb87f0542a948b39bf46b90045faa3"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/glm_5_4/submission/bot.exe",
+        "size": 2668088,
+        "mtime": "2026-12-08 00:40:38",
+        "sha256": "c3f0fa818c8e6cb36e66062401e7797b2d59716018fe562a6ac7a5171b181542"
+      },
+      "notes.md": {
+        "rel_path": "contestants/glm_5_4/submission/notes.md",
+        "size": 5106,
+        "mtime": "2026-12-08 00:48:10",
+        "sha256": "51128ba63c86d6881e03023811df04fc7ed190286241e5e03db10a9107a763ba"
+      }
+    },
+    "gpt_astra": {
+      "bot.cpp": {
+        "rel_path": "contestants/gpt_astra/submission/bot.cpp",
+        "size": 52816,
+        "mtime": "2026-12-10 17:48:45",
+        "sha256": "83b3635be4deffffd193402ac2e610c9baeed203ddb30098741b647084fd3878"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/gpt_astra/submission/bot.exe",
+        "size": 2702505,
+        "mtime": "2026-12-10 17:48:56",
+        "sha256": "307eb1672dd639c54fe28fb74c5c65b998708dff5807edf33f09a2bf97a59e0c"
+      },
+      "notes.md": {
+        "rel_path": "contestants/gpt_astra/submission/notes.md",
+        "size": 7913,
+        "mtime": "2026-12-10 22:45:29",
+        "sha256": "3507f703d767d50ae02cdb161ec6c1a592bfbc068f9cf7cdab9a9763ad1d9ec6"
+      }
+    },
+    "gpt_sol": {
+      "bot.cpp": {
+        "rel_path": "contestants/gpt_sol/submission/bot.cpp",
+        "size": 106838,
+        "mtime": "2026-12-07 21:35:46",
+        "sha256": "5884e37546da91d1a30c831c822d7d28918bf2d3b8c1f61e83e894207aa11a45"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/gpt_sol/submission/bot.exe",
+        "size": 2759960,
+        "mtime": "2026-12-07 21:35:46",
+        "sha256": "6791e6209a80775a636a8f77a01c0ae44479d07ba4c9c8536e1755c00fabdb87"
+      },
+      "notes.md": {
+        "rel_path": "contestants/gpt_sol/submission/notes.md",
+        "size": 5356,
+        "mtime": "2026-12-07 21:37:30",
+        "sha256": "794d7b5068d3c165fc98c5a54f84b6bd8c7052117dee861fe6c3effa68307747"
+      }
+    },
+    "kimi_3_1": {
+      "bot.cpp": {
+        "rel_path": "contestants/kimi_3_1/submission/bot.cpp",
+        "size": 19897,
+        "mtime": "2026-12-07 13:33:39",
+        "sha256": "dc711cc42787c6710d35cff9aa86e9699efa72f497087edac1c878f088f1bf4e"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/kimi_3_1/submission/bot.exe",
+        "size": 2666745,
+        "mtime": "2026-12-07 13:41:49",
+        "sha256": "d37edf48b6ae24f9ccd19c5b7f0522e6c33a369668ab8fa8d3d4c581b6833bd7"
+      },
+      "notes.md": {
+        "rel_path": "contestants/kimi_3_1/submission/notes.md",
+        "size": 5622,
+        "mtime": "2026-12-07 13:43:08",
+        "sha256": "190f6af3a3cd0e36d62dd702f7e0bb1d1926b973c89828d1de9449ef631be1db"
+      }
+    },
+    "minimax4": {
+      "bot.cpp": {
+        "rel_path": "contestants/minimax4/submission/bot.cpp",
+        "size": 31601,
+        "mtime": "2026-12-07 20:14:17",
+        "sha256": "2cea9e5b19349698af69be19660047ee8742f94e31d2e3e14c764544f5281a04"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/minimax4/submission/bot.exe",
+        "size": 2671281,
+        "mtime": "2026-12-07 20:14:22",
+        "sha256": "984f3dd56e19706e2da1c093d86899af80cd481cb979885cb6b2abd846249b29"
+      },
+      "notes.md": {
+        "rel_path": "contestants/minimax4/submission/notes.md",
+        "size": 12675,
+        "mtime": "2026-12-07 20:30:46",
+        "sha256": "19c538fa66bb9ef6d34bb136310dfa73247c741574216b56d936f1d61ce00b97"
+      }
+    },
+    "step5": {
+      "bot.cpp": {
+        "rel_path": "contestants/step5/submission/bot.cpp",
+        "size": 22262,
+        "mtime": "2026-12-08 22:22:39",
+        "sha256": "feb29db92cf72614994659ca6eeba64119aa2db20141ac216e6dc53bbb9269de"
+      },
+      "bot.exe": {
+        "rel_path": "contestants/step5/submission/bot.exe",
+        "size": 2669260,
+        "mtime": "2026-12-08 22:22:48",
+        "sha256": "7f541b59722f8c901e37c746ee6ea92634f82c329c97bc18e82520746a3b922b"
+      },
+      "notes.md": {
+        "rel_path": "contestants/step5/submission/notes.md",
+        "size": 3490,
+        "mtime": "2026-12-08 22:25:46",
+        "sha256": "575139866c755f5fb643ef101b6766cee212b72952f7e4ac35ffbee3edf159ed"
+      }
+    }
+  }
+}

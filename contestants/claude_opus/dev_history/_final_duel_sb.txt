@@ -1,0 +1,36 @@
+errors=0
+TOTAL submission\bot.exe: wins 15/24 = 0.62  avg_rank 1.38
+TOTAL sb: wins 9/24 = 0.38  avg_rank 1.62
+  caldera      sb: 1/6
+  caldera      submission\bot.exe: 5/6
+  glacier      sb: 2/6
+  glacier      submission\bot.exe: 4/6
+  pillars      sb: 4/6
+  pillars      submission\bot.exe: 2/6
+  twin_bridge  sb: 2/6
+  twin_bridge  submission\bot.exe: 4/6
+
+caldera s1 rot0 ticks=710 submission\bot.exe:r1:hp85:t0:b0:- sb:r2:hp0:t0:b0:-
+caldera s1 rot1 ticks=603 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp103:t0:b0:-
+caldera s2 rot0 ticks=821 submission\bot.exe:r2:hp0:t0:b0:- sb:r1:hp150:t0:b0:-
+caldera s2 rot1 ticks=435 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp160:t0:b0:-
+caldera s3 rot0 ticks=993 submission\bot.exe:r1:hp89:t0:b0:- sb:r2:hp0:t0:b0:-
+caldera s3 rot1 ticks=987 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp114:t0:b0:-
+glacier s1 rot0 ticks=746 submission\bot.exe:r1:hp142:t0:b0:- sb:r2:hp0:t0:b0:-
+glacier s1 rot1 ticks=873 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp109:t0:b0:-
+glacier s2 rot0 ticks=677 submission\bot.exe:r2:hp0:t0:b0:- sb:r1:hp140:t0:b0:-
+glacier s2 rot1 ticks=730 sb:r1:hp130:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:-
+glacier s3 rot0 ticks=934 submission\bot.exe:r1:hp26:t0:b0:- sb:r2:hp0:t0:b0:-
+glacier s3 rot1 ticks=732 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp112:t0:b0:-
+pillars s1 rot0 ticks=1008 submission\bot.exe:r2:hp0:t0:b0:- sb:r1:hp59:t0:b0:-
+pillars s1 rot1 ticks=909 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp54:t0:b0:-
+pillars s2 rot0 ticks=795 submission\bot.exe:r2:hp0:t0:b0:- sb:r1:hp108:t0:b0:-
+pillars s2 rot1 ticks=889 sb:r1:hp31:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:-
+pillars s3 rot0 ticks=1028 submission\bot.exe:r2:hp0:t0:b0:- sb:r1:hp25:t0:b0:-
+pillars s3 rot1 ticks=894 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp65:t0:b0:-
+twin_bridge s1 rot0 ticks=634 submission\bot.exe:r2:hp0:t0:b0:- sb:r1:hp76:t0:b0:-
+twin_bridge s1 rot1 ticks=724 sb:r1:hp88:t0:b0:- submission\bot.exe:r2:hp0:t0:b0:-
+twin_bridge s2 rot0 ticks=947 submission\bot.exe:r1:hp114:t0:b0:- sb:r2:hp0:t0:b0:-
+twin_bridge s2 rot1 ticks=808 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp130:t0:b0:-
+twin_bridge s3 rot0 ticks=732 submission\bot.exe:r1:hp77:t0:b0:- sb:r2:hp0:t0:b0:-
+twin_bridge s3 rot1 ticks=885 sb:r2:hp0:t0:b0:- submission\bot.exe:r1:hp78:t0:b0:-

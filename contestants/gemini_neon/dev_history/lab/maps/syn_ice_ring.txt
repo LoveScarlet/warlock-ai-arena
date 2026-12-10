@@ -1,0 +1,9 @@
+WARLOCK_MAP 1
+name syn_ice_ring
+bounds 36
+# Outer ring ice starting at 45% radius + 4 sparse cover pillars
+ice_from 0.45
+wall -5.0  0.0 0.90
+wall  5.0  0.0 0.90
+wall  0.0 -5.0 0.90
+wall  0.0  5.0 0.90

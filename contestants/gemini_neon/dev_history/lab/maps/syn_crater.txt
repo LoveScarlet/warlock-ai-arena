@@ -1,0 +1,10 @@
+WARLOCK_MAP 1
+name syn_crater
+bounds 36
+# Small central island + outer ring ice + outer pillars (high lava death risk)
+island  0.0  0.0 10.5
+ice_from 0.50
+wall -3.5 -3.5 0.80
+wall  3.5  3.5 0.80
+wall -3.5  3.5 0.80
+wall  3.5 -3.5 0.80

@@ -1,0 +1,18 @@
+WARLOCK_MAP 1
+name glacier
+bounds 36
+# 7 fractured rock/ice islands (no wall obstacles, pure knockback & ice play)
+island  0.0  0.0 6.8
+island -7.8  4.5 4.4
+island  7.8 -4.5 4.4
+island -7.2 -5.8 3.9
+island  7.2  5.8 3.9
+island  0.0  9.2 3.5
+island  0.0 -9.2 3.5
+# Ice patches (high slide friction 0.92)
+ice -7.8  4.5 3.6
+ice  7.8 -4.5 3.6
+ice  0.0  9.2 2.8
+ice  0.0 -9.2 2.8
+ice -2.8 -1.8 2.4
+ice  2.8  1.8 2.4

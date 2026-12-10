@@ -1,0 +1,30 @@
+# Compiled executables & build caches (keep official black-box sparring bots tracked)
+*.exe
+!workspace/bots/sparring_frost_magma.exe
+!workspace/bots/sparring_shield_barrage.exe
+*.o
+*.obj
+*.pdb
+*.dll
+workspace/build/
+build/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Temporary local matches, renders & videos
+workspace/replay.txt
+workspace/stats.json
+*.mp4
+*.wav
+*.blend1
+_tmp/
+
+# Secrets & OS junk
+.env
+.DS_Store
+Thumbs.db

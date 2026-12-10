@@ -1,0 +1,12 @@
+{"map": "dense", "n": 4, "seed": 5467, "seat": 1, "op": 0, "rank": 4, "hp": 0, "ticks": 1090, "lava": 101.5, "bad": 0, "opp": "v2_punch,v2_blink,v7b_tide"}
+{"map": "dense", "n": 4, "seed": 5468, "seat": 3, "op": 0, "rank": 1, "hp": 143.6, "ticks": 1016, "lava": 0, "bad": 0, "opp": "v2_blink,v7b_tide,v2_punch"}
+{"map": "dense", "n": 4, "seed": 5468, "seat": 2, "op": 0, "rank": 1, "hp": 130.8, "ticks": 778, "lava": 0, "bad": 0, "opp": "v2_blink,v7b_tide,v2_punch"}
+{"map": "dense", "n": 4, "seed": 5467, "seat": 2, "op": 0, "rank": 1, "hp": 146.8, "ticks": 904, "lava": 6, "bad": 0, "opp": "v2_punch,v2_blink,v7b_tide"}
+{"map": "dense", "n": 4, "seed": 5469, "seat": 3, "op": 0, "rank": 4, "hp": 0, "ticks": 1040, "lava": 146, "bad": 1, "opp": "v7b_tide,v2_punch,v2_blink"}
+{"map": "dense", "n": 4, "seed": 5469, "seat": 1, "op": 0, "rank": 4, "hp": 0, "ticks": 1126, "lava": 18, "bad": 0, "opp": "v7b_tide,v2_punch,v2_blink"}
+{"map": "dense", "n": 4, "seed": 5467, "seat": 3, "op": 0, "rank": 4, "hp": 0, "ticks": 983, "lava": 61.8, "bad": 0, "opp": "v2_punch,v2_blink,v7b_tide"}
+{"map": "dense", "n": 4, "seed": 5469, "seat": 2, "op": 0, "rank": 1, "hp": 111.2, "ticks": 989, "lava": 7.2, "bad": 0, "opp": "v7b_tide,v2_punch,v2_blink"}
+{"map": "dense", "n": 4, "seed": 5468, "seat": 0, "op": 0, "rank": 2, "hp": 0, "ticks": 805, "lava": 34.8, "bad": 0, "opp": "v2_blink,v7b_tide,v2_punch"}
+{"map": "dense", "n": 4, "seed": 5469, "seat": 0, "op": 0, "rank": 2, "hp": 0, "ticks": 783, "lava": 50.2, "bad": 1, "opp": "v7b_tide,v2_punch,v2_blink"}
+{"map": "dense", "n": 4, "seed": 5467, "seat": 0, "op": 0, "rank": 2, "hp": 0, "ticks": 1131, "lava": 110.4, "bad": 1, "opp": "v2_punch,v2_blink,v7b_tide"}
+{"map": "dense", "n": 4, "seed": 5468, "seat": 1, "op": 0, "rank": 3, "hp": 0, "ticks": 1067, "lava": 57.6, "bad": 1, "opp": "v2_blink,v7b_tide,v2_punch"}

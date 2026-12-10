@@ -1,0 +1,97 @@
+caldera seats=['LRF', 'sparring_frost_magma'] builds=[[0, 6, 5, 1], [0, 1, 7, 12]]
+t   0 R 17.5 s0 (   8.2,   0.0) hp160.0 | s1 (  -8.2,   0.0) hp160.0
+   t0 s0 cast frostbolt
+   t0 s1 cast frostbolt
+   t7 s0 cast lightning
+   t8 s1 cast fireball
+   t14 s0 cast fireball
+t  20 R 17.5 s0 (   4.7,  -0.8) hp160.0 | s1 (  -5.6,   3.1) hp160.0
+   t25 s1 cast magma_orb
+   t37 HIT actor=1 target=0 magma_orb val=14.0 
+t  40 R 17.5 s0 (   4.5,  -4.7) hp146.0 kb30 | s1 (  -5.1,   1.3) hp160.0
+   t50 s0 cast frostbolt
+   t50 s1 cast frostbolt
+t  60 R 17.5 s0 (  11.8, -10.3) hp146.0 kb2 | s1 (  -1.6,   1.3) hp160.0
+   t60 s1 cast fireball
+   t66 s0 cast fireball
+   t66 HIT actor=1 target=0 frostbolt val=5.0 
+   t66 INTERRUPT actor=1 target=0 fireball val=0.0 
+   t73 s0 cast fireball
+t  80 R 17.5 s0 (   8.0, -10.0) hp141.0 | s1 (   0.3,  -2.1) hp160.0
+t 100 R 17.5 s0 (   5.6,  -8.0) hp141.0 | s1 (   2.8,  -1.9) hp160.0
+   t100 s0 cast frostbolt
+   t100 s1 cast frostbolt
+   t112 s0 cast rush
+   t112 s1 cast fireball
+t 120 R 17.5 s0 (   4.8,  -1.3) hp141.0 | s1 (   2.1,  -0.8) hp160.0
+   t120 s0 cast lightning
+   t127 s0 cast fireball
+t 140 R 17.5 s0 (   3.4,   0.6) hp141.0 | s1 (   1.8,  -3.5) hp160.0
+   t145 s1 cast magma_orb
+   t150 s0 cast frostbolt
+   t152 s1 cast frostbolt
+t 160 R 17.5 s0 (   3.7,   0.5) hp141.0 | s1 (   1.7,  -5.1) hp160.0
+   t164 s1 cast fireball
+   t179 s0 cast fireball
+t 180 R 17.2 s0 (   1.2,   1.2) hp141.0 | s1 (   1.3,  -5.5) hp160.0
+   t187 HIT actor=0 target=1 fireball val=12.0 
+t 200 R 16.9 s0 (  -0.4,  -2.5) hp141.0 | s1 (   4.4, -13.2) hp148.0 kb5
+   t200 s0 cast frostbolt
+   t202 s1 cast frostbolt
+   t216 s1 cast fireball
+t 220 R 16.6 s0 (   3.1,  -3.4) hp141.0 | s1 (   5.7, -11.6) hp148.0
+   t221 PICKUP actor=0 target=-1 fireball val=19.0 rune
+   t224 s0 cast lightning
+   t231 s0 cast fireball
+   t238 s0 cast frostbolt
+   t239 HIT actor=0 target=1 fireball val=12.0 
+t 240 R 16.3 s0 (   2.4,  -1.4) hp160.0 | s1 (   2.2,  -9.5) hp136.0 kb24
+   t246 s1 cast teleport
+   t247 TELEPORT actor=1 target=1 teleport val=0.0 
+   t253 s1 cast frostbolt
+t 260 R 16.1 s0 (   1.0,  -1.6) hp160.0 | s1 (   5.5,  -7.0) hp136.0
+   t268 s1 cast fireball
+   t276 s1 cast magma_orb
+t 280 R 15.8 s0 (  -0.9,  -0.9) hp160.0 | s1 (   3.5,  -6.7) hp136.0
+   t283 s0 cast fireball
+   t290 s0 cast frostbolt
+   t297 HIT actor=0 target=1 frostbolt val=5.0 
+t 300 R 15.5 s0 (  -0.5,  -0.6) hp160.0 | s1 (   4.9,  -5.9) hp131.0 kb6
+   t303 s1 cast frostbolt
+   t310 HIT actor=1 target=0 frostbolt val=5.0 
+t 320 R 15.2 s0 (  -2.0,  -0.8) hp155.0 kb3 | s1 (   4.8,  -7.8) hp131.0
+   t320 s1 cast fireball
+   t331 HIT actor=1 target=0 fireball val=12.0 
+   t332 s0 cast lightning
+   t339 s0 cast fireball
+t 340 R 14.9 s0 (  -6.9,   5.1) hp143.0 kb9 | s1 (   4.9,  -5.2) hp131.0
+   t346 s0 cast frostbolt
+   t354 s1 cast frostbolt
+t 360 R 14.6 s0 (  -7.2,   6.9) hp143.0 | s1 (   1.6,  -4.5) hp131.0
+   t372 s1 cast fireball
+t 380 R 14.3 s0 (  -3.9,   4.2) hp143.0 | s1 (   1.8,  -0.2) hp131.0
+   t380 HIT actor=1 target=0 fireball val=12.0 
+   t391 s0 cast fireball
+   t398 s0 cast frostbolt
+t 400 R 14.0 s0 (  -8.4,   9.7) hp131.0 kb2 | s1 (  -0.9,   0.4) hp131.0
+   t406 s1 cast frostbolt
+   t413 s1 cast magma_orb
+t 420 R 13.7 s0 (  -6.0,   6.5) hp131.0 | s1 (  -0.6,   3.1) hp131.0
+   t423 HIT actor=1 target=0 magma_orb val=14.0 
+   t424 s1 cast fireball
+t 440 R 13.4 s0 ( -19.0,  10.4) hp100.2 LAVA kb5 | s1 (  -3.0,   1.7) hp131.0
+   t447 s0 cast fireball
+   t454 s0 cast frostbolt
+   t456 s1 cast frostbolt
+t 460 R 13.2 s0 ( -17.0,   9.6) hp 76.2 LAVA | s1 (  -4.0,   1.6) hp131.0
+   t462 s0 cast lightning
+   t474 PICKUP actor=1 target=-1 fireball val=29.0 rune
+   t475 s1 cast fireball
+t 480 R 12.9 s0 ( -12.9,   7.9) hp 52.2 LAVA | s1 (  -4.6,   3.7) hp160.0
+   t484 HIT actor=1 target=0 fireball val=12.0 
+   t490 s1 cast frostbolt
+t 500 R 12.6 s0 ( -18.8,  11.6) hp 16.2 LAVA kb3 | s1 (  -4.8,   2.0) hp160.0
+   t506 s0 cast frostbolt
+   t513 s0 cast fireball
+   t513 KILL_LAVA actor=1 target=0 - val=0.0 
+   t513 END actor=1 target=-1 - val=1.0 last_alive

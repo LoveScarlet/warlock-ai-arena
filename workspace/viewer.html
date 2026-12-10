@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 术士角斗场 · 正式观战台 (Warlock AI Arena)</title>
+<style>
+:root {
+  --bg: #0a090f;
+  --panel: #14121e;
+  --panel2: #1c192b;
+  --border: #2f2a46;
+  --text: #f0ebff;
+  --dim: #978eb5;
+  --accent: #ff7a33;
+  --gold: #ffd166;
+  --cyan: #58d8ff;
+  --ok: #46e095;
+  --bad: #ff5c74;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; height: 100%; background: var(--bg); color: var(--text);
+  font: 13px/1.45 "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+#app { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100vh; }
+header {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; padding: 8px 16px;
+  background: linear-gradient(180deg, #1b172a, #120f1c);
+  border-bottom: 1px solid var(--border);
+}
+.brand { font-size: 16px; font-weight: 800; color: var(--gold); display: flex; align-items: center; gap: 8px; }
+.badge { font-size: 11px; padding: 2px 8px; border-radius: 99px; background: #2b2342; border: 1px solid #483b6e; color: #d5c7ff; }
+.spacer { flex: 1; }
+button, select, label.btn {
+  font: inherit; font-size: 12px; color: var(--text); background: var(--panel2);
+  border: 1px solid #3c3558; border-radius: 6px; padding: 5px 11px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 5px; user-select: none;
+}
+button:hover, select:hover, label.btn:hover { background: #28233b; border-color: #5d5285; }
+button.primary { background: #b5451b; border-color: #ff874d; font-weight: 700; }
+button.primary:hover { background: #cf5222; }
+input[type=file] { display: none; }
+
+main { display: grid; grid-template-columns: 280px minmax(0, 1fr); min-height: 0; }
+#sidebar {
+  background: var(--panel); border-right: 1px solid var(--border);
+  display: flex; flex-direction: column; min-height: 0; padding: 10px; gap: 8px; overflow-y: auto;
+}
+.sec-title { font-size: 11.5px; color: var(--dim); font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; margin-top: 2px; }
+.pcard {
+  background: var(--panel2); border: 1px solid #2e2944; border-radius: 8px; padding: 8px 10px;
+  display: flex; flex-direction: column; gap: 5px; transition: opacity 0.2s;
+}
+.pcard.dead { opacity: 0.45; }
+.prow { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.pname { font-weight: 800; font-size: 13px; display: flex; align-items: center; gap: 6px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.hpbar { height: 7px; background: #0d0b14; border-radius: 4px; overflow: hidden; border: 1px solid #2b2640; }
+.hpfill { height: 100%; background: linear-gradient(90deg, #32d788, #58f0a4); transition: width 0.08s; }
+.hpfill.mid { background: linear-gradient(90deg, #ff9922, #ffd166); }
+.hpfill.low { background: linear-gradient(90deg, #ff3355, #ff6b81); }
+.skills-row { display: flex; flex-wrap: wrap; gap: 4px; }
+.sk-tag { font-size: 10.5px; padding: 1px 6px; border-radius: 4px; background: #14111f; border: 1px solid #322c4a; color: #cfc6eb; }
+#eventFeed {
+  flex: 1; min-height: 120px; background: #0e0c16; border: 1px solid #27223a; border-radius: 7px;
+  padding: 6px 8px; overflow-y: auto; font-size: 11.5px; color: #c7bede; display: flex; flex-direction: column; gap: 3px;
+}
+.ev-item { border-left: 2px solid #483c70; padding-left: 6px; }
+.ev-item.kill { border-left-color: var(--bad); color: #ffbcc6; font-weight: 700; }
+.ev-item.rune { border-left-color: var(--ok); color: #b8ffe0; }
+
+#stageBox {
+  position: relative; background: #07060b; display: flex; align-items: center; justify-content: center;
+  padding: 12px; overflow: hidden;
+}
+#cv {
+  image-rendering: pixelated; image-rendering: crisp-edges;
+  max-width: 100%; max-height: 100%; object-fit: contain;
+  border: 2px solid #393054; border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0,0,0,0.85), 0 0 36px rgba(255, 96, 36, 0.14);
+}
+#hudTop {
+  position: absolute; top: 18px; left: 22px; background: rgba(14, 11, 22, 0.85);
+  border: 1px solid #423763; padding: 5px 12px; border-radius: 7px; font-size: 12.5px; pointer-events: none;
+}
+#hudTop b { color: var(--gold); }
+#dropHint {
+  position: absolute; inset: 14px; border: 2px dashed var(--accent); border-radius: 12px;
+  background: rgba(20, 14, 30, 0.86); display: none; align-items: center; justify-content: center;
+  font-size: 18px; font-weight: 800; color: var(--gold); pointer-events: none;
+}
+#stageBox.dragover #dropHint { display: flex; }
+
+footer {
+  display: flex; align-items: center; gap: 10px; padding: 8px 16px;
+  background: #13101d; border-top: 1px solid var(--border);
+}
+#seek { flex: 1; accent-color: var(--accent); cursor: pointer; }
+.time-txt { font-variant-numeric: tabular-nums; font-size: 12px; color: var(--dim); min-width: 110px; text-align: right; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand">⚔️ AI 术士角斗场 · 正式观战台 <span class="badge" id="mapBadge">等待加载回放</span></div>
+    <div class="spacer"></div>
+    <button id="btnCam">🎯 特写跟随</button>
+    <label class="btn primary">📂 打开回放 (.txt) <input type="file" id="fileInput" accept=".txt,.jsonl"></label>
+    <button id="btnDemo">▶ 重播内置示范局</button>
+    <select id="speedSel">
+      <option value="0.5">0.5x 慢放</option>
+      <option value="1" selected>1.0x 原速</option>
+      <option value="1.5">1.5x</option>
+      <option value="2">2.0x</option>
+      <option value="4">4.0x</option>
+    </select>
+  </header>
+
+  <main>
+    <aside id="sidebar">
+      <div class="sec-title">参战术士状态</div>
+      <div id="playerList"></div>
+      <div class="sec-title" style="margin-top:6px;">战局实时播报</div>
+      <div id="eventFeed"></div>
+    </aside>
+    <section id="stageBox">
+      <canvas id="cv" width="640" height="360"></canvas>
+      <div id="hudTop">拖拽任意 <b>arena.exe</b> 回放 <code>.txt</code> 到窗口即可观战</div>
+      <div id="dropHint">松开鼠标加载回放文件 🎯</div>
+    </section>
+  </main>
+
+  <footer>
+    <button id="btnPlay" class="primary">⏸ 暂停</button>
+    <button id="btnPrev">⏮ -1步</button>
+    <button id="btnNext">⏭ +1步</button>
+    <input type="range" id="seek" min="0" max="100" value="0">
+    <div class="time-txt" id="timeTxt">0 / 0 (0.0s)</div>
+  </footer>
+</div>
+
+<script src="assets/sprites_data.js?v=nohat2"></script>
+<script src="demo_replay.js"></script>
+<script>
+(() => {
+  const cv = document.getElementById('cv');
+  const g = cv.getContext('2d');
+  g.imageSmoothingEnabled = false;
+  const PW = 640, PH = 360; // 16:9 像素低分画布，CSS 等比放大保持锐利像素风
+  const CX = PW / 2, CY = PH / 2 + 6;
+
+  const SKILL_NAMES = [
+    '火球术','寒冰箭','爆裂魔雷','圣光吸取','烈风推波','疾风冲锋','闪电链',
+    '熔岩重球','天降陨石','引力黑洞','移形换位','反射护盾','闪现','连发火球',
+    '幽冥钩爪','回旋飞刃','御风微步','奥术追踪弹'
+  ];
+  const SKILL_COLORS = {
+    0:'#ff7b33', 1:'#58e1ff', 2:'#ff5a2a', 3:'#ffe66d', 4:'#fff07c',
+    5:'#ff8243', 6:'#ffe94d', 7:'#ff4818', 8:'#ff5c28', 9:'#c46bff',
+    10:'#ff6be0', 11:'#72eaff', 12:'#7df9ff', 13:'#ffbb44', 14:'#38ef7d',
+    15:'#a3ff12', 16:'#5eead4', 17:'#e879f9'
+  };
+  const SEAT_COLORS = ['#ff6b6b', '#58d8ff', '#5cff9d', '#ffd166', '#c77dff', '#ff9f43', '#ff66b2', '#70a1ff'];
+  const CHAR_KEYS = Object.keys(window.WARLOCK_VOX_SPRITES || {});
+  const SPRITE_IMGS = {};
+  const SPRITE_DRAW = 42;
+  for (const k of CHAR_KEYS) {
+    const im = new Image();
+    im.src = window.WARLOCK_VOX_SPRITES[k].sheet;
+    SPRITE_IMGS[k] = im;
+  }
+
+  let replay = null;
+  let playing = true;
+  let speed = 1.0;
+  let playPos = 0.0;
+  let lastTs = 0;
+  let globalTime = 0;
+  let shakeTimer = 0, shakeAmp = 0;
+  let maxHP = 160.0;
+  const TW = 2048, TH = 1600, TCX = TW / 2, TCY = TH / 2;
+  let terrainCanvas = document.createElement('canvas');
+  terrainCanvas.width = TW; terrainCanvas.height = TH;
+  let camMode = 'follow'; // 'follow' | 'overview' | 'free'
+  let camX = 0, camY = 0, targetCamX = 0, targetCamY = 0;
+  let scalePxPerM = 24.0, targetScale = 24.0, bakedScale = 0;
+  let particles = [];
+  let flashes = [];
+  let floatTexts = [];
+  let hitFlashTimers = {};
+  let castAnimTimers = {};
+  let lastLoggedTick = -1;
+
+  function addShake(amp, dur) { shakeAmp = Math.max(shakeAmp, amp); shakeTimer = Math.max(shakeTimer, dur); }
+
+  const bubbles = Array.from({length: 90}, () => ({
+    x: Math.floor(Math.random() * PW), y: Math.floor(Math.random() * PH),
+    sp: 1.5 + Math.random() * 2.5, ph: Math.random() * 6.28, sz: Math.random() > 0.7 ? 2 : 1
+  }));
+
+  function toPx(wx, wy) {
+    return [CX + (wx - camX) * scalePxPerM, CY - (wy - camY) * scalePxPerM * 0.92];
+  }
+  function toTerrainPx(wx, wy) {
+    return [TCX + wx * scalePxPerM, TCY - wy * scalePxPerM * 0.92];
+  }
+
+  function parseReplayText(text) {
+    const lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
+    if (!lines.length) throw new Error('空文件');
+    const header = JSON.parse(lines[0]);
+    const frames = [];
+    const eventsByTick = {};
+    for (let i = 1; i < lines.length; i++) {
+      const obj = JSON.parse(lines[i]);
+      if (obj.type === 'FRAME') {
+        frames.push(obj);
+      } else if (obj.type) {
+        const tk = obj.tick || 0;
+        (eventsByTick[tk] = eventsByTick[tk] || []).push(obj);
+      }
+    }
+    return { header, frames, eventsByTick };
+  }
+
+  function bakeTerrain(header, bridgeActive = true) {
+    const tctx = terrainCanvas.getContext('2d');
+    tctx.imageSmoothingEnabled = false;
+    tctx.clearRect(0, 0, TW, TH);
+    bakedScale = scalePxPerM;
+
+    const r0 = header.initial_radius || 17.5;
+
+    const normCircle = (c) => Array.isArray(c) ? [c[0], c[1], c[2]] : [c.pos[0], c.pos[1], c.radius];
+    const islands = (header.islands || []).map(normCircle);
+    const ices = (header.ices || []).map(normCircle);
+    const walls = (header.walls || []).map(normCircle);
+    const bridge = header.bridge || null;
+
+    const cliffH = Math.max(8, Math.round(scalePxPerM * 0.6));
+    const drawDisc = (wx, wy, wr, fill, edge, depthCol) => {
+      const [px, py] = toTerrainPx(wx, wy);
+      const rx = wr * scalePxPerM;
+      const ry = rx * 0.92;
+      if (depthCol) {
+        tctx.fillStyle = depthCol;
+        tctx.beginPath(); tctx.ellipse(px, py + cliffH, rx, ry, 0, 0, Math.PI * 2); tctx.fill();
+        tctx.fillRect(px - rx, py, rx * 2, cliffH);
+      }
+      tctx.fillStyle = fill;
+      tctx.beginPath(); tctx.ellipse(px, py, rx, ry, 0, 0, Math.PI * 2); tctx.fill();
+      if (edge) {
+        tctx.strokeStyle = edge; tctx.lineWidth = Math.max(1.5, scalePxPerM * 0.12);
+        tctx.beginPath(); tctx.ellipse(px, py, rx, ry, 0, 0, Math.PI * 2); tctx.stroke();
+      }
+    };
+
+    if (islands.length > 0) {
+      if (bridge && bridgeActive) {
+        const [hl, hw] = bridge;
+        const [x0, y0] = toTerrainPx(-hl, hw);
+        const [x1, y1] = toTerrainPx(hl, -hw);
+        tctx.fillStyle = '#4e3522';
+        tctx.fillRect(x0, y0 + 5, x1 - x0, y1 - y0);
+        tctx.fillStyle = '#9a6d43';
+        tctx.fillRect(x0, y0, x1 - x0, y1 - y0);
+        tctx.strokeStyle = '#d4a168'; tctx.lineWidth = 1.5;
+        tctx.strokeRect(x0, y0, x1 - x0, y1 - y0);
+      }
+      for (const isl of islands) {
+        drawDisc(isl[0], isl[1], isl[2], '#3f4558', '#7884a3', '#1c1d28');
+      }
+    } else {
+      drawDisc(0, 0, r0, '#3f4558', '#7884a3', '#1c1d28');
+    }
+
+    if (header.ice_from && header.ice_from > 0 && islands.length === 0) {
+      drawDisc(0, 0, r0, '#72c8ee', '#b5ebff', null);
+      drawDisc(0, 0, r0 * header.ice_from, '#3f4558', '#9be0ff', null);
+    }
+    for (const ic of ices) {
+      drawDisc(ic[0], ic[1], ic[2], '#74cbef', '#bceeff', null);
+    }
+
+    for (const w of walls) {
+      const [px, py] = toTerrainPx(w[0], w[1]);
+      const rx = w[2] * scalePxPerM;
+      const ry = rx * 0.92;
+      const wh = Math.max(8, Math.round(scalePxPerM * 0.7));
+      tctx.fillStyle = '#242733';
+      tctx.fillRect(px - rx, py - wh, rx * 2, wh + 2);
+      tctx.fillStyle = '#4e546b';
+      tctx.beginPath(); tctx.ellipse(px, py - wh, rx, ry, 0, 0, Math.PI * 2); tctx.fill();
+      tctx.strokeStyle = '#c5cde6'; tctx.lineWidth = 1.5;
+      tctx.beginPath(); tctx.ellipse(px, py - wh, rx, ry, 0, 0, Math.PI * 2); tctx.stroke();
+    }
+  }
+
+  function facingToIdx(rad) {
+    const a = ((rad % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
+    return Math.round(a / (Math.PI / 4)) % 8;
+  }
+
+  function drawPixelEllipse(cx, cy, rx, ry) {
+    const icx = Math.round(cx), icy = Math.round(cy), irx = Math.round(rx), iry = Math.round(ry);
+    for (let y = -iry; y <= iry; y++) {
+      const span = Math.round(irx * Math.sqrt(Math.max(0, 1 - (y * y) / (iry * iry + 0.01))));
+      g.fillRect(icx - span, icy + y, span * 2, 1);
+    }
+  }
+  function drawPixelCircleFill(cx, cy, r, col) {
+    g.fillStyle = col; const ir = Math.round(r);
+    for (let y = -ir; y <= ir; y++) {
+      const x = Math.round(Math.sqrt(Math.max(0, ir * ir - y * y)));
+      g.fillRect(Math.round(cx) - x, Math.round(cy) + y, x * 2, 1);
+    }
+  }
+  function drawPixelRing(cx, cy, r, yScale = 1.0, dashed = false) {
+    const steps = Math.max(24, Math.round(r * 5));
+    for (let i = 0; i < steps; i++) {
+      if (dashed && (i % 4 >= 2)) continue;
+      const a = (i / steps) * Math.PI * 2;
+      g.fillRect(Math.round(cx + Math.cos(a) * r), Math.round(cy + Math.sin(a) * r * yScale), 1, 1);
+    }
+  }
+  function drawPixelLine(x0, y0, x1, y1, col, thick = 1) {
+    g.fillStyle = col;
+    let ix0 = Math.round(x0), iy0 = Math.round(y0);
+    const ix1 = Math.round(x1), iy1 = Math.round(y1);
+    const dx = Math.abs(ix1 - ix0), dy = Math.abs(iy1 - iy0);
+    const sx = ix0 < ix1 ? 1 : -1, sy = iy0 < iy1 ? 1 : -1;
+    let err = dx - dy, offT = Math.floor(thick / 2);
+    while (true) {
+      g.fillRect(ix0 - offT, iy0 - offT, thick, thick);
+      if (ix0 === ix1 && iy0 === iy1) break;
+      const e2 = err * 2;
+      if (e2 > -dy) { err -= dy; ix0 += sx; }
+      if (e2 < dx) { err += dx; iy0 += sy; }
+    }
+  }
+  function drawPixelHexShield(cx, cy, r, col) {
+    drawPixelCircleFill(cx, cy, r - 1, 'rgba(65, 195, 255, 0.22)');
+    const pts = [];
+    for (let i = 0; i < 6; i++) { const a = (i * 60 - 30) * Math.PI / 180; pts.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); }
+    for (let i = 0; i < 6; i++) drawPixelLine(pts[i][0], pts[i][1], pts[(i + 1) % 6][0], pts[(i + 1) % 6][1], col, 2);
+    g.fillStyle = '#ffffff'; g.fillRect(Math.round(cx - 5), Math.round(cy - r + 3), 4, 2);
+  }
+
+  function drawSpriteFrame(img, meta, px, py, facingRad, isCastPose, hitFlash) {
+    if (!img || !img.complete || !meta) { g.fillStyle = '#ff66aa'; g.fillRect(px - 6, py - 16, 12, 16); return; }
+    const idx = facingToIdx(facingRad);
+    const row = (isCastPose && (meta.rows || 1) >= 2) ? 1 : 0;
+    const fs = meta.frameSize || 76;
+    g.drawImage(img, idx * fs, row * fs, fs, fs, Math.round(px - SPRITE_DRAW * 0.50), Math.round(py - SPRITE_DRAW * 0.84), SPRITE_DRAW, SPRITE_DRAW);
+    if (hitFlash > 0) {
+      g.fillStyle = 'rgba(255,255,255,0.52)';
+      g.fillRect(Math.round(px - 8), Math.round(py - 22), 16, 20);
+    }
+  }
+
+  function spawnParticles(px, py, col, count, speedMin = 28, speedMax = 88, grav = 0, sz = 2) {
+    for (let i = 0; i < count; i++) {
+      const a = Math.random() * Math.PI * 2;
+      const sp = speedMin + Math.random() * (speedMax - speedMin);
+      const life = 0.20 + Math.random() * 0.26;
+      particles.push({ x: px, y: py, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, grav, col, sz, life });
+    }
+  }
+
+  function buildSidebar(header) {
+    const list = document.getElementById('playerList');
+    list.innerHTML = '';
+    const builds = header.builds || [];
+    const names = header.seats || header.names || [];
+    for (let i = 0; i < (names.length || builds.length); i++) {
+      const col = SEAT_COLORS[i % SEAT_COLORS.length];
+      const sks = (builds[i] || []).map(id => `<span class="sk-tag">${SKILL_NAMES[id] || id}</span>`).join('');
+      const div = document.createElement('div');
+      div.className = 'pcard'; div.id = 'pcard-' + i;
+      div.innerHTML = `
+        <div class="prow">
+          <div class="pname"><span class="dot" style="background:${col}"></span>P${i} ${names[i] || 'Warlock'}</div>
+          <div id="php-${i}" style="font-weight:700;font-size:12px;">${Math.round(maxHP)}</div>
+        </div>
+        <div class="hpbar"><div class="hpfill" id="hpfill-${i}" style="width:100%"></div></div>
+        <div class="skills-row">${sks}</div>
+      `;
+      list.appendChild(div);
+    }
+    document.getElementById('eventFeed').innerHTML = '';
+    lastLoggedTick = -1;
+  }
+
+  function loadReplay(text, label = '已加载', startTick = null) {
+    replay = parseReplayText(text);
+    const h = replay.header;
+    maxHP = h.max_hp || (replay.frames[0]?.players?.[0]?.hp > 130 ? replay.frames[0].players[0].hp : 160.0);
+    document.getElementById('mapBadge').textContent = `${h.map || 'arena'} · ${h.mode === 0 ? '1v1' : '混战'} · ${replay.frames.length}帧`;
+    document.getElementById('seek').max = Math.max(0, replay.frames.length - 1);
+    playPos = startTick !== null ? Math.max(0, Math.min(replay.frames.length - 1, startTick)) : 0;
+    playing = startTick === null;
+    document.getElementById('btnPlay').textContent = playing ? '⏸ 暂停' : '▶ 播放';
+    particles = [];
+    flashes = [];
+    floatTexts = [];
+    hitFlashTimers = {};
+    castAnimTimers = {};
+    shakeTimer = 0; shakeAmp = 0;
+    bakeTerrain(h, true);
+    buildSidebar(h);
+  }
+
+  function triggerTickEvents(f) {
+    const evs = replay.eventsByTick[f.tick] || [];
+    const feed = document.getElementById('eventFeed');
+    const pMap = new Map((f.players || []).map(p => [p.seat, p]));
+    for (const ev of evs) {
+      const [px, py] = toPx(ev.pos[0], ev.pos[1]);
+      const sc = SKILL_COLORS[ev.skill] || '#ffaa44';
+
+      if (ev.type === 'CAST_FIRE') {
+        castAnimTimers[ev.actor] = 0.20;
+        const dir = ev.direction || [1, 0];
+        const ang = Math.atan2(-dir[1], dir[0]);
+        const tx = px + Math.cos(ang) * 14, ty = py - 10 + Math.sin(ang) * 10;
+        flashes.push({ type: 'swing', x: px, y: py - 10, tipX: tx, tipY: ty, ang, col: sc, t: 0, dur: 0.14 });
+        if (ev.skill === 3) {
+          flashes.push({ type: 'ring', x: px, y: py - 6, r: 16, col: '#ffe66d', t: 0, dur: 0.25 });
+          spawnParticles(px, py - 8, '#ffe66d', 10, 18, 46, -20, 2);
+        }
+      } else if (ev.type === 'BLAST' && ev.detail === 'impact') {
+        const rPx = Math.max(12, (ev.value || 1.2) * scalePxPerM);
+        if (ev.skill === 1) {
+          flashes.push({ type: 'frost_nova', x: px, y: py - 5, r: 22, t: 0, dur: 0.24 });
+          spawnParticles(px, py - 5, '#58e1ff', 14, 34, 92, 0, 2);
+          addShake(2.2, 0.12);
+        } else if (ev.skill === 4) {
+          flashes.push({ type: 'shockwave', x: px, y: py, r: rPx, t: 0, dur: 0.26 });
+          spawnParticles(px, py, '#fff07c', 14, 42, 110, 0, 2);
+          addShake(2.8, 0.14);
+        } else if (ev.skill === 6) {
+          const dir = ev.direction || [1, 0];
+          const [ex, ey] = toPx(ev.pos[0] + dir[0] * 16, ev.pos[1] + dir[1] * 16);
+          flashes.push({ type: 'lightning', x1: px, y1: py - 10, x2: ex, y2: ey - 10, t: 0, dur: 0.18 });
+          spawnParticles(px, py - 8, '#ffe94d', 10, 30, 80, 0, 2);
+          addShake(2.6, 0.13);
+        } else if (ev.skill === 8) {
+          flashes.push({ type: 'meteor_boom', x: px, y: py, r: rPx, t: 0, dur: 0.34 });
+          spawnParticles(px, py, '#ff7b29', 24, 45, 135, 80, 2);
+          addShake(4.2, 0.24);
+        } else if (ev.skill === 7) {
+          flashes.push({ type: 'blast', x: px, y: py - 5, r: 20, col: '#ff4818', t: 0, dur: 0.25 });
+          spawnParticles(px, py - 5, '#ff6b2b', 18, 40, 115, 30, 2);
+          addShake(3.4, 0.18);
+        } else if (ev.skill === 2) {
+          flashes.push({ type: 'blast', x: px, y: py, r: rPx, col: '#ff5a2a', t: 0, dur: 0.28 });
+          spawnParticles(px, py, '#ff7b33', 16, 36, 100, 40, 2);
+          addShake(2.8, 0.15);
+        } else {
+          flashes.push({ type: 'blast', x: px, y: py - 5, r: 14, col: sc, t: 0, dur: 0.20 });
+          spawnParticles(px, py - 5, sc, 10, 28, 75, 0, 2);
+        }
+      } else if (ev.type === 'HIT') {
+        hitFlashTimers[ev.target] = 0.14;
+        const target = pMap.get(ev.target);
+        const [hx, hy] = target ? toPx(target.pos[0], target.pos[1]) : [px, py];
+        spawnParticles(hx, hy - 8, ev.value < 0 ? '#86efac' : sc, 10, 30, 82, 20, 2);
+        if (Math.abs(ev.value) >= 0.5) {
+          const isHeal = ev.value < 0;
+          floatTexts.push({
+            x: hx, y: hy - 28,
+            txt: isHeal ? `+${Math.round(-ev.value)}` : `-${Math.round(ev.value)}`,
+            col: isHeal ? '#86efac' : (ev.value >= 25 ? '#ff7b8a' : '#ffe66d'),
+            t: 0, dur: 0.72
+          });
+        }
+        if (ev.value >= 18) addShake(2.8, 0.14);
+      } else if (ev.type === 'CLASH') {
+        flashes.push({ type: 'clash', x: px, y: py - 6, t: 0, dur: 0.22 });
+        spawnParticles(px, py - 6, '#fff275', 14, 42, 110, 0, 2);
+        floatTexts.push({ x: px, y: py - 20, txt: '对波!', col: '#fff275', t: 0, dur: 0.6 });
+        addShake(2.0, 0.12);
+      } else if (ev.type === 'REFLECT') {
+        if (ev.detail === 'wall') {
+          spawnParticles(px, py - 6, '#ffaa44', 8, 25, 65, 20, 2);
+        } else {
+          flashes.push({ type: 'ring', x: px, y: py - 8, r: 16, col: '#72eaff', t: 0, dur: 0.22 });
+          spawnParticles(px, py - 8, '#72eaff', 10, 30, 80, 0, 2);
+          floatTexts.push({ x: px, y: py - 24, txt: '反弹!', col: '#72eaff', t: 0, dur: 0.65 });
+          addShake(2.0, 0.12);
+        }
+      } else if (ev.type === 'TELEPORT' || ev.type === 'SWAP') {
+        const dir = ev.direction || [0, 0];
+        const [tx, ty] = toPx(ev.pos[0] + dir[0], ev.pos[1] + dir[1]);
+        flashes.push({ type: ev.type === 'SWAP' ? 'swap' : 'blink', x1: px, y1: py - 8, x2: tx, y2: ty - 8, t: 0, dur: 0.24 });
+        spawnParticles(px, py - 8, ev.type === 'SWAP' ? '#ff6be0' : '#7df9ff', 10, 22, 65, 0, 2);
+        spawnParticles(tx, ty - 8, ev.type === 'SWAP' ? '#ff6be0' : '#7df9ff', 10, 22, 65, 0, 2);
+      } else if (ev.type === 'INTERRUPT') {
+        flashes.push({ type: 'ring', x: px, y: py - 12, r: 15, col: '#ffd166', t: 0, dur: 0.22 });
+        floatTexts.push({ x: px, y: py - 26, txt: '打断!', col: '#ffd166', t: 0, dur: 0.65 });
+      } else if (ev.type === 'PICKUP') {
+        spawnParticles(px, py - 6, '#55ffaa', 14, 30, 85, -15, 2);
+        floatTexts.push({ x: px, y: py - 24, txt: `+${Math.round(ev.value)} HP`, col: '#55ffaa', t: 0, dur: 0.75 });
+        const item = document.createElement('div');
+        item.className = 'ev-item rune';
+        item.textContent = `[${(f.tick*0.05).toFixed(1)}s] P${ev.actor} 抢到奥术晶核 (+${Math.round(ev.value)}HP & 减CD)`;
+        feed.prepend(item);
+      } else if (ev.type === 'KILL_SPELL' || ev.type === 'KILL_LAVA') {
+        addShake(3.6, 0.20);
+        const item = document.createElement('div');
+        item.className = 'ev-item kill';
+        item.textContent = `[${(f.tick*0.05).toFixed(1)}s] ${ev.actor >= 0 ? 'P'+ev.actor : '岩浆'} 击杀了 P${ev.target} (${ev.type === 'KILL_LAVA' ? '岩浆淘汰' : SKILL_NAMES[ev.skill] || '技能'})`;
+        feed.prepend(item);
+      }
+    }
+  }
+
+  function renderFrame(dt) {
+    for (const k of Object.keys(hitFlashTimers)) if ((hitFlashTimers[k] -= dt) <= 0) delete hitFlashTimers[k];
+    for (const k of Object.keys(castAnimTimers)) if ((castAnimTimers[k] -= dt) <= 0) delete castAnimTimers[k];
+
+    const prevCamX = camX, prevCamY = camY;
+    if (replay && replay.frames.length) {
+      const idx0 = Math.min(replay.frames.length - 1, Math.max(0, Math.floor(playPos)));
+      const f0 = replay.frames[idx0];
+      if (camMode === 'follow') {
+        const alive = (f0.players || []).filter(p => p.alive);
+        if (alive.length > 0) {
+          let sx = 0, sy = 0;
+          for (const p of alive) { sx += p.pos[0]; sy += p.pos[1]; }
+          targetCamX = sx / alive.length;
+          targetCamY = sy / alive.length;
+        }
+      } else if (camMode === 'overview') {
+        targetCamX = 0; targetCamY = 0;
+      }
+      const lerp = 1 - Math.exp(-8.5 * dt);
+      camX += (targetCamX - camX) * lerp;
+      camY += (targetCamY - camY) * lerp;
+      if (Math.abs(targetScale - scalePxPerM) > 0.02) {
+        scalePxPerM += (targetScale - scalePxPerM) * (1 - Math.exp(-10 * dt));
+      } else {
+        scalePxPerM = targetScale;
+      }
+    }
+    const camDX = -(camX - prevCamX) * scalePxPerM;
+    const camDY = (camY - prevCamY) * scalePxPerM * 0.92;
+    if (Math.abs(camDX) > 0.001 || Math.abs(camDY) > 0.001) {
+      for (const fl of flashes) {
+        if (fl.x !== undefined) { fl.x += camDX; fl.y += camDY; }
+        if (fl.x1 !== undefined) { fl.x1 += camDX; fl.y1 += camDY; fl.x2 += camDX; fl.y2 += camDY; }
+      }
+      for (const pt of particles) { pt.x += camDX; pt.y += camDY; }
+      for (const ft of floatTexts) { ft.x += camDX; ft.y += camDY; }
+    }
+
+    g.save();
+    if (shakeTimer > 0) {
+      shakeTimer -= dt;
+      g.translate(Math.round((Math.random() - 0.5) * 2 * shakeAmp), Math.round((Math.random() - 0.5) * 2 * shakeAmp));
+    }
+
+    // 1. Lava sea with camera parallax
+    g.fillStyle = '#220a08';
+    g.fillRect(0, 0, PW, PH);
+    const parX = Math.round(-camX * scalePxPerM);
+    const parY = Math.round(camY * scalePxPerM * 0.92);
+    for (let y = 0; y < PH; y += 6) {
+      const wy = y - parY;
+      const shift = Math.round(Math.sin(globalTime * 1.2 + wy * 0.08) * 8) + parX;
+      g.fillStyle = (((wy % 12) + 12) % 12 < 6) ? '#34100b' : '#290c09';
+      g.fillRect(0, y, PW, 3);
+      for (let x = ((shift % 28) + 28) % 28; x < PW; x += 28) {
+        g.fillStyle = '#5e1d0f'; g.fillRect(x, y, 10, 2);
+      }
+    }
+    for (const b of bubbles) {
+      const v = Math.sin(globalTime * b.sp + b.ph);
+      if (v > 0.45) {
+        const bx = ((b.x + parX) % PW + PW) % PW;
+        const by = ((b.y + parY) % PH + PH) % PH;
+        g.fillStyle = v > 0.85 ? '#ff8e33' : '#9c3214'; g.fillRect(bx, by, b.sz, b.sz);
+      }
+    }
+
+    if (!replay || !replay.frames.length) { g.restore(); return; }
+    const idx = Math.min(replay.frames.length - 1, Math.max(0, Math.floor(playPos)));
+    const nextIdx = Math.min(replay.frames.length - 1, idx + 1);
+    const alpha = Math.max(0, Math.min(1, playPos - idx));
+    const f = replay.frames[idx];
+    const nf = replay.frames[nextIdx];
+
+    if ((replay.header.bridge && f.bridge_active !== terrainCanvas._lastBridge) || Math.abs(scalePxPerM - bakedScale) > 0.25) {
+      terrainCanvas._lastBridge = f.bridge_active;
+      bakeTerrain(replay.header, f.bridge_active);
+    }
+
+    // 2. Terrain layer (centered at world origin, panned by camera)
+    const [originPxX, originPxY] = toPx(0, 0);
+    g.drawImage(terrainCanvas, Math.round(originPxX - TCX), Math.round(originPxY - TCY));
+
+    // 3. Shrinking safe ring
+    const ringRx = f.radius * scalePxPerM;
+    g.save();
+    g.strokeStyle = f.shrink_rate > 1 ? '#ff4444' : '#ff9140';
+    g.lineWidth = 1.5;
+    g.setLineDash([5, 4]);
+    g.beginPath(); g.ellipse(originPxX, originPxY, ringRx, ringRx * 0.92, 0, 0, Math.PI * 2); g.stroke();
+    g.restore();
+
+    // 4. Gravity fields (swirling vortex)
+    for (const fld of (f.fields || [])) {
+      const [px, py] = toPx(fld.pos[0], fld.pos[1]);
+      const r = fld.radius * scalePxPerM;
+      drawPixelCircleFill(px, py, r, 'rgba(130, 45, 220, 0.20)');
+      g.fillStyle = '#c46bff';
+      drawPixelRing(px, py, r, 0.92, true);
+      drawPixelCircleFill(px, py, Math.max(4, r * 0.25), '#120824');
+      for (let a = 0; a < 3; a++) {
+        const ang = globalTime * 4 + a * 2.094;
+        const sx = px + Math.cos(ang) * r * 0.72, sy = py + Math.sin(ang) * r * 0.66;
+        drawPixelLine(sx, sy, px + Math.cos(ang + 0.8) * r * 0.28, py + Math.sin(ang + 0.8) * r * 0.25, '#d896ff', 1);
+      }
+    }
+
+    // 5. Mines
+    for (const m of (f.mines || [])) {
+      const [px, py] = toPx(m.pos[0], m.pos[1]);
+      const triggered = m.detonate_at >= 0;
+      drawPixelCircleFill(px, py, triggered ? 5 : 3, triggered ? '#ff3344' : 'rgba(255, 130, 50, 0.55)');
+      g.fillStyle = triggered ? '#ff6677' : 'rgba(255, 165, 90, 0.45)';
+      drawPixelRing(px, py, triggered ? 2.4 * scalePxPerM : 6, 0.92, !triggered);
+    }
+
+    // 6. Warnings (Meteor falling rock + countdown ring, Lightning aim line)
+    for (const w of (f.warnings || [])) {
+      const [px, py] = toPx(w.pos[0], w.pos[1]);
+      const left = Math.max(0, w.fire_tick - (f.tick + alpha));
+      if (w.skill === 8) {
+        const r = w.radius * scalePxPerM;
+        drawPixelCircleFill(px, py, r, 'rgba(255, 55, 30, 0.20)');
+        g.fillStyle = '#ff5233';
+        drawPixelRing(px, py, r, 0.92, false);
+        g.fillStyle = '#ffd166';
+        drawPixelRing(px, py, Math.max(2, r * Math.min(1, left / 24)), 0.92, true);
+        if (left < 14) {
+          const h = left * 6.5;
+          drawPixelCircleFill(px + left * 1.4, py - h, 8, '#ff4517');
+          drawPixelCircleFill(px + left * 1.4 - 1, py - h - 1, 5, '#ffb703');
+          drawPixelLine(px + left * 1.4, py - h, px + left * 1.4 + 6, py - h - 18, '#ff8833', 2);
+        }
+      } else if (w.skill === 6) {
+        const [ex, ey] = toPx(w.pos[0] + w.direction[0] * w.range, w.pos[1] + w.direction[1] * w.range);
+        drawPixelLine(px, py - 4, ex, ey - 4, '#8ce6ff', 2);
+      }
+    }
+
+    // 7. Dynamic Runes
+    for (const rn of (f.runes || [])) {
+      const [px, py] = toPx(rn.pos[0], rn.pos[1]);
+      const bob = Math.sin(globalTime * 6) * 2;
+      drawPixelCircleFill(px, py + bob - 3, 9, 'rgba(70, 255, 180, 0.24)');
+      drawPixelCircleFill(px, py + bob - 3, 5, '#4effb5');
+      g.fillStyle = '#ffffff'; g.fillRect(Math.round(px - 1), Math.round(py + bob - 4), 2, 2);
+    }
+
+    // 8. Players (sorted by Y + showcase-grade DrawWarlock)
+    const builds = replay.header.builds || [];
+    const interpPos = new Map();
+    const sortedPlayers = [...f.players].sort((a, b) => b.pos[1] - a.pos[1]);
+    for (const p of sortedPlayers) {
+      const card = document.getElementById('pcard-' + p.seat);
+      const php = document.getElementById('php-' + p.seat);
+      const hpfill = document.getElementById('hpfill-' + p.seat);
+      if (card && php && hpfill) {
+        card.classList.toggle('dead', !p.alive);
+        php.textContent = p.alive ? `${Math.ceil(p.hp)}` : '阵亡';
+        const pct = Math.max(0, Math.min(100, (p.hp / maxHP) * 100));
+        hpfill.style.width = pct + '%';
+        hpfill.className = 'hpfill ' + (pct > 45 ? '' : (pct > 22 ? 'mid' : 'low'));
+      }
+      if (!p.alive) continue;
+
+      const np = nf.players.find(q => q.seat === p.seat);
+      const cont = np && np.alive && Math.hypot(np.pos[0] - p.pos[0], np.pos[1] - p.pos[1]) < 2.2;
+      const wx = p.pos[0] + (cont ? alpha * (np.pos[0] - p.pos[0]) : 0);
+      const wy = p.pos[1] + (cont ? alpha * (np.pos[1] - p.pos[1]) : 0);
+      interpPos.set(p.seat, [wx, wy]);
+      const [px, py] = toPx(wx, wy);
+      const col = SEAT_COLORS[p.seat % SEAT_COLORS.length];
+
+      g.fillStyle = 'rgba(0,0,0,0.46)';
+      drawPixelEllipse(px, py + 3, 9, 5);
+      g.fillStyle = col;
+      drawPixelRing(px, py + 2, 11, 0.55);
+
+      const hasFirepower = Array.isArray(builds[p.seat]) && builds[p.seat].includes(18);
+      if (hasFirepower) {
+        g.fillStyle = (Math.floor(globalTime * 10) % 2 === 0) ? '#ff8c32' : '#ffd166';
+        drawPixelRing(px, py + 2, 13, 0.55, true);
+      }
+
+      const dir = p.cast >= 0 && Math.hypot(p.aim[0], p.aim[1]) > 0.01 ? p.aim
+        : (Math.hypot(p.velocity[0], p.velocity[1]) > 0.1 ? p.velocity : p.aim);
+      const facing = Math.atan2(-dir[1], dir[0]);
+      const ax = Math.round(px + Math.cos(facing) * 14), ay = Math.round(py + 2 + Math.sin(facing) * 8);
+      g.fillStyle = col;
+      g.fillRect(ax - 1, ay - 1, 3, 3);
+
+      if (p.armor_end > f.tick) {
+        g.fillStyle = (Math.floor(globalTime * 14) % 2 === 0) ? '#ffe66d' : '#ffaa00';
+        drawPixelRing(px, py + 1, 14, 0.55);
+        drawPixelRing(px, py - 10, 13, 0.55);
+      }
+      if (p.slow_end > f.tick) {
+        g.fillStyle = '#6be8ff';
+        drawPixelRing(px, py + 2, 14, 0.55);
+      }
+
+      const charKey = CHAR_KEYS[p.seat % Math.max(1, CHAR_KEYS.length)];
+      const meta = window.WARLOCK_VOX_SPRITES ? window.WARLOCK_VOX_SPRITES[charKey] : null;
+      const im = SPRITE_IMGS[charKey];
+      const moving = Math.hypot(p.velocity[0], p.velocity[1]) > 0.3;
+      const bob = moving ? Math.round(Math.abs(Math.sin(globalTime * 14)) * -2) : 0;
+      const isCasting = p.cast >= 0 || (castAnimTimers[p.seat] > 0);
+      const lungeX = isCasting ? Math.round(Math.cos(facing) * 2) : 0;
+      const lungeY = isCasting ? Math.round(Math.sin(facing) * 1) : 0;
+
+      drawSpriteFrame(im, meta, px + lungeX, py + bob + lungeY, facing, isCasting, hitFlashTimers[p.seat] || 0);
+
+      if (isCasting) {
+        const tx = Math.round(px + Math.cos(facing) * 10 + lungeX), ty = Math.round(py - 12 + bob + Math.sin(facing) * 4);
+        drawPixelCircleFill(tx, ty, 3, SKILL_COLORS[p.cast] || '#ffd166');
+        g.fillStyle = '#ffffff'; g.fillRect(tx - 1, ty - 1, 2, 2);
+      }
+
+      if (p.shield_end > f.tick) {
+        const pulse = Math.sin(globalTime * 36) > 0 ? '#b0f4ff' : '#3db8ff';
+        drawPixelHexShield(Math.round(px), Math.round(py - 11), 17, pulse);
+      }
+
+      const bw = 24, bh = 3, bx = Math.round(px - 12), by = Math.round(py - 35);
+      g.fillStyle = '#0e0b16'; g.fillRect(bx - 1, by - 1, bw + 2, bh + 2);
+      const ratio = Math.max(0, Math.min(1, p.hp / maxHP));
+      g.fillStyle = ratio > 0.45 ? '#4ce890' : (ratio > 0.22 ? '#ffbe3d' : '#ff4757');
+      g.fillRect(bx, by, Math.round(bw * ratio), bh);
+    }
+
+    // 9. Projectile Shadows + Aerial Projectiles (1:1 Showcase Style)
+    const projPositions = (f.projectiles || []).map(prj => {
+      const nprj = nf.projectiles?.find(q => q.id === prj.id);
+      const wx = prj.pos[0] + (nprj ? alpha * (nprj.pos[0] - prj.pos[0]) : 0);
+      const wy = prj.pos[1] + (nprj ? alpha * (nprj.pos[1] - prj.pos[1]) : 0);
+      return { prj, wx, wy, px: toPx(wx, wy)[0], py: toPx(wx, wy)[1] };
+    });
+
+    g.fillStyle = 'rgba(0,0,0,0.44)';
+    for (const item of projPositions) {
+      const r = Math.max(3, Math.round((item.prj.radius || 0.25) * scalePxPerM * 0.95));
+      drawPixelEllipse(item.px, item.py + 2, r, Math.max(2, Math.round(r * 0.5)));
+    }
+
+    for (const { prj, px, py } of projPositions) {
+      const ax = Math.round(px), ay = Math.round(py - 9);
+      const vx = prj.velocity?.[0] || 1, vy = prj.velocity?.[1] || 0;
+      const ang = Math.atan2(-vy, vx);
+      if (prj.skill === 0) {
+        drawPixelCircleFill(ax, ay, 6, '#ff4517');
+        drawPixelCircleFill(ax, ay, 4, '#ffbe3d');
+        g.fillStyle = '#ffffff'; g.fillRect(ax - 1, ay - 1, 2, 2);
+      } else if (prj.skill === 13) {
+        drawPixelCircleFill(ax, ay, 4, '#ff6d1f');
+        g.fillStyle = '#fff07c'; g.fillRect(ax - 1, ay - 1, 2, 2);
+      } else if (prj.skill === 1) {
+        const bx = ax - Math.cos(ang) * 12, by = ay - Math.sin(ang) * 12;
+        drawPixelLine(bx, by, ax, ay, '#00b4d8', 4);
+        drawPixelLine(bx + Math.cos(ang) * 2, by + Math.sin(ang) * 2, ax, ay, '#caf0f8', 2);
+        g.fillStyle = '#ffffff'; g.fillRect(ax - 1, ay - 1, 3, 3);
+      } else if (prj.skill === 7) {
+        const r = Math.max(6, Math.round((prj.radius || 0.62) * scalePxPerM));
+        drawPixelCircleFill(ax, ay, r + 1, '#5e170a');
+        drawPixelCircleFill(ax, ay, r, '#d9381e');
+        drawPixelCircleFill(ax - 1, ay - 1, Math.max(3, r - 3), '#ffae33');
+        const a = globalTime * 8; g.fillStyle = '#ffffff';
+        g.fillRect(Math.round(ax + Math.cos(a) * 3), Math.round(ay + Math.sin(a) * 3), 2, 2);
+      } else if (prj.skill === 10) {
+        drawPixelCircleFill(ax, ay, 5, '#d9168c');
+        drawPixelLine(ax - 7, ay, ax + 7, ay, '#ff8ce6', 2);
+        drawPixelLine(ax, ay - 7, ax, ay + 7, '#ff8ce6', 2);
+        g.fillStyle = '#ffffff'; g.fillRect(ax - 1, ay - 1, 2, 2);
+      } else if (prj.skill === 14) {
+        const op = interpPos.get(prj.owner);
+        if (op) {
+          const [ox, oy] = toPx(op[0], op[1]);
+          drawPixelLine(ox, oy - 10, ax, ay, '#38ef7d', 2);
+        }
+        drawPixelCircleFill(ax, ay, 5, '#19b85b');
+        drawPixelLine(ax - 5, ay, ax + 5, ay, '#a3ff12', 2);
+        g.fillStyle = '#ffffff'; g.fillRect(ax - 1, ay - 1, 2, 2);
+      } else if (prj.skill === 15) {
+        const a = globalTime * 22;
+        drawPixelLine(ax, ay, ax + Math.cos(a) * 8, ay + Math.sin(a) * 8, '#a3ff12', 3);
+        drawPixelLine(ax, ay, ax + Math.cos(a + 2.2) * 8, ay + Math.sin(a + 2.2) * 8, '#6ee700', 3);
+        g.fillStyle = '#ffffff'; g.fillRect(ax - 1, ay - 1, 2, 2);
+      } else if (prj.skill === 17) {
+        const bx = ax - Math.cos(ang) * 11, by = ay - Math.sin(ang) * 11;
+        drawPixelLine(bx, by, ax, ay, '#c026d3', 3);
+        drawPixelCircleFill(ax, ay, 4, '#f0abfc');
+        g.fillStyle = '#ffffff'; g.fillRect(ax - 1, ay - 1, 2, 2);
+      } else {
+        drawPixelCircleFill(ax, ay, 4, '#ffe066');
+        g.fillStyle = '#ffffff'; g.fillRect(ax - 1, ay - 1, 2, 2);
+      }
+    }
+
+    // 10. Flashes, Particles, Float Texts
+    if (f.tick !== lastLoggedTick) {
+      triggerTickEvents(f);
+      lastLoggedTick = f.tick;
+    }
+
+    for (const fl of flashes) {
+      fl.t += dt;
+      const u = fl.t / fl.dur;
+      if (u >= 1) continue;
+      if (fl.type === 'frost_nova') {
+        const curR = Math.round(fl.r * (0.35 + u * 0.70));
+        if (u < 0.45) drawPixelCircleFill(fl.x, fl.y, Math.round(curR * 0.9), 'rgba(120, 235, 255, 0.28)');
+        g.fillStyle = '#58e1ff'; drawPixelRing(fl.x, fl.y, curR, 1.0, false);
+        g.fillStyle = '#ffffff'; drawPixelRing(fl.x, fl.y, Math.round(curR * 0.65), 1.0, true);
+        for (let k = 0; k < 6; k++) {
+          const a = k * (Math.PI / 3) + u * 0.4;
+          drawPixelLine(fl.x + Math.cos(a) * curR * 0.25, fl.y + Math.sin(a) * curR * 0.25,
+            fl.x + Math.cos(a) * curR, fl.y + Math.sin(a) * curR, k % 2 === 0 ? '#ffffff' : '#90e0ef', 2);
+        }
+      } else if (fl.type === 'swing') {
+        const rad = 16, aStart = fl.ang - 0.85, aEnd = fl.ang + 0.85 * u;
+        for (let i = 0; i < 10; i++) {
+          const a = aStart + (aEnd - aStart) * (i / 9);
+          g.fillStyle = i > 6 ? '#ffffff' : fl.col;
+          g.fillRect(Math.round(fl.x + Math.cos(a) * rad), Math.round(fl.y + Math.sin(a) * rad * 0.75), 2, 2);
+        }
+        const st = Math.round(5 * (1 - u));
+        drawPixelLine(fl.tipX - st, fl.tipY, fl.tipX + st, fl.tipY, '#ffffff', 1);
+        drawPixelLine(fl.tipX, fl.tipY - st, fl.tipX, fl.tipY + st, fl.col, 1);
+      } else if (fl.type === 'clash') {
+        const len = Math.round(14 * (1 - u * 0.4));
+        drawPixelLine(fl.x - len, fl.y - len, fl.x + len, fl.y + len, '#ffffff', 2);
+        drawPixelLine(fl.x - len, fl.y + len, fl.x + len, fl.y - len, '#fff275', 2);
+        g.fillStyle = '#ff9f1c'; drawPixelRing(fl.x, fl.y, Math.round(5 + u * 14), 1.0, false);
+      } else if (fl.type === 'ring') {
+        g.fillStyle = fl.col; drawPixelRing(fl.x, fl.y, Math.round(fl.r * (0.4 + u * 0.7)), 1.0, false);
+      } else if (fl.type === 'shockwave') {
+        g.fillStyle = '#ffffff'; drawPixelRing(fl.x, fl.y, Math.round(fl.r * u), 1.0, false);
+        g.fillStyle = '#8ef9ff'; drawPixelRing(fl.x, fl.y, Math.round(fl.r * Math.max(0.1, u - 0.14)), 1.0, true);
+      } else if (fl.type === 'blast' || fl.type === 'meteor_boom') {
+        if (u < 0.35) drawPixelCircleFill(fl.x, fl.y, Math.round(fl.r * (0.5 + u)), 'rgba(255, 220, 120, 0.55)');
+        g.fillStyle = fl.type === 'meteor_boom' ? '#ff851b' : fl.col;
+        drawPixelRing(fl.x, fl.y, Math.round(fl.r * (0.35 + u * 0.75)), 1.0, false);
+        g.fillStyle = '#ffffff'; drawPixelRing(fl.x, fl.y, Math.round(fl.r * (0.2 + u * 0.5)), 1.0, true);
+      } else if (fl.type === 'lightning') {
+        const segs = 14; let lx = fl.x1, ly = fl.y1;
+        for (let i = 1; i <= segs; i++) {
+          const t = i / segs, nx = fl.x1 + (fl.x2 - fl.x1) * t;
+          const ny = fl.y1 + (fl.y2 - fl.y1) * t + (i === segs ? 0 : (Math.random() - 0.5) * 14);
+          drawPixelLine(lx, ly, nx, ny, '#ffe94d', 3);
+          drawPixelLine(lx, ly, nx, ny, '#ffffff', 1);
+          lx = nx; ly = ny;
+        }
+      } else if (fl.type === 'swap') {
+        drawPixelLine(fl.x1, fl.y1, fl.x2, fl.y2, '#ff6be0', 2);
+        drawPixelLine(fl.x1, fl.y1 - 24, fl.x1, fl.y1 + 10, '#ffffff', 3);
+        drawPixelLine(fl.x2, fl.y2 - 24, fl.x2, fl.y2 + 10, '#ff6be0', 3);
+      } else if (fl.type === 'blink') {
+        drawPixelLine(fl.x1, fl.y1, fl.x2, fl.y2, '#7df9ff', 1);
+        g.fillStyle = '#7df9ff';
+        drawPixelRing(fl.x1, fl.y1, Math.round(13 * (1 - u)), 1.0, true);
+        drawPixelRing(fl.x2, fl.y2, Math.round(4 + 15 * u), 1.0, false);
+      }
+    }
+    flashes = flashes.filter(fl => fl.t < fl.dur);
+
+    for (const p of particles) {
+      p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += p.grav * dt;
+      if (p.life > 0) { g.fillStyle = p.col; g.fillRect(Math.round(p.x), Math.round(p.y), p.sz, p.sz); }
+    }
+    particles = particles.filter(p => p.life > 0);
+
+    g.font = 'bold 10px monospace'; g.textAlign = 'center';
+    for (const ft of floatTexts) {
+      ft.t += dt; if (ft.t >= ft.dur) continue;
+      const y = Math.round(ft.y - ft.t * 16);
+      g.fillStyle = '#0e0b16'; g.fillText(ft.txt, Math.round(ft.x) + 1, y + 1);
+      g.fillStyle = ft.col; g.fillText(ft.txt, Math.round(ft.x), y);
+    }
+    floatTexts = floatTexts.filter(ft => ft.t < ft.dur);
+
+    g.restore();
+
+    document.getElementById('hudTop').innerHTML = `地图: <b>${replay.header.map}</b> | 时间: <b>${(f.tick * 0.05).toFixed(1)}s</b> (Tick ${f.tick}) | 安全圈半径: <b>${f.radius.toFixed(1)}m</b>`;
+    document.getElementById('seek').value = idx;
+    document.getElementById('timeTxt').textContent = `${idx} / ${replay.frames.length - 1} (${(f.tick * 0.05).toFixed(1)}s)`;
+  }
+
+  function loop(ts) {
+    const dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : 0.016;
+    lastTs = ts;
+    globalTime += dt;
+    if (playing && replay && replay.frames.length) {
+      playPos += dt * 20.0 * speed;
+      if (playPos >= replay.frames.length) { playPos = replay.frames.length - 1; playing = false; document.getElementById('btnPlay').textContent = '▶ 播放'; }
+    }
+    renderFrame(dt);
+    requestAnimationFrame(loop);
+  }
+
+  document.getElementById('btnCam').onclick = () => {
+    const r0 = (replay && replay.header.initial_radius) || 17.5;
+    if (camMode === 'follow') {
+      camMode = 'overview';
+      targetScale = Math.min(148 / r0, 8.2);
+      targetCamX = 0; targetCamY = 0;
+      document.getElementById('btnCam').textContent = '🗺️ 全景视角';
+    } else {
+      camMode = 'follow';
+      targetScale = 24.0;
+      document.getElementById('btnCam').textContent = '🎯 特写跟随';
+    }
+  };
+
+  cv.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    const factor = e.deltaY < 0 ? 1.12 : 0.89;
+    targetScale = Math.max(6.5, Math.min(34.0, targetScale * factor));
+  }, { passive: false });
+
+  let dragStart = null;
+  cv.addEventListener('mousedown', (e) => { dragStart = { x: e.clientX, y: e.clientY, cx: camX, cy: camY }; });
+  window.addEventListener('mousemove', (e) => {
+    if (!dragStart) return;
+    const rect = cv.getBoundingClientRect();
+    const k = PW / Math.max(1, rect.width);
+    camMode = 'free';
+    document.getElementById('btnCam').textContent = '🖐️ 自由视角';
+    targetCamX = dragStart.cx - ((e.clientX - dragStart.x) * k) / scalePxPerM;
+    targetCamY = dragStart.cy + ((e.clientY - dragStart.y) * k) / (scalePxPerM * 0.92);
+    camX = targetCamX; camY = targetCamY;
+  });
+  window.addEventListener('mouseup', () => { dragStart = null; });
+
+  document.getElementById('btnPlay').onclick = () => {
+    playing = !playing;
+    document.getElementById('btnPlay').textContent = playing ? '⏸ 暂停' : '▶ 播放';
+  };
+  document.getElementById('btnPrev').onclick = () => { playing = false; playPos = Math.max(0, Math.floor(playPos) - 1); };
+  document.getElementById('btnNext').onclick = () => { playing = false; if (replay) playPos = Math.min(replay.frames.length - 1, Math.floor(playPos) + 1); };
+  document.getElementById('seek').oninput = (e) => { playing = false; playPos = Number(e.target.value); };
+  document.getElementById('speedSel').onchange = (e) => { speed = Number(e.target.value); };
+  document.getElementById('fileInput').onchange = async (e) => {
+    const file = e.target.files[0];
+    if (file) loadReplay(await file.text(), file.name);
+  };
+  document.getElementById('btnDemo').onclick = () => {
+    if (window.DEMO_REPLAY_TEXT) loadReplay(window.DEMO_REPLAY_TEXT, 'Demo');
+  };
+
+  const stage = document.getElementById('stageBox');
+  stage.ondragover = (e) => { e.preventDefault(); stage.classList.add('dragover'); };
+  stage.ondragleave = () => stage.classList.remove('dragover');
+  stage.ondrop = async (e) => {
+    e.preventDefault(); stage.classList.remove('dragover');
+    const file = e.dataTransfer.files[0];
+    if (file) loadReplay(await file.text(), file.name);
+  };
+
+  (async () => {
+    const params = new URLSearchParams(location.search);
+    if (params.has('replay')) {
+      try {
+        const res = await fetch(params.get('replay'));
+        if (res.ok) {
+          const tk = params.has('tick') ? Number(params.get('tick')) : null;
+          loadReplay(await res.text(), params.get('replay'), Number.isFinite(tk) ? tk : null);
+          requestAnimationFrame(loop);
+          return;
+        }
+      } catch (err) { console.error(err); }
+    }
+    if (window.DEMO_REPLAY_TEXT) loadReplay(window.DEMO_REPLAY_TEXT, 'Demo');
+    requestAnimationFrame(loop);
+  })();
+})();
+</script>
+</body>
+</html>

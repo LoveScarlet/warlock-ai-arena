@@ -1,0 +1,8 @@
+WARLOCK_MAP 1
+name syn_ice_ring
+bounds 36
+ice_from 0.45
+wall -3.5 0.0 0.9
+wall  3.5 0.0 0.9
+wall  0.0 -3.5 0.9
+wall  0.0  3.5 0.9

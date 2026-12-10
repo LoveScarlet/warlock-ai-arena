@@ -1,0 +1,5 @@
+compiled <REPO>\contestants\claude_sonnet\submission\bot.exe at 01:46:03
+duel vs sparring_frost_magma: W14 L2 D0 faults=0 cald:4-0 glac:4-0 pill:3-1 twin:3-1 (7s)
+duel vs sparring_shield_barrage: W13 L3 D0 faults=0 cald:3-1 glac:4-0 pill:3-1 twin:3-1 (7s)
+ffa [mine, frost, shield, frost]: cald 1/8 avgrank 3.00 glac 4/8 avgrank 2.12 pill 0/8 avgrank 3.50 twin 5/8 avgrank 1.62 | wins by bot [10, 7, 3, 12] faults=0 (36s)
+DONE

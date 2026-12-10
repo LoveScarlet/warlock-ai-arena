@@ -1,0 +1,16 @@
+<REPO>\contestants\claude_opus\arena.exe
+<REPO>\contestants\claude_opus\bots
+<REPO>\contestants\claude_opus\build.py
+<REPO>\contestants\claude_opus\maps
+<REPO>\contestants\claude_opus\match.py
+<REPO>\contestants\claude_opus\submission
+<REPO>\contestants\claude_opus\template.cpp
+<REPO>\contestants\claude_opus\warlock.hpp
+<REPO>\contestants\claude_opus\_ls.txt
+<REPO>\contestants\claude_opus\bots\README.md
+<REPO>\contestants\claude_opus\bots\sparring_frost_magma.exe
+<REPO>\contestants\claude_opus\bots\sparring_shield_barrage.exe
+<REPO>\contestants\claude_opus\maps\caldera.txt
+<REPO>\contestants\claude_opus\maps\glacier.txt
+<REPO>\contestants\claude_opus\maps\pillars.txt
+<REPO>\contestants\claude_opus\maps\twin_bridge.txt

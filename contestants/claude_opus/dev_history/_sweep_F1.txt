@@ -1,0 +1,7 @@
+sweep F1 seeds=1-10 start 02:04:24
+base                                                | ME: wins 30/160 = 0.19  avg_rank 2.52 | fm: wins 51/160 = 0.32  avg_rank 2.38 | sb: wins 37/160 = 0.23  avg_rank 2.66 | [caldera=11/40; glacier=9/40; pillars=7/40; twin_bridge=3/40]  (02:10:26)
+cen05      FFA_CENTER=0.5                           | ME: wins 33/160 = 0.21  avg_rank 2.48 | fm: wins 48/160 = 0.30  avg_rank 2.41 | sb: wins 42/160 = 0.26  avg_rank 2.56 | [caldera=9/40; glacier=14/40; pillars=6/40; twin_bridge=4/40]  (02:16:24)
+pmin3      FFA_PMIN_ADD=3.0                         | ME: wins 34/160 = 0.21  avg_rank 2.38 | fm: wins 40/160 = 0.25  avg_rank 2.55 | sb: wins 38/160 = 0.24  avg_rank 2.67 | [caldera=14/40; glacier=8/40; pillars=7/40; twin_bridge=5/40]  (02:23:29)
+oth8       FFA_OTHER_W=8.0                          | ME: wins 38/160 = 0.24  avg_rank 2.38 | fm: wins 42/160 = 0.26  avg_rank 2.49 | sb: wins 30/160 = 0.19  avg_rank 2.79 | [caldera=14/40; glacier=10/40; pillars=11/40; twin_bridge=3/40]  (02:26:34)
+foc25      FFA_FOCUS=0.25                           | ME: wins 36/160 = 0.23  avg_rank 2.41 | fm: wins 34/160 = 0.21  avg_rank 2.67 | sb: wins 38/160 = 0.24  avg_rank 2.57 | [caldera=10/40; glacier=12/40; pillars=5/40; twin_bridge=9/40]  (02:28:17)
+done 02:28:17

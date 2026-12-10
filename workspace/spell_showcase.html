@@ -1,0 +1,1594 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>术士大战 · 16:9 多浮岛像素特效检阅台 v3</title>
+<style>
+:root {
+  --bg: #0b0a10;
+  --panel: #14121d;
+  --panel2: #1c1929;
+  --border: #2e2942;
+  --text: #efeaff;
+  --dim: #9b92b8;
+  --accent: #ff7a33;
+  --gold: #ffd166;
+  --cyan: #58d8ff;
+  --ok: #46e095;
+  --warn: #ffb84d;
+  --bad: #ff5c74;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; height: 100%; background: var(--bg); color: var(--text);
+  font: 13px/1.45 "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+#app { display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100vh; }
+header {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 7px 10px; padding: 7px 14px;
+  background: linear-gradient(180deg, #1a1628, #120f1c);
+  border-bottom: 1px solid var(--border);
+}
+.brand { font-size: 15px; font-weight: 800; color: var(--gold); display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.badge { font-size: 11px; padding: 2px 7px; border-radius: 99px; background: #2b2342; border: 1px solid #483b6e; color: #d5c7ff; }
+.spacer { flex: 1; }
+.ctrl { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+select, button {
+  font: inherit; font-size: 12px; color: var(--text); background: var(--panel2);
+  border: 1px solid #3a3354; border-radius: 6px; padding: 4px 9px; cursor: pointer; white-space: nowrap;
+}
+button:hover, select:hover { background: #272238; border-color: #5a4f80; }
+button.active { background: #3b2852; border-color: var(--accent); color: #fff; font-weight: 700; }
+button.primary { background: #b5451b; border-color: #ff874d; font-weight: 700; }
+button.primary:hover { background: #cc5224; }
+button.stress { background: #592045; border-color: #e652a3; font-weight: 700; }
+button.stress.active { background: #96266c; border-color: #ff8cd0; }
+
+main { display: grid; grid-template-columns: 286px minmax(0, 1fr); min-height: 0; }
+#sidebar { display: flex; flex-direction: column; min-height: 0; background: var(--panel); border-right: 1px solid var(--border); }
+.side-hd { padding: 8px 12px; font-size: 12px; color: var(--dim); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; }
+#skillList { flex: 1; overflow-y: auto; padding: 7px; display: flex; flex-direction: column; gap: 4px; }
+.sk {
+  display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; align-items: center; gap: 8px;
+  padding: 6px 8px; background: var(--panel2); border: 1px solid #29243b; border-radius: 7px; cursor: pointer;
+}
+.sk:hover { border-color: #54497a; background: #231f33; }
+.sk.sel { border-color: var(--accent); background: #2b2136; box-shadow: 0 0 0 1px rgba(255,122,51,0.35) inset; }
+.sk-ico { width: 26px; height: 26px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 14px; background: #14111f; border: 1px solid #352e4d; }
+.sk-name { font-weight: 700; font-size: 12.5px; display: flex; align-items: center; gap: 5px; }
+.sk-sub { font-size: 11px; color: var(--dim); }
+.cost { font-size: 10.5px; font-weight: 800; padding: 1px 6px; border-radius: 99px; background: #2f2618; color: var(--gold); border: 1px solid #6b5222; }
+.cost.free { background: #1d3328; color: #7af0b2; border-color: #2e6b4d; }
+
+#stageWrap { display: grid; grid-template-rows: minmax(0, 1fr) 128px; min-height: 0; background: #08070d; }
+#canvasBox { position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 10px; }
+#cv {
+  image-rendering: pixelated; image-rendering: crisp-edges;
+  border: 2px solid #382f52; border-radius: 10px;
+  box-shadow: 0 14px 45px rgba(0, 0, 0, 0.72), 0 0 28px rgba(255, 92, 36, 0.16);
+  background: #1a0b09; max-width: 100%; max-height: 100%; object-fit: contain;
+}
+.overlay-tag {
+  position: absolute; top: 16px; left: 18px;
+  background: rgba(14, 11, 22, 0.86); border: 1px solid #423862;
+  padding: 4px 10px; border-radius: 7px; font-size: 12px; color: #e2d9ff; pointer-events: none;
+}
+.overlay-tag b { color: var(--gold); }
+.collapse-banner {
+  position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
+  background: rgba(74, 24, 14, 0.90); border: 1px solid #ff7a33; color: #ffe3b8;
+  padding: 3px 12px; border-radius: 99px; font-size: 11.5px; font-weight: 700; pointer-events: none;
+}
+
+#inspector {
+  background: var(--panel); border-top: 1px solid var(--border);
+  padding: 9px 15px; display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 14px;
+}
+.info-title { font-size: 15px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+.role-tag { font-size: 11px; padding: 2px 7px; border-radius: 4px; background: #2b2342; color: #d5c7ff; border: 1px solid #4c3f75; }
+.stats-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 5px 0; }
+.stat { background: var(--panel2); border: 1px solid #2f2945; border-radius: 6px; padding: 2px 7px; font-size: 11.5px; color: #cfc7ea; }
+.stat b { color: #fff; }
+.desc { color: var(--dim); font-size: 12px; line-height: 1.45; }
+
+.review-box {
+  display: flex; flex-direction: column; justify-content: space-between;
+  background: var(--panel2); border: 1px solid #312a4a; border-radius: 8px; padding: 8px 10px;
+}
+.review-hd { font-size: 11.5px; color: var(--dim); display: flex; justify-content: space-between; }
+.review-btns { display: flex; gap: 5px; margin-top: 5px; }
+.review-btns button { flex: 1; padding: 5px 4px; font-size: 11.5px; font-weight: 700; }
+.btn-ok.picked { background: #194d34; border-color: var(--ok); color: #b8ffda; }
+.btn-edit.picked { background: #523b14; border-color: var(--warn); color: #ffe2a8; }
+.btn-cut.picked { background: #571c29; border-color: var(--bad); color: #ffc2cc; }
+.export-row { display: flex; gap: 5px; margin-top: 5px; }
+.export-row button { flex: 1; font-size: 11px; padding: 4px 6px; }
+#toast {
+  position: fixed; right: 18px; bottom: 18px; padding: 8px 14px; border-radius: 8px;
+  background: #233f32; border: 1px solid var(--ok); color: #d5ffeb; font-weight: 700; display: none; z-index: 99;
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand">🧙‍♀️ 术士大战 · 16:9 火山多浮岛检阅台 v3 <span class="badge">回旋镖黄金比例 · 冰爆寒冰箭</span></div>
+    <div class="spacer"></div>
+    <div class="ctrl">
+      <select id="selCaster" title="施法者"></select>
+      <select id="selTarget" title="靶子"></select>
+      <select id="selSpeed" title="弹速倍率">
+        <option value="1.0">弹速 1.0×</option>
+        <option value="1.25" selected>弹速 1.25×（推荐）</option>
+        <option value="1.55">弹速 1.55×（极速）</option>
+      </select>
+      <button id="btnSlow">0.5× 慢放</button>
+      <button id="btnReplay" class="primary">↻ 重播</button>
+      <button id="btnTour">🎬 巡演 14 技</button>
+      <button id="btnStress" class="stress">🔥 4人跨岛混战</button>
+    </div>
+  </header>
+
+  <main>
+    <aside id="sidebar">
+      <div class="side-hd">
+        <span>点击技能检阅多浮岛远程实战</span>
+        <span id="reviewCount">已审 0/19</span>
+      </div>
+      <div id="skillList"></div>
+    </aside>
+
+    <section id="stageWrap">
+      <div id="canvasBox">
+        <canvas id="cv" width="960" height="540"></canvas>
+        <div class="overlay-tag" id="stageHint">正在检阅：<b>小火球</b></div>
+        <div class="collapse-banner">⚠️ 外围裂纹浮岛即将崩落</div>
+      </div>
+
+      <div id="inspector">
+        <div>
+          <div class="info-title">
+            <span id="infoIcon">🔥</span>
+            <span id="infoName">小火球</span>
+            <span class="cost free" id="infoCost">免费自带</span>
+            <span class="role-tag" id="infoRole">均衡对波</span>
+          </div>
+          <div class="stats-row" id="infoStats"></div>
+          <div class="desc" id="infoDesc"></div>
+        </div>
+
+        <div class="review-box">
+          <div class="review-hd">
+            <span>导演观感打分</span>
+            <span id="curVerdictText">未标记</span>
+          </div>
+          <div class="review-btns">
+            <button class="btn-ok" id="vOk">✅ 好看保留</button>
+            <button class="btn-edit" id="vEdit">🛠️ 改特效</button>
+            <button class="btn-cut" id="vCut">❌ 建议移除</button>
+          </div>
+          <div class="export-row">
+            <button id="btnCopyReport">📋 复制 14 技审片清单</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<div id="toast">已复制到剪贴板！</div>
+
+<script src="assets/sprites_data.js?v=nohat2"></script>
+<script>
+(() => {
+  'use strict';
+
+  // 真 16:9 黄金像素分辨率：480 × 270 -> 2× 最近邻放大到 960 × 540！
+  // 世界尺度：24.0 m × 13.5 m => PXM = 20.0 px/m（严格对标回旋镖大作战的萌系大头小人 + 跨岛远程视野！）
+  const PW = 480, PH = 270;
+  const PXM = 20.0;
+  const SPRITE_DRAW = 40; // 大头清晰像素术士（约占屏宽 1/12，与回旋镖截图一模一样！）
+  const PROJ_Z = 15;
+
+  const off = document.createElement('canvas');
+  off.width = PW; off.height = PH;
+  const g = off.getContext('2d', { alpha: false });
+  g.imageSmoothingEnabled = false;
+
+  const cv = document.getElementById('cv');
+  const ctx = cv.getContext('2d', { alpha: false });
+  ctx.imageSmoothingEnabled = false;
+
+  // =========================================================================
+  // 16:9 火山多浮岛地图栅格（参考回旋镖浮岛构图：左副岛 + 窄桥 + 中央大主岛 + 熔岩裂隙 + 右副岛 + 掩体石柱 + 裂纹崩落预警区）
+  // 栅格 60 × 34（每格 8×8 px = 0.4m），直接预烘带 3D 悬崖壁厚的精致像素地形！
+  // =========================================================================
+  const GW = 60, GH = 34, CELL = 8;
+  // 0 = 岩浆海，1 = 稳固玄武岩，2 = 即将崩落的裂纹浮岛（外围预警），3 = 高耸黑曜石掩体柱
+  const mapGrid = new Uint8Array(GW * GH);
+
+  function buildMultiIslandMap() {
+    mapGrid.fill(0);
+    function fillEllipse(cx, cy, rx, ry, val) {
+      for (let y = 0; y < GH; y++) {
+        for (let x = 0; x < GW; x++) {
+          const dx = (x - cx) / rx, dy = (y - cy) / ry;
+          if (dx * dx + dy * dy <= 1.0) mapGrid[y * GW + x] = val;
+        }
+      }
+    }
+    function fillRect(x0, y0, x1, y1, val) {
+      for (let y = Math.max(0, y0); y <= Math.min(GH - 1, y1); y++)
+        for (let x = Math.max(0, x0); x <= Math.min(GW - 1, x1); x++)
+          mapGrid[y * GW + x] = val;
+    }
+
+    // 1. 左上/左中 浮岛（带外缘裂纹预警）
+    fillEllipse(10, 12, 7.5, 6.2, 2);
+    fillEllipse(11, 13, 5.2, 4.4, 1);
+    // 左下小浮岛（即将崩落）
+    fillEllipse(11, 24, 6.0, 4.5, 2);
+    fillRect(9, 17, 11, 20, 1); // 左侧南北小桥
+
+    // 2. 中央广阔主岛（上下略有岩浆凹口形成有趣悬崖地形！）
+    fillEllipse(30, 16, 12.2, 10.2, 1);
+    // 削出中央岛北、南两处戏剧性岩浆缺口（仿回旋镖截图！）
+    fillEllipse(24, 6, 4.0, 3.2, 0);
+    fillEllipse(36, 27, 4.4, 3.4, 0);
+
+    // 3. 右上浮岛 + 右下崩落浮岛
+    fillEllipse(49, 11, 7.2, 5.6, 1);
+    fillEllipse(49, 23, 7.4, 5.4, 2);
+    fillRect(47, 15, 50, 19, 1); // 右侧南北连桥
+
+    // 4. 连接左/中/右岛的三座横桥（窄桥拉扯 & 跨岩浆裂缝远程对射！）
+    fillRect(16, 11, 20, 13, 1); // 左中上桥
+    fillRect(15, 21, 21, 23, 1); // 左中下桥
+    fillRect(39, 10, 43, 12, 1); // 右中上桥
+    fillRect(39, 19, 43, 21, 1); // 右中下桥
+
+    // 5. 少量对称黑曜石掩体岩柱（可挡弹道、配合寒冰箭撞石爆裂溅射！）
+    fillRect(23, 14, 24, 15, 3);
+    fillRect(35, 17, 36, 18, 3);
+    fillRect(13, 15, 13, 16, 3);
+    fillRect(46, 13, 46, 14, 3);
+  }
+  buildMultiIslandMap();
+
+  function cellAtPx(px, py) {
+    const gx = Math.floor(px / CELL), gy = Math.floor(py / CELL);
+    if (gx < 0 || gx >= GW || gy < 0 || gy >= GH) return 0;
+    return mapGrid[gy * GW + gx];
+  }
+  function isLandPx(px, py) { const c = cellAtPx(px, py); return c === 1 || c === 2; }
+  function isWallPx(px, py) { return cellAtPx(px, py) === 3; }
+
+  // 预烘静态地形层（带 12px 立体像素悬崖壁 + 发光岩浆岸线 + 裂纹纹理 + 晶石掩体）
+  const terrainCanvas = document.createElement('canvas');
+  terrainCanvas.width = PW; terrainCanvas.height = PH;
+  const tg = terrainCanvas.getContext('2d');
+  tg.imageSmoothingEnabled = false;
+
+  let seedVal = 20261206;
+  function rand() { seedVal = (seedVal * 1664525 + 1013904223) >>> 0; return seedVal / 4294967296; }
+
+  function bakeTerrainLayer() {
+    tg.clearRect(0, 0, PW, PH);
+    const CLIFF_H = 11;
+
+    // 1. 先画岩浆岸线橙红辉光（在地块悬崖底脚外扩）
+    for (let y = 0; y < GH; y++) {
+      for (let x = 0; x < GW; x++) {
+        if (mapGrid[y * GW + x] === 0) continue;
+        const px = x * CELL, py = y * CELL;
+        tg.fillStyle = 'rgba(255, 115, 35, 0.34)';
+        tg.fillRect(px - 2, py + CLIFF_H - 1, CELL + 4, 4);
+      }
+    }
+
+    // 2. 立体玄武岩悬崖侧壁（往下延伸 11px，带明暗分层，瞬间有回旋镖浮岛立体感！）
+    for (let y = 0; y < GH; y++) {
+      for (let x = 0; x < GW; x++) {
+        const c = mapGrid[y * GW + x];
+        if (c === 0) continue;
+        const below = (y + 1 < GH) ? mapGrid[(y + 1) * GW + x] : 0;
+        if (below === 0) {
+          const px = x * CELL, py = (y + 1) * CELL;
+          tg.fillStyle = c === 2 ? '#3d2028' : '#221c30';
+          tg.fillRect(px, py, CELL, CLIFF_H);
+          tg.fillStyle = c === 2 ? '#592931' : '#302845';
+          tg.fillRect(px, py, CELL, 4);
+          // 悬崖底脚沾染岩浆暖反光
+          tg.fillStyle = '#c44516';
+          tg.fillRect(px, py + CLIFF_H - 2, CELL, 2);
+          // 纵向岩壁棱线
+          if ((x + y) % 2 === 0) {
+            tg.fillStyle = '#181324';
+            tg.fillRect(px + 2, py + 2, 1, CLIFF_H - 4);
+          }
+        }
+      }
+    }
+
+    // 3. 浮岛顶面玄武岩 & 崩落裂纹预警区
+    for (let y = 0; y < GH; y++) {
+      for (let x = 0; x < GW; x++) {
+        const c = mapGrid[y * GW + x];
+        if (c === 0) continue;
+        const px = x * CELL, py = y * CELL;
+        if (c === 2) {
+          // 即将崩落的浮岛（暖灰紫石面 + 醒目暗红裂纹！）
+          tg.fillStyle = ((x + y) % 2 === 0) ? '#3d3042' : '#382c3d';
+          tg.fillRect(px, py, CELL, CELL);
+          if (rand() < 0.55) {
+            tg.fillStyle = '#a83232';
+            tg.fillRect(px + 1, py + 3, 5, 1);
+            tg.fillRect(px + 4, py + 1, 1, 5);
+          }
+        } else {
+          // 稳固火山古岩面
+          tg.fillStyle = ((x * 3 + y * 5) % 4 === 0) ? '#343047' : '#2e2a40';
+          tg.fillRect(px, py, CELL, CELL);
+          if (rand() < 0.25) {
+            tg.fillStyle = '#3d3854';
+            tg.fillRect(px + 1, py + 2, 3, 2);
+          }
+        }
+        // 顶面与岩浆接壤的高光包边（让每座浮岛轮廓锐利无比！）
+        const up = y > 0 ? mapGrid[(y - 1) * GW + x] : 0;
+        const dn = y + 1 < GH ? mapGrid[(y + 1) * GW + x] : 0;
+        const lf = x > 0 ? mapGrid[y * GW + (x - 1)] : 0;
+        const rt = x + 1 < GW ? mapGrid[y * GW + (x + 1)] : 0;
+        tg.fillStyle = c === 2 ? '#ff7043' : '#585075';
+        if (up === 0) tg.fillRect(px, py, CELL, 1);
+        if (lf === 0) tg.fillRect(px, py, 1, CELL);
+        if (rt === 0) tg.fillRect(px + CELL - 1, py, 1, CELL);
+        if (dn === 0) {
+          tg.fillStyle = c === 2 ? '#ff9966' : '#6c6391';
+          tg.fillRect(px, py + CELL - 1, CELL, 1);
+        }
+      }
+    }
+
+    // 4. 高耸黑曜石掩体柱（带顶部晶亮高光与投影！）
+    for (let y = 0; y < GH; y++) {
+      for (let x = 0; x < GW; x++) {
+        if (mapGrid[y * GW + x] !== 3) continue;
+        const px = x * CELL, py = y * CELL;
+        // 掩体向右下的软影
+        tg.fillStyle = 'rgba(0,0,0,0.42)';
+        tg.fillRect(px + 3, py + 4, CELL + 2, CELL + 1);
+        // 立体柱身（向上突出 8px）
+        tg.fillStyle = '#191426';
+        tg.fillRect(px, py - 8, CELL, CELL + 8);
+        tg.fillStyle = '#2d2445';
+        tg.fillRect(px + 1, py - 7, CELL - 2, CELL + 4);
+        // 顶部菱面与熔岩紫晶棱光
+        tg.fillStyle = '#5c4b8a';
+        tg.fillRect(px + 1, py - 8, CELL - 2, 5);
+        tg.fillStyle = '#a88cff';
+        tg.fillRect(px + 2, py - 7, 3, 2);
+      }
+    }
+  }
+  bakeTerrainLayer();
+
+  const lavaBubbles = [];
+  for (let i = 0; i < 95; i++) {
+    lavaBubbles.push({ x: Math.floor(rand() * PW), y: Math.floor(rand() * PH), ph: rand() * 6.28, sp: 0.8 + rand() * 1.4, sz: rand() < 0.7 ? 2 : 3 });
+  }
+
+  // 18 技能定义（与最新 warlock.hpp 引擎数值完全同步）
+  const SKILLS = [
+    { id: 0, key: 'fireball', name: '小火球', cost: 0, icon: '🔥', role: '高速对波', color: '#ff7733',
+      cd: '2.60s', windup: '0.15s', dmg: '12', kb: '13.5 m/s', extra: '弹速 23.0m/s · 射程 17m · 权重 2',
+      desc: '左岛跨桥高速远射！弹速提升至 23 m/s，先演空中火球命中把人轰进裂隙，后演双火球空中对波炸出火花。', dur: 4.3 },
+    { id: 1, key: 'frostbolt', name: '寒冰箭', cost: 2, icon: '❄️', role: '极速冰爆限制', color: '#58e1ff',
+      cd: '2.50s', windup: '0.15s', dmg: '5', kb: '4.5 m/s (微退)', extra: '弹速 29.0m/s · 爆R 2.2m 冰环+减速',
+      desc: '29 m/s 极速冰箭！无论撞掩体、空中对波还是命中，都会爆开 R 2.2m 冰环挂 -25% 减速限制走位！', dur: 4.5 },
+    { id: 2, key: 'fire_mine', name: '爆裂魔雷', cost: 2, icon: '💣', role: '桥头封路陷阱', color: '#ff4d6d',
+      cd: '5.00s', windup: '0.15s', dmg: '12', kb: '16.0 m/s', extra: '0.45s武装 · 0.35s引信 · 100%破盾',
+      desc: '直接把魔雷埋在窄桥口！敌人一过桥触发 0.35s 引信，直接炸进旁边岩浆裂隙！', dur: 4.0 },
+    { id: 3, key: 'drain', name: '圣光护盾', cost: 2, icon: '✨', role: '低费抗推续航', color: '#ffd166',
+      cd: '10.5s', windup: '0.20s引导', dmg: '回 20 HP', kb: '2.0s 霸体(减伤/抗推50%)', extra: '2金币神技 · 被打断返还冷却',
+      desc: '降至 2 金币！站定 0.20s 瞬回 20 HP 并开启 2.0s 金盾霸体（减伤与抗击退 50%），被打断返还冷却！', dur: 4.0 },
+    { id: 4, key: 'shockwave', name: '烈风推波', cost: 4, icon: '💨', role: '桥口强推清弹', color: '#8ef9ff',
+      cd: '4.80s', windup: '0.10s', dmg: '8', kb: '20.0 m/s', extra: '半径 3.1m · 敌弹统一扣2权重',
+      desc: '主岛悬崖边贴脸瞬爆 3.1m 白色风浪环：把迎面飞来的火球震碎，同时一巴掌把对手轰进岩浆缺口！', dur: 3.5 },
+    { id: 5, key: 'rush', name: '疾风冲锋', cost: 3, icon: '🦅', role: '跨桥撞飞', color: '#ffca3a',
+      cd: '6.00s', windup: '0.10s', dmg: '10', kb: '18.0 m/s', extra: '16.0m/s × 0.30s · +0.3m判定半径',
+      desc: '拖出金色残影从左岛过桥疾风突袭，把中岛上的对手直接撞飞进右侧岩浆海！', dur: 3.6 },
+    { id: 6, key: 'lightning', name: '闪电链', cost: 3, icon: '⚡', role: '跨岛破盾斩杀', color: '#ffe94d',
+      cd: '5.40s', windup: '0.15+0.30s', dmg: '28 (高额直伤)', kb: '4.0 m/s', extra: '射程 16m · 不可见瞬发高伤',
+      desc: '左岛挥杖对准目标，0.30s 后锯齿雷击直穿中岛，打出 28 点爆发直伤将残血对手一刀秒杀！', dur: 3.6 },
+    { id: 7, key: 'magma_orb', name: '熔岩重球', cost: 3, icon: '☄️', role: '重炮推土机', color: '#ff421f',
+      cd: '6.00s', windup: '0.25s', dmg: '14', kb: '22.0 m/s', extra: '弹速 17.5m/s · 权重 4 (穿墙碾压)',
+      desc: '弹速 17.5 m/s、无视柱体穿墙的熔岩核！正面碾碎迎面小火球后，一炮把中岛敌人轰飞进右边岩浆！', dur: 4.2 },
+    { id: 8, key: 'meteor', name: '天降陨石', cost: 4, icon: '💥', role: '封岛核爆', color: '#ff851b',
+      cd: '7.60s', windup: '0.15+1.00s', dmg: '40', kb: '23.0 m/s', extra: '1.00s下落 · 爆R 2.65m · 落地前6帧可见',
+      desc: '跨岛在主岛落下 1.00s 延时陨石封死退路，烈焰流星天降 40 点核爆伤害把人炸下悬崖！', dur: 4.2 },
+    { id: 9, key: 'gravity', name: '引力黑洞', cost: 4, icon: '🌀', role: '封桥禁位移', color: '#a864ff',
+      cd: '5.50s', windup: '0.35s定点', dmg: '8 (终爆)', kb: '牵引 + 禁位移', extra: '射程 15m · R 3.8m · 存2.10s · 禁闪现/微步/冲锋',
+      desc: '0.35s 紫环蓄力后展开暗紫黑洞！持续 2.10s 强力牵引并封锁场内闪现/微步/冲锋，终爆收尾！', dur: 4.5 },
+    { id: 10, key: 'swap', name: '移形换位', cost: 3, icon: '🔄', role: '极速阴人', color: '#ff5cd6',
+      cd: '7.20s', windup: '0.15s', dmg: '4', kb: '位置互换', extra: '弹速 35.0m/s · 权重 2 · 穿弹可换出黑洞',
+      desc: '弹速 35.0 m/s 且可穿透飞行物！施法者跳进岩浆裂隙甩出洋红星光球互换位置把人丢进岩浆！', dur: 4.1 },
+    { id: 11, key: 'shield', name: '反射护盾', cost: 5, icon: '🛡️', role: '极限弹反', color: '#45c4ff',
+      cd: '4.50s', windup: '0.00s瞬发', dmg: '弹回 1.25×', kb: '减半雷/陨/雷', extra: '0.50s极限窗口 · 豁免GCD · 爆发减半',
+      desc: '面对高速弹道或爆发，0 前摇开出 0.50s 电蓝六角盾，1.25× 弹回投射物并使闪电/陨石/魔雷伤害击退减半！', dur: 4.1 },
+    { id: 12, key: 'teleport', name: '闪现', cost: 5, icon: '🌟', role: '跨浆回岛自救', color: '#7df9ff',
+      cd: '7.00s', windup: '0.05s', dmg: '0', kb: '清60%击退惯性', extra: '最远 7.2m · 7秒CD',
+      desc: '被从左岛轰飞掉进岩浆海，瞬间爆裂天蓝星芒跨过 7.2m 岩浆裂隙闪回中央主岛！', dur: 3.9 },
+    { id: 13, key: 'fire_barrage', name: '连发火球', cost: 3, icon: '🎆', role: '近中距扇形压制', color: '#ff922b',
+      cd: '5.40s', windup: '0.05s', dmg: '6/颗(衰减)', kb: '6.5m/s(衰减)', extra: '弹速 22.0m/s · 射程 9.5m · 6发 ±15°',
+      desc: '射程 9.5m、弹速 22 m/s！0.30s 连喷 6 发 ±15° 扇形火球，近中距离半空截击对波并压制走位！', dur: 4.0 },
+    { id: 14, key: 'hook', name: '幽冥钩爪', cost: 3, icon: '🪝', role: '抓人/钩墙位移', color: '#38ef7d',
+      cd: '5.50s', windup: '0.15s', dmg: '12', kb: '13.0 m/s 反拉', extra: '弹速 28.0m/s · 权重 2 · 0.8s 减速+沉默',
+      desc: '28 m/s 锁链飞爪！命中敌人拉回并附加 0.8s 减速与沉默；若命中墙体或石柱，则将自己拉向墙体实现位移！', dur: 4.1 },
+    { id: 15, key: 'boomerang', name: '回旋飞刃', cost: 2, icon: '🪃', role: '碰物折返减CD', color: '#a3ff12',
+      cd: '5.60s', windup: '0.10s', dmg: '9', kb: '10.0 m/s', extra: '弹速 21m/s · 返程半速(10.5m/s) · 接住减70%CD',
+      desc: '撞人/撞弹停顿 0.2s 后沿反方向直线飞回；到程/撞墙追踪主人返回，自己接住返还 70% 冷却！', dur: 4.3 },
+    { id: 16, key: 'wind_step', name: '御风微步', cost: 2, icon: '🍃', role: '应急短闪', color: '#9bf6ff',
+      cd: '10.0s', windup: '0.05s', dmg: '0', kb: '清60%惯性', extra: '2金币 · 最远 4.2m · 10秒CD',
+      desc: '2 金币应急短闪！10.0 秒长冷却不抢 5 金币闪现饭碗，关键时刻横移 4.2m 躲开致命陨石！', dur: 3.6 },
+    { id: 17, key: 'arcane_lance', name: '奥术追踪弹', cost: 4, icon: '🔱', role: '1.5秒追踪击飞', color: '#c77dff',
+      cd: '6.50s', windup: '0.25s', dmg: '20', kb: '14.0 m/s (撞击方向)', extra: '移速 8m/s · 追踪 1.5s · 权重 3',
+      desc: '8 m/s 持续 1.5 秒自动追踪最近敌人！权重 3 可碾碎小弹道，撞中后朝撞击方向强力击飞并打出 20 点高伤！', dur: 4.0 },
+  ];
+
+  const SPRITE_BUNDLE = window.WARLOCK_VOX_SPRITES || {};
+  const CHAR_KEYS = Object.keys(SPRITE_BUNDLE).filter(k => !k.startsWith('demo_'));
+  const SPRITE_IMGS = {};
+  for (const k of Object.keys(SPRITE_BUNDLE)) {
+    const im = new Image(); im.src = SPRITE_BUNDLE[k].sheet; SPRITE_IMGS[k] = im;
+  }
+
+  let casterKey = CHAR_KEYS.includes('gemini') ? 'gemini' : (CHAR_KEYS[0] || 'demo_red');
+  let targetKey = CHAR_KEYS.includes('fable') ? 'fable' : (CHAR_KEYS[1] || 'demo_blue');
+  let curSkillIdx = 1; // 默认直接打开新版【寒冰箭 · 冰爆范围】给主人第一眼检阅！
+  let speedMult = 1.25;
+  let slowMode = false, autoTour = false, stressMode = false;
+  const verdicts = {};
+
+  let simTime = 0, globalTime = 0, shakeTimer = 0, shakeAmp = 0;
+  let particles = [], flashes = [], floatTexts = [], sim = null;
+
+  function addShake(amp, dur) { shakeAmp = Math.max(shakeAmp, amp); shakeTimer = Math.max(shakeTimer, dur); }
+  function spawnPart(x, y, vx, vy, col, life, sz = 2, grav = 0) { particles.push({ x, y, vx, vy, col, life, maxLife: life, sz, grav }); }
+  function spawnBurst(x, y, count, cols, sMin, sMax, lMin, lMax, sz = 2) {
+    for (let i = 0; i < count; i++) {
+      const a = Math.random() * Math.PI * 2, sp = sMin + Math.random() * (sMax - sMin);
+      spawnPart(x, y, Math.cos(a) * sp, Math.sin(a) * sp, cols[Math.floor(Math.random() * cols.length)], lMin + Math.random() * (lMax - lMin), sz);
+    }
+  }
+  function spawnClash(x, y, z = PROJ_Z) {
+    flashes.push({ type: 'clash', x, y: y - z, t: 0, dur: 0.26 });
+    spawnBurst(x, y - z, 14, ['#ffffff', '#fff275', '#ff9f1c', '#ff5400'], 35, 130, 0.14, 0.34, 2);
+    addShake(1.6, 0.11);
+  }
+  function spawnLavaSplash(x, y) { spawnBurst(x, y, 12, ['#ffdd57', '#ff7b00', '#ff3b1f'], 20, 75, 0.22, 0.44, 2); }
+  function addText(x, y, txt, col = '#fff') { floatTexts.push({ x, y, txt, col, t: 0, dur: 1.0 }); }
+
+  // 新版【寒冰箭 · 冰爆新星】爆炸函数：任何碰撞/命中/到程均触发 R 2.2m (44px) 范围冰爆！
+  function detonateFrostNova(p) {
+    const R = 2.2 * PXM; // 44px 醒目晶莹冰环！
+    flashes.push({ type: 'frost_nova', x: p.x, y: p.y - p.z * 0.4, r: R, t: 0, dur: 0.42 });
+    spawnBurst(p.x, p.y - p.z * 0.6, 22, ['#ffffff', '#c7f9ff', '#58e1ff', '#00a8e8'], 32, 130, 0.20, 0.45, 2);
+    addShake(2.0, 0.12);
+    for (let ui = 0; ui < sim.units.length; ui++) {
+      if (ui === p.owner) continue;
+      const u = sim.units[ui];
+      if (u.hp <= 0) continue;
+      const dx = u.x - p.x, dy = u.y - p.y, d = Math.hypot(dx, dy);
+      if (d <= R + 10) {
+        const nx = d > 1 ? dx / d : 1, ny = d > 1 ? dy / d : 0;
+        const bati = u.batiT > 0 ? 0.5 : 1.0;
+        u.hp = Math.max(0, u.hp - 2);
+        u.slowT = 1.8;
+        u.vx += nx * 4.5 * PXM * bati;
+        u.vy += ny * 4.5 * PXM * bati;
+        u.hitFlash = 0.18;
+        addText(u.x, u.y - 38, '-2 冰爆减速限制!', '#7ef9ff');
+      }
+    }
+  }
+
+  function facingToFrameIdx(facingRad) {
+    const yawDeg = (90 - facingRad * 180 / Math.PI + 3600) % 360;
+    return Math.round(yawDeg / 45) % 8;
+  }
+
+  function getStaffTip(u) {
+    const meta = SPRITE_BUNDLE[u.charKey];
+    const idx = facingToFrameIdx(u.facing);
+    if (meta && meta.castTips && meta.castTips[idx]) {
+      const [ox, oy] = meta.castTips[idx];
+      const screenX = u.x + ox * SPRITE_DRAW;
+      const screenY = u.y + oy * SPRITE_DRAW;
+      const z = Math.max(9, Math.round(u.y - screenY));
+      return { x: screenX, y: u.y, screenX, screenY, z };
+    }
+    const fx = Math.cos(u.facing), fy = Math.sin(u.facing);
+    return { x: u.x + fx * 14, y: u.y + fy * 6, screenX: u.x + fx * 14, screenY: u.y - PROJ_Z, z: PROJ_Z };
+  }
+
+  function triggerCastSwing(u, spellColor = '#ffd166', dur = 0.34) {
+    u.castAnimT = Math.max(u.castAnimT, dur);
+    u.castColor = spellColor;
+    const tip = getStaffTip(u);
+    flashes.push({ type: 'swing', x: u.x, y: u.y - 14, tipX: tip.screenX, tipY: tip.screenY, ang: u.facing, col: spellColor, t: 0, dur: 0.22 });
+    spawnBurst(tip.screenX, tip.screenY, 7, ['#ffffff', spellColor], 20, 65, 0.10, 0.22, 2);
+    return tip;
+  }
+
+  function drawWarlock(u) {
+    const meta = SPRITE_BUNDLE[u.charKey];
+    const img = SPRITE_IMGS[u.charKey];
+    const px = Math.round(u.x), py = Math.round(u.y);
+    const col = meta ? meta.color : '#ff8844';
+
+    // 回旋镖同款：脚底暗影 + 清晰高对比色环 + 朝向小三角箭头！
+    g.fillStyle = 'rgba(0,0,0,0.46)';
+    drawPixelEllipse(px, py + 3, 9, 5);
+    g.fillStyle = col;
+    drawPixelRing(px, py + 2, 11, 0.55);
+    // 朝向指示小尖头
+    const ax = Math.round(px + Math.cos(u.facing) * 14), ay = Math.round(py + 2 + Math.sin(u.facing) * 8);
+    g.fillRect(ax - 1, ay - 1, 3, 3);
+
+    if (u.batiT > 0) {
+      g.fillStyle = (Math.floor(globalTime * 14) % 2 === 0) ? '#ffe66d' : '#ffaa00';
+      drawPixelRing(px, py + 1, 14, 0.55);
+      drawPixelRing(px, py - 10, 13, 0.55);
+    }
+    if (u.slowT > 0) {
+      g.fillStyle = '#6be8ff';
+      drawPixelRing(px, py + 2, 14, 0.55);
+    }
+
+    if (u.afterimages) {
+      for (const ai of u.afterimages) {
+        g.globalAlpha = ai.a * 0.45;
+        drawSpriteFrame(img, meta, ai.x, ai.y, ai.facing, false, 0);
+      }
+      g.globalAlpha = 1;
+    }
+
+    const bob = u.moving ? Math.round(Math.abs(Math.sin(globalTime * 14)) * -2) : 0;
+    const isCasting = u.castAnimT > 0;
+    const lungeX = isCasting ? Math.round(Math.cos(u.facing) * 2) : 0;
+    const lungeY = isCasting ? Math.round(Math.sin(u.facing) * 1) : 0;
+    drawSpriteFrame(img, meta, px + lungeX, py + bob + lungeY, u.facing, isCasting, u.hitFlash);
+
+    if (isCasting) {
+      const tip = getStaffTip(u);
+      drawPixelCircleFill(tip.screenX + lungeX, tip.screenY + bob, 3, u.castColor || '#ffd166');
+      g.fillStyle = '#ffffff';
+      g.fillRect(Math.round(tip.screenX + lungeX) - 1, Math.round(tip.screenY + bob) - 1, 2, 2);
+    }
+
+    if (u.shieldT > 0) {
+      const pulse = Math.sin(globalTime * 36) > 0 ? '#b0f4ff' : '#3db8ff';
+      drawPixelHexShield(px, py - 11, 18, pulse);
+    }
+
+    const bw = 24, bh = 3, bx = px - 12, by = py - 35;
+    g.fillStyle = '#0e0b16'; g.fillRect(bx - 1, by - 1, bw + 2, bh + 2);
+    const ratio = Math.max(0, Math.min(1, u.hp / 100));
+    g.fillStyle = ratio > 0.45 ? '#4ce890' : (ratio > 0.22 ? '#ffbe3d' : '#ff4757');
+    g.fillRect(bx, by, Math.round(bw * ratio), bh);
+  }
+
+  function drawSpriteFrame(img, meta, px, py, facingRad, isCastPose, hitFlash) {
+    if (!img || !img.complete || !meta) { g.fillStyle = '#ff66aa'; g.fillRect(px - 6, py - 16, 12, 16); return; }
+    const idx = facingToFrameIdx(facingRad);
+    const row = (isCastPose && (meta.rows || 1) >= 2) ? 1 : 0;
+    const fs = meta.frameSize || 76;
+    g.drawImage(img, idx * fs, row * fs, fs, fs, Math.round(px - SPRITE_DRAW * 0.50), Math.round(py - SPRITE_DRAW * 0.84), SPRITE_DRAW, SPRITE_DRAW);
+    if (hitFlash > 0) { g.fillStyle = 'rgba(255,255,255,0.45)'; g.fillRect(Math.round(px - 8), Math.round(py - 22), 16, 20); }
+  }
+
+  function drawPixelEllipse(cx, cy, rx, ry) {
+    for (let y = -ry; y <= ry; y++) {
+      const span = Math.round(rx * Math.sqrt(Math.max(0, 1 - (y * y) / (ry * ry + 0.01))));
+      g.fillRect(cx - span, cy + y, span * 2, 1);
+    }
+  }
+  function drawPixelCircleFill(cx, cy, r, col) {
+    g.fillStyle = col; const ir = Math.round(r);
+    for (let y = -ir; y <= ir; y++) {
+      const x = Math.round(Math.sqrt(Math.max(0, ir * ir - y * y)));
+      g.fillRect(Math.round(cx) - x, Math.round(cy) + y, x * 2, 1);
+    }
+  }
+  function drawPixelRing(cx, cy, r, yScale = 1.0, dashed = false) {
+    const steps = Math.max(24, Math.round(r * 5));
+    for (let i = 0; i < steps; i++) {
+      if (dashed && (i % 4 >= 2)) continue;
+      const a = (i / steps) * Math.PI * 2;
+      g.fillRect(Math.round(cx + Math.cos(a) * r), Math.round(cy + Math.sin(a) * r * yScale), 1, 1);
+    }
+  }
+  function drawPixelLine(x0, y0, x1, y1, col, thick = 1) {
+    g.fillStyle = col;
+    let ix0 = Math.round(x0), iy0 = Math.round(y0);
+    const ix1 = Math.round(x1), iy1 = Math.round(y1);
+    const dx = Math.abs(ix1 - ix0), dy = Math.abs(iy1 - iy0);
+    const sx = ix0 < ix1 ? 1 : -1, sy = iy0 < iy1 ? 1 : -1;
+    let err = dx - dy, offT = Math.floor(thick / 2);
+    while (true) {
+      g.fillRect(ix0 - offT, iy0 - offT, thick, thick);
+      if (ix0 === ix1 && iy0 === iy1) break;
+      const e2 = err * 2;
+      if (e2 > -dy) { err -= dy; ix0 += sx; }
+      if (e2 < dx) { err += dx; iy0 += sy; }
+    }
+  }
+  function drawPixelHexShield(cx, cy, r, col) {
+    drawPixelCircleFill(cx, cy, r - 1, 'rgba(65, 195, 255, 0.22)');
+    const pts = [];
+    for (let i = 0; i < 6; i++) { const a = (i * 60 - 30) * Math.PI / 180; pts.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); }
+    for (let i = 0; i < 6; i++) drawPixelLine(pts[i][0], pts[i][1], pts[(i + 1) % 6][0], pts[(i + 1) % 6][1], col, 2);
+    g.fillStyle = '#ffffff'; g.fillRect(cx - 5, cy - r + 3, 4, 2);
+  }
+
+  function drawArena() {
+    // 1. 深沉暗红岩浆海（克制亮度，烘托浮岛与亮色技能）
+    g.fillStyle = '#240b09';
+    g.fillRect(0, 0, PW, PH);
+    for (let y = 0; y < PH; y += 6) {
+      const shift = Math.round(Math.sin(globalTime * 1.15 + y * 0.07) * 9);
+      g.fillStyle = (y % 12 === 0) ? '#36110c' : '#2c0e0a';
+      g.fillRect(0, y, PW, 3);
+      for (let x = ((shift % 30) + 30) % 30; x < PW; x += 30) {
+        g.fillStyle = '#631f10'; g.fillRect(x, y, 11, 2);
+      }
+    }
+    for (const b of lavaBubbles) {
+      if (isLandPx(b.x, b.y) || isWallPx(b.x, b.y)) continue;
+      const v = Math.sin(globalTime * b.sp + b.ph);
+      if (v > 0.35) { g.fillStyle = v > 0.82 ? '#ff8e33' : '#9c3214'; g.fillRect(b.x, b.y, b.sz, b.sz); }
+    }
+
+    // 2. 叠绘预烘好的立体多浮岛地形层
+    g.drawImage(terrainCanvas, 0, 0);
+
+    // 3. 即将崩落浮岛的脉冲红光呼吸（提示观众“这些边缘浮岛快塌了！”）
+    const pulseA = 0.08 + 0.08 * Math.sin(globalTime * 5.0);
+    g.fillStyle = `rgba(255, 80, 45, ${pulseA.toFixed(3)})`;
+    for (let y = 0; y < GH; y++) {
+      for (let x = 0; x < GW; x++) {
+        if (mapGrid[y * GW + x] === 2) g.fillRect(x * CELL, y * CELL, CELL, CELL);
+      }
+    }
+  }
+
+  function makeUnit(charKey, x, y, facing, hp = 100) {
+    return { charKey, x, y, vx: 0, vy: 0, facing, hp, shieldT: 0, batiT: 0, slowT: 0, hitFlash: 0, castAnimT: 0, castColor: '#ffd166', moving: false, inLava: false, afterimages: [] };
+  }
+
+  function spawnProjFromStaff(u, ownerIdx, type, dirX, dirY, speedMps, r, power, maxRangeM = 18, color = '#ff7733') {
+    const tip = triggerCastSwing(u, color, type === 'mini_fire' ? 0.14 : 0.34);
+    const spdPx = speedMps * speedMult * PXM;
+    const ttl = (maxRangeM / (speedMps * speedMult)) + 0.04;
+    sim.projs.push({ type, owner: ownerIdx, x: tip.x, y: tip.y, z: tip.z, vx: dirX * spdPx, vy: dirY * spdPx, r, power, ttl });
+  }
+
+  function resetDemo() {
+    simTime = 0; particles = []; flashes = []; floatTexts = [];
+    if (stressMode) { initStressSim(); return; }
+
+    const sk = SKILLS[curSkillIdx];
+    // 默认跨岛远程对射站位：施法者在左岛 (88, 102)，靶子在中央主岛右侧 (284, 102) -> 隔着窄桥和岩浆裂缝远射！
+    const c = makeUnit(casterKey, 92, 102, 0, 100);
+    const t = makeUnit(targetKey, 286, 102, Math.PI, 100);
+    sim = { key: sk.key, dur: sk.dur, units: [c, t], projs: [], hazards: [], flags: {} };
+
+    if (sk.key === 'frostbolt') {
+      // 【纯限制冰爆演示】靶子躲在石柱后方，寒冰箭撞石柱引爆冰环挂 -25% 减速（仅 2 点微伤）！
+      c.x = 88; c.y = 118; c.facing = 0;
+      t.x = 222; t.y = 106; t.facing = Math.PI; t.hp = 100;
+    } else if (sk.key === 'fire_mine') {
+      // 埋在左中上桥口！
+      c.x = 210; c.y = 100; c.facing = Math.PI;
+      t.x = 96; t.y = 100; t.facing = 0;
+    } else if (sk.key === 'drain') {
+      c.x = 220; c.y = 115; c.facing = 0;
+      t.x = 340; t.y = 115; t.facing = Math.PI;
+    } else if (sk.key === 'shockwave') {
+      c.x = 266; c.y = 100; c.facing = 0;
+      t.x = 304; t.y = 100; t.facing = Math.PI;
+    } else if (sk.key === 'rush') {
+      c.x = 120; c.y = 100; c.facing = 0;
+      t.x = 248; t.y = 100; t.facing = Math.PI;
+    } else if (sk.key === 'lightning') {
+      // 左岛跨岩浆裂隙秒杀刚爬上主岛的残血对手！
+      c.x = 92; c.y = 102; c.facing = 0;
+      t.x = 338; t.y = 102; t.facing = Math.PI; t.hp = 24;
+    } else if (sk.key === 'swap') {
+      // 施法者故意站在左中岩浆裂隙里，把中央主岛上的满血对手直接换进岩浆裂隙！
+      c.x = 148; c.y = 152; c.facing = -0.22;
+      t.x = 268; t.y = 126; t.facing = Math.PI - 0.22;
+    } else if (sk.key === 'shield') {
+      c.x = 196; c.y = 112; c.facing = 0;
+      t.x = 382; t.y = 112; t.facing = Math.PI;
+    } else if (sk.key === 'teleport') {
+      c.x = 186; c.y = 160; c.facing = 0;
+      t.x = 290; t.y = 120; t.facing = Math.PI;
+    } else if (sk.key === 'gravity') {
+      c.x = 96; c.y = 102; c.facing = 0.12;
+      t.x = 286; t.y = 122; t.facing = Math.PI;
+    }
+  }
+
+  function stepSingleSkill(dt) {
+    const s = sim;
+    const [c, t] = s.units;
+    simTime += dt;
+    function once(tag, atSec, fn) { if (!s.flags[tag] && simTime >= atSec) { s.flags[tag] = true; fn(); } }
+
+    const fric = Math.pow(0.88, dt * 20);
+    for (const u of s.units) {
+      u.shieldT = Math.max(0, u.shieldT - dt);
+      u.batiT = Math.max(0, u.batiT - dt);
+      u.slowT = Math.max(0, u.slowT - dt);
+      u.hitFlash = Math.max(0, u.hitFlash - dt);
+      u.castAnimT = Math.max(0, u.castAnimT - dt);
+      const nx = u.x + u.vx * dt, ny = u.y + u.vy * dt;
+      if (!isWallPx(nx, ny)) { u.x = nx; u.y = ny; } else { u.vx *= -0.3; u.vy *= -0.3; }
+      u.vx *= fric; u.vy *= fric;
+      u.moving = Math.hypot(u.vx, u.vy) > 10;
+      if (Math.hypot(u.vx, u.vy) > 95 && Math.random() < 0.65) spawnPart(u.x, u.y + 2, -u.vx * 0.08, -u.vy * 0.08, '#9d95b5', 0.24, 2);
+      const out = !isLandPx(u.x, u.y);
+      if (out && !u.inLava) spawnLavaSplash(u.x, u.y);
+      u.inLava = out;
+      if (u.inLava && Math.random() < 0.35) spawnPart(u.x + (Math.random() - 0.5) * 8, u.y + 2, 0, -26, '#ff8b2b', 0.28, 2);
+      if (u.afterimages) { for (const ai of u.afterimages) ai.a -= dt * 3.0; u.afterimages = u.afterimages.filter(ai => ai.a > 0); }
+    }
+
+    switch (s.key) {
+      case 'fireball':
+        once('f1', 0.30, () => spawnProjFromStaff(c, 0, 'fireball', 1, 0, 15.0, 5, 2, 20, '#ff7733'));
+        once('f2', 2.05, () => {
+          t.x = 296; t.y = 102; t.vx = 0; t.hp = 100;
+          spawnProjFromStaff(c, 0, 'fireball', 1, 0, 15.0, 5, 2, 20, '#ff7733');
+          spawnProjFromStaff(t, 1, 'fireball', -1, 0, 15.0, 5, 2, 20, '#ff7733');
+          addText(195, 68, '跨桥空中对波!', '#ffe066');
+        });
+        break;
+
+      case 'frostbolt':
+        // 第 1 幕：瞄准石柱撞爆，靠 R 2.2m 冰霜星爆溅射秒杀躲在石柱后面的残血靶子！
+        once('fb1', 0.35, () => {
+          addText(192, 82, '撞石引爆冰霜星爆!', '#7ef9ff');
+          spawnProjFromStaff(c, 0, 'frostbolt', 1, 0, 17.5, 4, 1, 18, '#58e1ff');
+        });
+        // 第 2 幕：靶子满血回场、放出火球，与寒冰箭在靶子身前对波 -> 碰撞直接炸开冰爆减速靶子！
+        once('fb2', 2.15, () => {
+          t.x = 260; t.y = 102; t.vx = 0; t.vy = 0; t.hp = 100; t.slowT = 0;
+          c.x = 92; c.y = 102;
+          spawnProjFromStaff(t, 1, 'fireball', -1, 0, 9.0, 5, 2, 18, '#ff7733');
+          spawnProjFromStaff(c, 0, 'frostbolt', 1, 0, 18.5, 4, 1, 18, '#58e1ff');
+          addText(224, 68, '对波触发冰爆溅射!', '#7ef9ff');
+        });
+        break;
+
+      case 'fire_mine':
+        once('m1', 0.28, () => {
+          const tip = triggerCastSwing(c, '#ff4d6d', 0.34);
+          flashes.push({ type: 'cast_arc', x1: tip.screenX, y1: tip.screenY, x2: 146, y2: 100, col: '#ff4d6d', t: 0, dur: 0.25 });
+          s.hazards.push({ type: 'mine', owner: 0, x: 146, y: 100, r: 22, armT: 0.45, fuseT: -1 });
+        });
+        if (simTime > 0.85 && simTime < 1.95) { t.x += 58 * dt; t.moving = true; }
+        break;
+
+      case 'drain':
+        if (simTime >= 0.25 && simTime < 0.45) {
+          c.castAnimT = 0.12; c.castColor = '#ffe66d';
+          if (!s.flags.ch) { s.flags.ch = true; addText(c.x, c.y - 38, '举杖引导 0.20s', '#ffe66d'); }
+          if (Math.random() < 0.75) spawnPart(c.x + (Math.random() - 0.5) * 14, c.y + 4, 0, -48, '#ffe66d', 0.36, 2);
+        }
+        once('dr_done', 0.45, () => {
+          c.hp = Math.min(100, c.hp + 20); c.batiT = 2.0;
+          flashes.push({ type: 'ring', x: c.x, y: c.y - 8, r: 28, col: '#ffe66d', t: 0, dur: 0.35 });
+          addText(c.x, c.y - 38, '+20 HP 圣光霸体!', '#7ef5a8');
+        });
+        once('dr_atk', 0.85, () => spawnProjFromStaff(t, 1, 'fireball', -1, 0, 23.0, 5, 2, 20, '#ff7733'));
+        break;
+
+      case 'shockwave':
+        once('sw_e', 0.25, () => spawnProjFromStaff(t, 1, 'fireball', -1, 0, 12.0, 5, 2, 16, '#ff7733'));
+        once('sw_cast', 0.42, () => {
+          triggerCastSwing(c, '#8ef9ff', 0.36);
+          flashes.push({ type: 'shockwave', x: c.x, y: c.y - 6, r: 3.1 * PXM, t: 0, dur: 0.32 });
+          addShake(2.8, 0.16);
+          for (const p of s.projs) { p.dead = true; spawnClash(p.x, p.y, p.z); }
+          t.vx += 16.5 * PXM; t.hp -= 8; t.hitFlash = 0.16;
+          addText(c.x, c.y - 38, '清弹+轰下悬崖!', '#8ef9ff');
+        });
+        break;
+
+      case 'rush':
+        once('r_start', 0.28, () => {
+          triggerCastSwing(c, '#ffca3a', 0.42);
+          s.flags.rushing = true; s.flags.rushEnd = simTime + 0.44;
+          addText(c.x, c.y - 38, '跨桥疾风冲锋!', '#ffca3a');
+        });
+        if (s.flags.rushing) {
+          c.vx = 15.5 * speedMult * PXM; c.vy = 0;
+          if (Math.random() < 0.75) c.afterimages.push({ x: c.x, y: c.y, facing: c.facing, a: 1.0 });
+          if (Math.hypot(t.x - c.x, t.y - c.y) < 18 && !s.flags.rhit) {
+            s.flags.rhit = true; s.flags.rushing = false;
+            c.vx = 0; t.vx = 16 * PXM; t.hp -= 10; t.hitFlash = 0.18;
+            spawnBurst((c.x + t.x) / 2, c.y - 10, 16, ['#ffffff', '#ffca3a', '#ff7b00'], 35, 130, 0.18, 0.38, 2);
+            addShake(2.8, 0.16);
+          } else if (simTime >= s.flags.rushEnd) s.flags.rushing = false;
+        }
+        break;
+
+      case 'lightning':
+        if (t.hp > 0 && t.x > 290) { t.x -= 36 * dt; t.moving = true; }
+        once('l_warn', 0.38, () => {
+          const tip = triggerCastSwing(c, '#ffe94d', 0.46);
+          s.hazards.push({ type: 'lightning', owner: 0, x1: tip.screenX, y1: tip.screenY, x2: tip.screenX + 16 * PXM, y2: tip.screenY, gy: c.y, t: 0, delay: 0.30 });
+        });
+        break;
+
+      case 'magma_orb':
+        once('mo_c', 0.28, () => spawnProjFromStaff(c, 0, 'magma_orb', 1, 0, 10.5, 10, 4, 20, '#ff421f'));
+        once('mo_t', 0.62, () => spawnProjFromStaff(t, 1, 'fireball', -1, 0, 15.0, 5, 2, 18, '#ff7733'));
+        break;
+
+      case 'meteor':
+        once('met_cast', 0.28, () => {
+          const tip = triggerCastSwing(c, '#ff851b', 0.40);
+          flashes.push({ type: 'cast_arc', x1: tip.screenX, y1: tip.screenY, x2: t.x - 10, y2: t.y, col: '#ff851b', t: 0, dur: 0.28 });
+          s.hazards.push({ type: 'meteor', owner: 0, x: t.x - 10, y: t.y, r: 2.65 * PXM, t: 0, delay: 1.00 });
+          addText(t.x - 10, t.y - 44, '1.00s 陨石封岛', '#ff851b');
+        });
+        break;
+
+      case 'gravity':
+        once('gr_cast', 0.26, () => {
+          const tip = triggerCastSwing(c, '#a864ff', 0.35);
+          const gx = 248, gy = 148;
+          flashes.push({ type: 'cast_arc', x1: tip.screenX, y1: tip.screenY, x2: gx, y2: gy, col: '#c792ff', t: 0, dur: 0.35 });
+          s.hazards.push({ type: 'gravity', owner: 0, x: gx, y: gy, r: 3.8 * PXM, t: 0, charge: 0.35, dur: 2.10 });
+          addText(gx, gy - 46, '0.35s 黑洞聚能预警', '#c792ff');
+        });
+        break;
+
+      case 'swap':
+        once('swp_c', 0.36, () => {
+          const dx = t.x - c.x, dy = t.y - c.y, dl = Math.hypot(dx, dy) || 1;
+          spawnProjFromStaff(c, 0, 'swap', dx / dl, dy / dl, 17.5, 5, 1, 20, '#ff5cd6');
+        });
+        break;
+
+      case 'shield':
+        once('sh_atk', 0.25, () => spawnProjFromStaff(t, 1, 'magma_orb', -1, 0, 10.5, 10, 4, 22, '#ff421f'));
+        for (const p of s.projs) {
+          if (!s.flags.sh_pop && p.owner === 1 && p.x - c.x < 44) {
+            s.flags.sh_pop = true;
+            triggerCastSwing(c, '#58e1ff', 0.40);
+            c.shieldT = 0.50;
+            addText(c.x, c.y - 38, '0.50s 极限弹反!', '#58e1ff');
+          }
+        }
+        break;
+
+      case 'teleport':
+        once('tp_hit', 0.22, () => {
+          c.vx = -16 * PXM; c.vy = 5 * PXM; c.hp -= 14; c.hitFlash = 0.16;
+          addText(c.x, c.y - 36, '轰下岩浆裂隙!', '#ff5c74');
+        });
+        once('tp_blink', 1.20, () => {
+          triggerCastSwing(c, '#7df9ff', 0.36);
+          const ox = c.x, oy = c.y, nx = 248, ny = 126;
+          flashes.push({ type: 'blink', x1: ox, y1: oy - 12, x2: nx, y2: ny - 12, t: 0, dur: 0.45 });
+          spawnBurst(ox, oy - 12, 14, ['#ffffff', '#7df9ff', '#3db8ff'], 22, 80, 0.2, 0.42, 2);
+          spawnBurst(nx, ny - 12, 16, ['#ffffff', '#7df9ff', '#3db8ff'], 24, 95, 0.22, 0.45, 2);
+          c.x = nx; c.y = ny; c.vx *= 0.4; c.vy *= 0.4;
+          addText(nx, ny - 38, '跨浆闪回主岛!', '#7df9ff');
+        });
+        break;
+
+      case 'fire_barrage':
+        once('br_e', 0.20, () => {
+          spawnProjFromStaff(t, 1, 'swap', -1, -0.04, 16.5, 5, 1, 20, '#ff5cd6');
+          spawnProjFromStaff(t, 1, 'fireball', -1, 0.05, 15.0, 5, 2, 20, '#ff7733');
+        });
+        for (let k = 0; k < 6; k++) {
+          once('br_' + k, 0.28 + k * 0.05, () => {
+            const ang = (Math.random() * 30 - 15) * Math.PI / 180;
+            spawnProjFromStaff(c, 0, 'mini_fire', Math.cos(ang), Math.sin(ang), 22.0, 3.5, 1, 9.5, '#ff922b');
+          });
+        }
+        break;
+
+      case 'hook':
+        once('hk_cast', 0.25, () => {
+          triggerCastSwing(c, '#38ef7d', 0.25);
+          spawnProjFromStaff(c, 0, 'hook', 1, 0, 28.0, 5, 1, 16, '#38ef7d');
+          addText(c.x, c.y - 34, '幽冥钩爪出击!', '#38ef7d');
+        });
+        once('hk_wall_shot', 2.10, () => {
+          c.x = 80; c.y = 120; c.vx = 0; c.vy = 0;
+          triggerCastSwing(c, '#38ef7d', 0.25);
+          spawnProjFromStaff(c, 0, 'hook', 1, 0, 28.0, 5, 1, 16, '#38ef7d');
+          addText(c.x, c.y - 34, '钩爪瞄准石柱!', '#a3ff12');
+        });
+        break;
+
+      case 'boomerang':
+        once('bm_cast', 0.25, () => {
+          triggerCastSwing(c, '#a3ff12', 0.25);
+          spawnProjFromStaff(c, 0, 'boomerang', 1, 0, 24.0, 5, 2, 11.5, '#a3ff12');
+          addText(c.x, c.y - 34, '回旋飞刃去程!', '#a3ff12');
+        });
+        break;
+
+      case 'wind_step':
+        once('ws_warn', 0.15, () => {
+          s.hazards.push({ type: 'meteor', x: c.x + 12, y: c.y, r: 42, t: 0, dur: 1.20, owner: 0 });
+          addText(c.x, c.y - 34, '陨石红圈锁定!', '#ff851b');
+        });
+        once('ws_blink', 0.55, () => {
+          triggerCastSwing(c, '#9bf6ff', 0.28);
+          const ox = c.x, oy = c.y, nx = ox + 75, ny = oy;
+          flashes.push({ type: 'blink', x1: ox, y1: oy - 12, x2: nx, y2: ny - 12, t: 0, dur: 0.35 });
+          spawnBurst(ox, oy - 12, 10, ['#ffffff', '#9bf6ff'], 20, 65, 0.18, 0.35, 2);
+          spawnBurst(nx, ny - 12, 12, ['#ffffff', '#9bf6ff'], 22, 75, 0.2, 0.38, 2);
+          c.x = nx; c.y = ny;
+          addText(nx, ny - 36, '2金币 4.2m 御风微步!', '#9bf6ff');
+        });
+        break;
+
+      case 'arcane_lance':
+        once('al_e', 0.20, () => {
+          spawnProjFromStaff(t, 1, 'fireball', -1, 0, 23.0, 5, 2, 17, '#ff7733');
+        });
+        once('al_cast', 0.32, () => {
+          triggerCastSwing(c, '#c77dff', 0.30);
+          spawnProjFromStaff(c, 0, 'frostbolt', 1, -0.15, 8.0, 5, 3, 12, '#c77dff');
+          addText(c.x, c.y - 34, '8m/s 追踪弹(1.5s)!', '#c77dff');
+        });
+        if (simTime > 0.35 && simTime < 1.85) {
+          for (const p of s.projs) if (p.owner === 0 && !p.dead) {
+            const d = Math.hypot(t.x - p.x, t.y - p.y) || 1;
+            p.vx = ((t.x - p.x) / d) * 8.0 * PXM;
+            p.vy = ((t.y - p.y) / d) * 8.0 * PXM;
+          }
+        }
+        break;
+    }
+
+    stepProjectilesAndHazards(dt);
+    if (simTime >= s.dur) {
+      if (autoTour) selectSkill((curSkillIdx + 1) % SKILLS.length);
+      else resetDemo();
+    }
+  }
+
+  function stepProjectilesAndHazards(dt) {
+    const s = sim;
+    for (const p of s.projs) {
+      if (p.dead) continue;
+      if (p.type === 'boomerang' && p.returning) {
+        const caster = s.units[p.owner];
+        const d = Math.hypot(caster.x - p.x, caster.y - p.y) || 1;
+        p.vx = ((caster.x - p.x) / d) * 10.5 * PXM;
+        p.vy = ((caster.y - p.y) / d) * 10.5 * PXM;
+        p.x += p.vx * dt; p.y += p.vy * dt;
+        if (d <= 18) {
+          p.dead = true;
+          spawnBurst(caster.x, caster.y - 12, 10, ['#a3ff12', '#ffffff'], 18, 60, 0.18, 0.32, 2);
+          addText(caster.x, caster.y - 36, '接住! 返还60%冷却', '#7ef5a8');
+          continue;
+        }
+        if (p.ttl !== undefined) { p.ttl -= dt; if (p.ttl <= 0) { p.dead = true; continue; } }
+        if (Math.random() < 0.7) spawnPart(p.x, p.y - p.z, 0, (Math.random() - 0.5) * 12, '#a3ff12', 0.16, 2);
+        continue;
+      }
+      p.x += p.vx * dt; p.y += p.vy * dt;
+      if (p.ttl !== undefined) {
+        p.ttl -= dt;
+        if (p.ttl <= 0) {
+          if (p.type === 'boomerang' && !p.returning) {
+            p.returning = true; p.ttl = 1.2;
+            addText(p.x, p.y - 34, '满程折返(无碰撞)!', '#a3ff12');
+          } else {
+            p.dead = true;
+            if (p.type === 'frostbolt') detonateFrostNova(p);
+          }
+          continue;
+        }
+      }
+      if (p.x < -30 || p.x > PW + 30 || p.y < -30 || p.y > PH + 30) { p.dead = true; continue; }
+
+      // 撞到黑曜石掩体柱 -> 消散（寒冰箭直接触发冰霜星爆！钩爪将自己拉向石柱！回旋镖折返！）
+      if (isWallPx(p.x, p.y)) {
+        if (p.type === 'boomerang' && !p.returning) {
+          p.returning = true; p.ttl = 1.2;
+          addText(p.x, p.y - 34, '撞墙折返(无碰撞)!', '#a3ff12');
+          continue;
+        }
+        p.dead = true;
+        if (p.type === 'frostbolt') detonateFrostNova(p);
+        else if (p.type === 'hook') {
+          const caster = s.units[p.owner];
+          const d = Math.hypot(p.x - caster.x, p.y - caster.y) || 1;
+          caster.vx = ((p.x - caster.x) / d) * 18.0 * PXM;
+          caster.vy = ((p.y - caster.y) / d) * 18.0 * PXM;
+          flashes.push({ type: 'blink', x1: caster.x, y1: caster.y - 10, x2: p.x, y2: p.y - 10, t: 0, dur: 0.32 });
+          spawnBurst(p.x, p.y - 8, 10, ['#38ef7d', '#a3ff12'], 20, 65, 0.2, 0.35, 2);
+          addText(caster.x + 20, caster.y - 36, '钩中石柱拉拽位移!', '#a3ff12');
+        }
+        else spawnClash(p.x, p.y, p.z);
+        continue;
+      }
+
+      const ay = p.y - p.z;
+      if (Math.random() < 0.85) {
+        if (p.type === 'fireball' || p.type === 'mini_fire') spawnPart(p.x, ay, -p.vx * 0.1 + (Math.random() - 0.5) * 14, (Math.random() - 0.5) * 14, Math.random() < 0.5 ? '#ffbe3d' : '#ff551f', 0.17, p.type === 'fireball' ? 2 : 1);
+        else if (p.type === 'frostbolt') spawnPart(p.x, ay, -p.vx * 0.08, (Math.random() - 0.5) * 12, '#aef4ff', 0.18, 2);
+        else if (p.type === 'magma_orb') spawnPart(p.x + (Math.random() - 0.5) * 8, ay + (Math.random() - 0.5) * 8, -p.vx * 0.08, (Math.random() - 0.5) * 20, p.reflected ? '#58d8ff' : '#ff4d1a', 0.26, 2);
+        else if (p.type === 'swap') spawnPart(p.x, ay, 0, (Math.random() - 0.5) * 14, '#ff7be5', 0.20, 2);
+      }
+    }
+
+    // 对波碰撞（若一方为寒冰箭，碰撞瞬间立即引爆冰霜星爆！）
+    for (let i = 0; i < s.projs.length; i++) {
+      const a = s.projs[i]; if (a.dead) continue;
+      for (let j = i + 1; j < s.projs.length; j++) {
+        const b = s.projs[j]; if (b.dead || a.owner === b.owner) continue;
+        if (Math.hypot(a.x - b.x, a.y - b.y) <= a.r + b.r + 4) {
+          spawnClash((a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2);
+          if (a.type === 'frostbolt') detonateFrostNova(a);
+          if (b.type === 'frostbolt') detonateFrostNova(b);
+          if (a.power === b.power) { a.dead = true; b.dead = true; }
+          else if (a.power > b.power) { a.power -= b.power; a.r = Math.max(5, a.r - 2); b.dead = true; }
+          else { b.power -= a.power; b.r = Math.max(5, b.r - 2); a.dead = true; }
+          if (a.dead) break;
+        }
+      }
+    }
+
+    // 弹道命中术士
+    for (const p of s.projs) {
+      if (p.dead || (p.type === 'boomerang' && p.returning)) continue;
+      for (let ui = 0; ui < s.units.length; ui++) {
+        const u = s.units[ui];
+        if (ui === p.owner || u.hp <= 0) continue;
+        const hitR = (u.shieldT > 0 ? 16 : 11) + p.r;
+        if (Math.hypot(p.x - u.x, p.y - u.y) <= hitR) {
+          const ay = p.y - p.z;
+          if (u.shieldT > 0 && !p.reflected) {
+            p.owner = ui; p.reflected = true;
+            p.vx = -p.vx * 1.25; p.vy = -p.vy * 1.25; p.ttl = 2.5;
+            flashes.push({ type: 'ring', x: u.x, y: u.y - 10, r: 24, col: '#7ef9ff', t: 0, dur: 0.26 });
+            spawnBurst(p.x, ay, 14, ['#ffffff', '#7df9ff', '#38bdf8'], 35, 120, 0.16, 0.32, 2);
+            addText(u.x, u.y - 38, 'REFLECT 1.25×!', '#7df9ff');
+            addShake(2.2, 0.12);
+            break;
+          }
+          p.dead = true;
+          if (p.type === 'boomerang') {
+            const dl = Math.hypot(p.vx, p.vy) || 1;
+            u.hp = Math.max(1, u.hp - 9);
+            u.vx += (p.vx / dl) * 10.0 * PXM; u.vy += (p.vy / dl) * 10.0 * PXM; u.hitFlash = 0.16;
+            spawnBurst(p.x, ay, 10, ['#a3ff12', '#ffffff'], 18, 65, 0.16, 0.30, 2);
+            p.dead = false; p.returning = true; p.ttl = 1.2;
+            addText(u.x, u.y - 34, '命中折返(无碰撞)!', '#a3ff12');
+            break;
+          } else if (p.type === 'boomerang') {
+        const a = globalTime * 22;
+        const x1 = px + Math.cos(a) * 8, y1 = py + Math.sin(a) * 8;
+        const x2 = px + Math.cos(a + 2.2) * 8, y2 = py + Math.sin(a + 2.2) * 8;
+        drawPixelLine(px, py, x1, y1, '#a3ff12', 3);
+        drawPixelLine(px, py, x2, y2, '#6ee700', 3);
+        g.fillStyle = '#ffffff'; g.fillRect(px - 1, py - 1, 2, 2);
+      } else if (p.type === 'frostbolt') {
+            detonateFrostNova(p);
+          } else if (p.type === 'hook') {
+            const caster = s.units[p.owner];
+            const d = Math.hypot(caster.x - u.x, caster.y - u.y) || 1;
+            u.vx = ((caster.x - u.x) / d) * 20.0 * PXM;
+            u.vy = ((caster.y - u.y) / d) * 20.0 * PXM;
+            u.hp = Math.max(1, u.hp - 6); u.hitFlash = 0.16;
+            flashes.push({ type: 'blink', x1: caster.x, y1: caster.y - 10, x2: u.x, y2: u.y - 10, t: 0, dur: 0.32 });
+            spawnBurst(u.x, u.y - 10, 14, ['#38ef7d', '#ffffff'], 20, 75, 0.2, 0.36, 2);
+            addText(u.x, u.y - 36, '拉回岩浆裂隙!', '#38ef7d');
+            addShake(2.2, 0.12);
+          } else if (p.type === 'hook') {
+        const caster = sim.units[p.owner];
+        drawPixelLine(Math.round(caster.x), Math.round(caster.y - 10), px, py, '#38ef7d', 2);
+        drawPixelCircleFill(px, py, 5, '#19b85b');
+        drawPixelLine(px - 5, py, px + 5, py, '#a3ff12', 2);
+        g.fillStyle = '#ffffff'; g.fillRect(px - 1, py - 1, 2, 2);
+      } else if (p.type === 'swap') {
+            const caster = s.units[p.owner];
+            const ox = caster.x, oy = caster.y;
+            caster.x = u.x; caster.y = u.y; u.x = ox; u.y = oy;
+            u.hp = Math.max(1, u.hp - 4); u.hitFlash = 0.2;
+            flashes.push({ type: 'swap', x1: caster.x, y1: caster.y - 10, x2: u.x, y2: u.y - 10, t: 0, dur: 0.48 });
+            spawnBurst(u.x, u.y - 10, 16, ['#ffffff', '#ff7be5', '#ff2ea6'], 22, 90, 0.22, 0.45, 2);
+            addText(u.x, u.y - 36, '换进岩浆裂隙!', '#ff7be5');
+            addShake(2.4, 0.14);
+          } else {
+            const bati = u.batiT > 0 ? 0.5 : 1.0;
+            const dl = Math.hypot(p.vx, p.vy) || 1;
+            const dx = p.vx / dl, dy = p.vy / dl;
+            let dmg = 12, kb = 11.5 * PXM;
+            if (p.type === 'magma_orb') { dmg = 14; kb = 18.5 * PXM; addShake(3.4, 0.18); }
+            else if (p.type === 'mini_fire') { dmg = 5; kb = 4.8 * PXM; }
+            u.hp = Math.max(0, u.hp - dmg);
+            u.vx += dx * kb * bati; u.vy += dy * kb * bati; u.hitFlash = 0.16;
+            spawnBurst(p.x, ay, 14, ['#ffffff', '#ffbe3d', '#ff551f'], 25, 105, 0.18, 0.36, 2);
+            if (u.batiT > 0) addText(u.x, u.y - 38, '霸体稳如泰山!', '#ffe66d');
+          }
+          break;
+        }
+      }
+    }
+    s.projs = s.projs.filter(p => !p.dead);
+
+    // 场地技能
+    for (const h of s.hazards) {
+      if (h.done) continue;
+      if (h.type === 'mine') {
+        if (h.armT > 0) h.armT -= dt;
+        else if (h.fuseT < 0) {
+          for (let ui = 0; ui < s.units.length; ui++) {
+            if (ui === h.owner) continue;
+            if (Math.hypot(s.units[ui].x - h.x, s.units[ui].y - h.y) <= h.r + 6) {
+              h.fuseT = 0.30; addText(h.x, h.y - 24, '引信 0.30s!', '#ff5c74');
+            }
+          }
+        } else {
+          h.fuseT -= dt;
+          if (h.fuseT <= 0) {
+            h.done = true;
+            flashes.push({ type: 'blast', x: h.x, y: h.y, r: 2.4 * PXM, col: '#ff4d6d', t: 0, dur: 0.38 });
+            spawnBurst(h.x, h.y - 4, 24, ['#ffffff', '#ffbe3d', '#ff4d6d', '#ff1e42'], 38, 140, 0.22, 0.45, 2);
+            addShake(3.2, 0.18);
+            for (let ui = 0; ui < s.units.length; ui++) {
+              if (ui === h.owner) continue;
+              const u = s.units[ui], dx = u.x - h.x, dy = u.y - h.y, d = Math.hypot(dx, dy) || 1;
+              if (d <= 2.4 * PXM + 12) { u.vx += (dx / d) * 16 * PXM; u.vy += (dy / d) * 16 * PXM; u.hp = Math.max(0, u.hp - 12); u.hitFlash = 0.18; }
+            }
+          }
+        }
+      } else if (h.type === 'lightning') {
+        h.t += dt;
+        if (!h.fired && h.t >= h.delay) {
+          h.fired = true; h.done = true;
+          flashes.push({ type: 'lightning', x1: h.x1, y1: h.y1, x2: h.x2, y2: h.y2, t: 0, dur: 0.28 });
+          addShake(2.8, 0.14);
+          for (let ui = 0; ui < s.units.length; ui++) {
+            if (ui === h.owner) continue;
+            const u = s.units[ui];
+            if (Math.abs(u.y - h.gy) < 18) {
+              u.hp = Math.max(0, u.hp - 26); u.vx += 4 * PXM; u.hitFlash = 0.22;
+              spawnBurst(u.x, u.y - 12, 18, ['#ffffff', '#fff77a', '#64e3ff'], 30, 120, 0.18, 0.36, 2);
+              addText(u.x, u.y - 38, '-26 HP 跨岛秒杀!', '#ffe94d');
+            }
+          }
+        }
+      } else if (h.type === 'meteor') {
+        h.t += dt;
+        if (!h.landed && h.t >= h.delay) {
+          h.landed = true; h.done = true;
+          flashes.push({ type: 'meteor_boom', x: h.x, y: h.y, r: h.r, t: 0, dur: 0.50 });
+          spawnBurst(h.x, h.y - 4, 34, ['#ffffff', '#ffea61', '#ff851b', '#ff3b1f'], 45, 160, 0.24, 0.55, 2);
+          addShake(4.2, 0.24);
+          for (let ui = 0; ui < s.units.length; ui++) {
+            const u = s.units[ui], dx = u.x - h.x, dy = u.y - h.y, d = Math.hypot(dx, dy) || 1;
+            if (d <= h.r + 12) { u.vx += (dx / d) * 19 * PXM; u.vy += (dy / d) * 19 * PXM; u.hp = Math.max(0, u.hp - 18); u.hitFlash = 0.22; addText(u.x, u.y - 36, '陨石轰下悬崖!', '#ff851b'); }
+          }
+        }
+      } else if (h.type === 'gravity') {
+        h.t += dt;
+        if (h.t >= h.charge && h.t < h.charge + h.dur) {
+          if (Math.random() < 0.85) {
+            const a = Math.random() * 6.28, rr = h.r * (0.68 + Math.random() * 0.36);
+            const px = h.x + Math.cos(a) * rr, py = h.y + Math.sin(a) * rr;
+            spawnPart(px, py - 6, (h.x - px) * 2.2, (h.y - py) * 2.2, Math.random() < 0.5 ? '#c792ff' : '#7b2cbf', 0.35, 2);
+          }
+          for (let ui = 0; ui < s.units.length; ui++) {
+            if (ui === h.owner) continue;
+            const u = s.units[ui], dx = h.x - u.x, dy = h.y - u.y, d = Math.hypot(dx, dy);
+            if (d < h.r + 10 && d > 5) { u.vx += (dx / d) * 8.0 * PXM * dt * 2.4; u.vy += (dy / d) * 8.0 * PXM * dt * 2.4; }
+          }
+        } else if (h.t >= h.charge + h.dur && !h.exploded) {
+          h.exploded = true; h.done = true;
+          flashes.push({ type: 'ring', x: h.x, y: h.y - 4, r: h.r, col: '#c792ff', t: 0, dur: 0.35 });
+          spawnBurst(h.x, h.y - 4, 18, ['#ffffff', '#c792ff', '#7b2cbf'], 30, 110, 0.2, 0.4, 2);
+        }
+      }
+    }
+    s.hazards = s.hazards.filter(h => !h.done);
+  }
+
+  // 4 人跨岛大混战压测
+  function initStressSim() {
+    const keys = ['gemini', 'fable', 'astra', 'deepseek'].map(k => CHAR_KEYS.includes(k) ? k : CHAR_KEYS[0]);
+    const spots = [
+      [88, 102, 0.1],    // 左岛
+      [226, 98, 2.2],    // 中岛北
+      [256, 162, -1.8],  // 中岛南
+      [392, 92, 3.0],    // 右岛
+    ];
+    sim = { key: 'stress', units: spots.map((sp, i) => makeUnit(keys[i], sp[0], sp[1], sp[2], 100)), projs: [], hazards: [], timers: [0.35, 0.75, 1.15, 1.55] };
+  }
+
+  function stepStress(dt) {
+    const s = sim;
+    const fric = Math.pow(0.88, dt * 20);
+    const homes = [[88, 102], [225, 102], [255, 162], [388, 92]];
+    for (let i = 0; i < s.units.length; i++) {
+      const u = s.units[i];
+      if (u.hp <= 15) u.hp = 100;
+      u.shieldT = Math.max(0, u.shieldT - dt); u.batiT = Math.max(0, u.batiT - dt);
+      u.slowT = Math.max(0, u.slowT - dt); u.hitFlash = Math.max(0, u.hitFlash - dt); u.castAnimT = Math.max(0, u.castAnimT - dt);
+
+      const gx = homes[i][0] + Math.cos(globalTime * 0.9 + i * 2) * 26;
+      const gy = homes[i][1] + Math.sin(globalTime * 1.1 + i * 2) * 20;
+      const dx = gx - u.x, dy = gy - u.y, d = Math.hypot(dx, dy) || 1;
+      u.vx += (dx / d) * 140 * dt; u.vy += (dy / d) * 140 * dt;
+      const nx = u.x + u.vx * dt, ny = u.y + u.vy * dt;
+      if (!isWallPx(nx, ny)) { u.x = nx; u.y = ny; }
+      u.vx *= fric; u.vy *= fric; u.moving = true;
+
+      const enemy = s.units[(i + 1 + Math.floor(globalTime / 3) % 3) % 4];
+      u.facing = Math.atan2(enemy.y - u.y, enemy.x - u.x);
+
+      s.timers[i] -= dt;
+      if (s.timers[i] <= 0) {
+        s.timers[i] = 1.15 + Math.random() * 0.9;
+        const fx = Math.cos(u.facing), fy = Math.sin(u.facing);
+        const r = Math.random();
+        if (r < 0.28) spawnProjFromStaff(u, i, 'fireball', fx, fy, 15.0, 5, 2, 18, '#ff7733');
+        else if (r < 0.48) spawnProjFromStaff(u, i, 'frostbolt', fx, fy, 18.0, 4, 1, 18, '#58e1ff');
+        else if (r < 0.62) {
+          for (let k = 0; k < 6; k++) {
+            const a2 = u.facing + (Math.random() * 30 - 15) * Math.PI / 180;
+            setTimeout(() => { if (stressMode && sim) spawnProjFromStaff(u, i, 'mini_fire', Math.cos(a2), Math.sin(a2), 16.0, 3.5, 1, 15, '#ff922b'); }, k * 50);
+          }
+        } else if (r < 0.72) spawnProjFromStaff(u, i, 'magma_orb', fx, fy, 10.5, 10, 4, 20, '#ff421f');
+        else if (r < 0.81) {
+          const tip = triggerCastSwing(u, '#ff851b', 0.35);
+          flashes.push({ type: 'cast_arc', x1: tip.screenX, y1: tip.screenY, x2: enemy.x, y2: enemy.y, col: '#ff851b', t: 0, dur: 0.25 });
+          s.hazards.push({ type: 'meteor', owner: i, x: enemy.x, y: enemy.y, r: 2.65 * PXM, t: 0, delay: 1.00 });
+        } else if (r < 0.89) {
+          const tip = triggerCastSwing(u, '#a864ff', 0.35);
+          const gx2 = (u.x + enemy.x) / 2, gy2 = (u.y + enemy.y) / 2;
+          flashes.push({ type: 'cast_arc', x1: tip.screenX, y1: tip.screenY, x2: gx2, y2: gy2, col: '#c792ff', t: 0, dur: 0.25 });
+          s.hazards.push({ type: 'gravity', owner: i, x: gx2, y: gy2, r: 3.8 * PXM, t: 0, charge: 0.35, dur: 2.10 });
+        } else { triggerCastSwing(u, '#58e1ff', 0.38); u.shieldT = 0.50; }
+      }
+    }
+    stepProjectilesAndHazards(dt);
+  }
+
+  function drawHazards() {
+    for (const h of sim.hazards) {
+      if (h.type === 'mine') {
+        const armed = h.armT <= 0, trig = h.fuseT >= 0;
+        const blink = trig ? (Math.floor(globalTime * 34) % 2 === 0) : (Math.floor(globalTime * 5) % 2 === 0);
+        g.fillStyle = trig ? (blink ? '#ffffff' : '#ff2e55') : (armed ? '#ff4d6d' : '#7a5a75');
+        drawPixelRing(h.x, h.y, h.r, 0.72, !trig);
+        drawPixelCircleFill(h.x, h.y, 5, '#241428');
+        drawPixelCircleFill(h.x, h.y, 3, trig ? '#ffffff' : (blink ? '#ff758f' : '#c9184a'));
+      } else if (h.type === 'lightning') {
+        drawPixelLine(h.x1, h.y1, h.x2, h.y2, Math.floor(globalTime * 28) % 2 === 0 ? '#ff595e' : '#ffe066', 1);
+      } else if (h.type === 'meteor') {
+        const p = Math.min(1, h.t / h.delay);
+        drawPixelCircleFill(h.x, h.y, h.r, 'rgba(255, 65, 25, 0.14)');
+        g.fillStyle = '#ff5e2b'; drawPixelRing(h.x, h.y, h.r, 1.0, false);
+        g.fillStyle = '#ffd166'; drawPixelRing(h.x, h.y, Math.max(3, h.r * (1 - p)), 1.0, true);
+        if (p > 0.62) {
+          const u = (p - 0.62) / 0.38;
+          const mx = h.x - (1 - u) * 90, my = h.y - (1 - u) * 165;
+          drawPixelLine(mx - 18, my - 32, mx, my, '#ff6d1f', 5);
+          drawPixelCircleFill(mx, my, 9, '#ff4517');
+          drawPixelCircleFill(mx + 1, my + 1, 6, '#ffd166');
+          drawPixelCircleFill(mx + 2, my + 2, 3, '#ffffff');
+        }
+      } else if (h.type === 'gravity') {
+        if (h.t < h.charge) {
+          g.fillStyle = '#c792ff';
+          drawPixelRing(h.x, h.y, Math.max(4, h.r * (1 - (h.t / h.charge) * 0.7)), 1.0, true);
+        } else {
+          drawPixelCircleFill(h.x, h.y, h.r, 'rgba(95, 32, 185, 0.18)');
+          g.fillStyle = '#9d4edd'; drawPixelRing(h.x, h.y, h.r, 1.0, true);
+          g.fillStyle = '#c792ff'; drawPixelRing(h.x, h.y, Math.round(h.r * 0.62), 1.0, true);
+          for (let arm = 0; arm < 4; arm++) {
+            const baseA = globalTime * 5.8 + arm * (Math.PI * 0.5);
+            for (let k = 1; k <= 10; k++) {
+              const rr = 10 + k * ((h.r - 12) / 10), aa = baseA + k * 0.34;
+              g.fillStyle = k < 4 ? '#f3d9ff' : (k < 7 ? '#c792ff' : '#7b2cbf');
+              g.fillRect(Math.round(h.x + Math.cos(aa) * rr), Math.round(h.y + Math.sin(aa) * rr), k < 4 ? 3 : 2, k < 4 ? 3 : 2);
+            }
+          }
+          drawPixelCircleFill(h.x, h.y, 12, '#0d041a');
+          g.fillStyle = '#f3d9ff'; drawPixelRing(h.x, h.y, 12, 1.0, false);
+          g.fillStyle = '#a864ff'; drawPixelRing(h.x, h.y, 14, 1.0, true);
+        }
+      }
+    }
+  }
+
+  function drawProjectileShadows() {
+    g.fillStyle = 'rgba(0,0,0,0.44)';
+    for (const p of sim.projs) {
+      drawPixelEllipse(Math.round(p.x), Math.round(p.y) + 2, Math.max(3, Math.round(p.r * 0.95)), Math.max(2, Math.round(p.r * 0.5)));
+    }
+  }
+
+  function drawProjectilesAerial() {
+    for (const p of sim.projs) {
+      const px = Math.round(p.x), py = Math.round(p.y - p.z);
+      if (p.type === 'fireball') {
+        drawPixelCircleFill(px, py, 6, '#ff4517');
+        drawPixelCircleFill(px, py, 4, '#ffbe3d');
+        g.fillStyle = '#ffffff'; g.fillRect(px - 1, py - 1, 2, 2);
+      } else if (p.type === 'mini_fire') {
+        drawPixelCircleFill(px, py, 4, '#ff6d1f');
+        g.fillStyle = '#fff07c'; g.fillRect(px - 1, py - 1, 2, 2);
+      } else if (p.type === 'boomerang') {
+        const a = globalTime * 22;
+        const x1 = px + Math.cos(a) * 8, y1 = py + Math.sin(a) * 8;
+        const x2 = px + Math.cos(a + 2.2) * 8, y2 = py + Math.sin(a + 2.2) * 8;
+        drawPixelLine(px, py, x1, y1, '#a3ff12', 3);
+        drawPixelLine(px, py, x2, y2, '#6ee700', 3);
+        g.fillStyle = '#ffffff'; g.fillRect(px - 1, py - 1, 2, 2);
+      } else if (p.type === 'frostbolt') {
+        const ang = Math.atan2(p.vy, p.vx);
+        const bx = px - Math.cos(ang) * 13, by = py - Math.sin(ang) * 13;
+        drawPixelLine(bx, by, px, py, '#00b4d8', 4);
+        drawPixelLine(bx + Math.cos(ang) * 2, by + Math.sin(ang) * 2, px, py, '#caf0f8', 2);
+        g.fillStyle = '#ffffff'; g.fillRect(px - 1, py - 1, 3, 3);
+      } else if (p.type === 'magma_orb') {
+        const r = Math.round(p.r);
+        drawPixelCircleFill(px, py, r + 1, p.reflected ? '#1b76d1' : '#5e170a');
+        drawPixelCircleFill(px, py, r, p.reflected ? '#4cc9f0' : '#d9381e');
+        drawPixelCircleFill(px - 1, py - 1, Math.max(3, r - 3), p.reflected ? '#c2f8ff' : '#ffae33');
+        const a = globalTime * 8; g.fillStyle = '#ffffff';
+        g.fillRect(Math.round(px + Math.cos(a) * 4), Math.round(py + Math.sin(a) * 4), 2, 2);
+      } else if (p.type === 'hook') {
+        const caster = sim.units[p.owner];
+        drawPixelLine(Math.round(caster.x), Math.round(caster.y - 10), px, py, '#38ef7d', 2);
+        drawPixelCircleFill(px, py, 5, '#19b85b');
+        drawPixelLine(px - 5, py, px + 5, py, '#a3ff12', 2);
+        g.fillStyle = '#ffffff'; g.fillRect(px - 1, py - 1, 2, 2);
+      } else if (p.type === 'swap') {
+        drawPixelCircleFill(px, py, 5, '#d9168c');
+        drawPixelLine(px - 7, py, px + 7, py, '#ff8ce6', 2);
+        drawPixelLine(px, py - 7, px, py + 7, '#ff8ce6', 2);
+        g.fillStyle = '#ffffff'; g.fillRect(px - 1, py - 1, 2, 2);
+      }
+    }
+  }
+
+  function drawFlashes(dt) {
+    for (const f of flashes) {
+      f.t += dt;
+      const u = f.t / f.dur;
+      if (u >= 1) continue;
+      if (f.type === 'frost_nova') {
+        // 新版寒冰箭爆开：六角像素冰霜星爆 + 冰晶扩散环 + 六向冰刺！
+        const curR = Math.round(f.r * (0.35 + u * 0.70));
+        if (u < 0.45) drawPixelCircleFill(f.x, f.y, Math.round(curR * 0.9), 'rgba(120, 235, 255, 0.28)');
+        g.fillStyle = '#58e1ff'; drawPixelRing(f.x, f.y, curR, 1.0, false);
+        g.fillStyle = '#ffffff'; drawPixelRing(f.x, f.y, Math.round(curR * 0.65), 1.0, true);
+        for (let k = 0; k < 6; k++) {
+          const a = k * (Math.PI / 3) + u * 0.4;
+          drawPixelLine(
+            f.x + Math.cos(a) * (curR * 0.25), f.y + Math.sin(a) * (curR * 0.25),
+            f.x + Math.cos(a) * curR, f.y + Math.sin(a) * curR,
+            k % 2 === 0 ? '#ffffff' : '#90e0ef', 2
+          );
+        }
+      } else if (f.type === 'swing') {
+        const rad = 16, aStart = f.ang - 0.85, aEnd = f.ang + 0.85 * u;
+        for (let i = 0; i < 10; i++) {
+          const a = aStart + (aEnd - aStart) * (i / 9);
+          g.fillStyle = i > 6 ? '#ffffff' : f.col;
+          g.fillRect(Math.round(f.x + Math.cos(a) * rad), Math.round(f.y + Math.sin(a) * rad * 0.75), 2, 2);
+        }
+        const st = Math.round(5 * (1 - u));
+        drawPixelLine(f.tipX - st, f.tipY, f.tipX + st, f.tipY, '#ffffff', 1);
+        drawPixelLine(f.tipX, f.tipY - st, f.tipX, f.tipY + st, f.col, 1);
+      } else if (f.type === 'cast_arc') {
+        const mx = (f.x1 + f.x2) / 2, my = Math.min(f.y1, f.y2) - 24;
+        let lx = f.x1, ly = f.y1;
+        for (let i = 1; i <= 8; i++) {
+          const t = i / 8;
+          const nx = (1 - t) * (1 - t) * f.x1 + 2 * (1 - t) * t * mx + t * t * f.x2;
+          const ny = (1 - t) * (1 - t) * f.y1 + 2 * (1 - t) * t * my + t * t * f.y2;
+          drawPixelLine(lx, ly, nx, ny, i % 2 === 0 ? '#ffffff' : f.col, 1);
+          lx = nx; ly = ny;
+        }
+      } else if (f.type === 'clash') {
+        const len = Math.round(14 * (1 - u * 0.4));
+        drawPixelLine(f.x - len, f.y - len, f.x + len, f.y + len, '#ffffff', 2);
+        drawPixelLine(f.x - len, f.y + len, f.x + len, f.y - len, '#fff275', 2);
+        g.fillStyle = '#ff9f1c'; drawPixelRing(f.x, f.y, Math.round(5 + u * 14), 1.0, false);
+      } else if (f.type === 'ring') {
+        g.fillStyle = f.col; drawPixelRing(f.x, f.y, Math.round(f.r * (0.4 + u * 0.7)), 1.0, false);
+      } else if (f.type === 'shockwave') {
+        g.fillStyle = '#ffffff'; drawPixelRing(f.x, f.y, Math.round(f.r * u), 1.0, false);
+        g.fillStyle = '#8ef9ff'; drawPixelRing(f.x, f.y, Math.round(f.r * Math.max(0.1, u - 0.14)), 1.0, true);
+      } else if (f.type === 'blast' || f.type === 'meteor_boom') {
+        if (u < 0.35) drawPixelCircleFill(f.x, f.y, Math.round(f.r * (0.5 + u)), 'rgba(255, 220, 120, 0.55)');
+        g.fillStyle = f.type === 'meteor_boom' ? '#ff851b' : f.col;
+        drawPixelRing(f.x, f.y, Math.round(f.r * (0.35 + u * 0.75)), 1.0, false);
+        g.fillStyle = '#ffffff'; drawPixelRing(f.x, f.y, Math.round(f.r * (0.2 + u * 0.5)), 1.0, true);
+      } else if (f.type === 'lightning') {
+        const segs = 14; let lx = f.x1, ly = f.y1;
+        for (let i = 1; i <= segs; i++) {
+          const t = i / segs, nx = f.x1 + (f.x2 - f.x1) * t;
+          const ny = f.y1 + (f.y2 - f.y1) * t + (i === segs ? 0 : (Math.random() - 0.5) * 14);
+          drawPixelLine(lx, ly, nx, ny, '#ffe94d', 3);
+          drawPixelLine(lx, ly, nx, ny, '#ffffff', 1);
+          lx = nx; ly = ny;
+        }
+      } else if (f.type === 'swap') {
+        drawPixelLine(f.x1, f.y1, f.x2, f.y2, '#ff6be0', 2);
+        drawPixelLine(f.x1, f.y1 - 24, f.x1, f.y1 + 10, '#ffffff', 3);
+        drawPixelLine(f.x2, f.y2 - 24, f.x2, f.y2 + 10, '#ff6be0', 3);
+      } else if (f.type === 'blink') {
+        drawPixelLine(f.x1, f.y1, f.x2, f.y2, '#7df9ff', 1);
+        g.fillStyle = '#7df9ff';
+        drawPixelRing(f.x1, f.y1, Math.round(13 * (1 - u)), 1.0, true);
+        drawPixelRing(f.x2, f.y2, Math.round(4 + 15 * u), 1.0, false);
+      }
+    }
+    flashes = flashes.filter(f => f.t < f.dur);
+  }
+
+  function drawParticles(dt) {
+    for (const p of particles) {
+      p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += p.grav * dt;
+      if (p.life > 0) { g.fillStyle = p.col; g.fillRect(Math.round(p.x), Math.round(p.y), p.sz, p.sz); }
+    }
+    particles = particles.filter(p => p.life > 0);
+  }
+
+  function drawTexts(dt) {
+    g.font = 'bold 10px monospace'; g.textAlign = 'center';
+    for (const ft of floatTexts) {
+      ft.t += dt; if (ft.t >= ft.dur) continue;
+      const y = Math.round(ft.y - ft.t * 16);
+      g.fillStyle = '#0e0b16'; g.fillText(ft.txt, Math.round(ft.x) + 1, y + 1);
+      g.fillStyle = ft.col; g.fillText(ft.txt, Math.round(ft.x), y);
+    }
+    floatTexts = floatTexts.filter(ft => ft.t < ft.dur);
+  }
+
+  let lastTs = performance.now();
+  function loop(ts) {
+    const rawDt = Math.min(0.05, (ts - lastTs) / 1000); lastTs = ts;
+    const dt = rawDt * (slowMode ? 0.5 : 1.0); globalTime += dt;
+
+    if (stressMode) stepStress(dt); else stepSingleSkill(dt);
+
+    g.save();
+    if (shakeTimer > 0) {
+      shakeTimer -= rawDt;
+      g.translate(Math.round((Math.random() - 0.5) * 2 * shakeAmp), Math.round((Math.random() - 0.5) * 2 * shakeAmp));
+    }
+    drawArena();
+    drawHazards();
+    drawProjectileShadows();
+    const sorted = [...sim.units].sort((a, b) => a.y - b.y);
+    for (const u of sorted) drawWarlock(u);
+    drawProjectilesAerial();
+    drawFlashes(dt);
+    drawParticles(dt);
+    drawTexts(dt);
+    g.restore();
+
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(off, 0, 0, PW, PH, 0, 0, cv.width, cv.height);
+    requestAnimationFrame(loop);
+  }
+
+  // UI
+  const listEl = document.getElementById('skillList');
+  const selCaster = document.getElementById('selCaster');
+  const selTarget = document.getElementById('selTarget');
+  const selSpeed = document.getElementById('selSpeed');
+
+  for (const k of CHAR_KEYS) {
+    const lbl = (SPRITE_BUNDLE[k] && SPRITE_BUNDLE[k].label) || k;
+    selCaster.add(new Option(lbl + '（术士）', k, k === casterKey, k === casterKey));
+    selTarget.add(new Option(lbl + '（术士）', k, k === targetKey, k === targetKey));
+  }
+  selCaster.onchange = () => { casterKey = selCaster.value; resetDemo(); };
+  selTarget.onchange = () => { targetKey = selTarget.value; resetDemo(); };
+  selSpeed.onchange = () => { speedMult = parseFloat(selSpeed.value); resetDemo(); };
+
+  function renderSkillList() {
+    listEl.innerHTML = '';
+    let rated = 0;
+    SKILLS.forEach((sk, idx) => {
+      const v = verdicts[sk.id]; if (v) rated++;
+      const div = document.createElement('div');
+      div.className = 'sk' + (!stressMode && idx === curSkillIdx ? ' sel' : '');
+      const vIcon = v === 'ok' ? '✅' : (v === 'edit' ? '🛠️' : (v === 'cut' ? '❌' : ''));
+      div.innerHTML = `
+        <div class="sk-ico">${sk.icon}</div>
+        <div>
+          <div class="sk-name">${sk.name} <span class="cost ${sk.cost === 0 ? 'free' : ''}">${sk.cost === 0 ? '免费' : sk.cost + '费'}</span></div>
+          <div class="sk-sub">${sk.role} · CD ${sk.cd}</div>
+        </div>
+        <div>${vIcon}</div>`;
+      div.onclick = () => { stressMode = false; document.getElementById('btnStress').classList.remove('active'); selectSkill(idx); };
+      listEl.appendChild(div);
+    });
+    document.getElementById('reviewCount').textContent = `已审 ${rated}/${SKILLS.length}`;
+  }
+
+  function updateInspector() {
+    const sk = SKILLS[curSkillIdx];
+    document.getElementById('infoIcon').textContent = sk.icon;
+    document.getElementById('infoName').textContent = `${sk.id}. ${sk.name} (${sk.key})`;
+    const cEl = document.getElementById('infoCost');
+    cEl.textContent = sk.cost === 0 ? '免费自带' : `${sk.cost} 金币`;
+    cEl.className = 'cost' + (sk.cost === 0 ? ' free' : '');
+    document.getElementById('infoRole').textContent = sk.role;
+    document.getElementById('infoStats').innerHTML = `
+      <span class="stat">CD <b>${sk.cd}</b></span>
+      <span class="stat">前摇 <b>${sk.windup}</b></span>
+      <span class="stat">伤害 <b>${sk.dmg}</b></span>
+      <span class="stat">击退 <b>${sk.kb}</b></span>
+      <span class="stat">${sk.extra}</span>`;
+    document.getElementById('infoDesc').textContent = sk.desc;
+    document.getElementById('stageHint').innerHTML = stressMode
+      ? `🔥 <b>4人跨岛大混战压测</b>（左岛 · 窄桥 · 中央主岛 · 右岛）`
+      : `正在检阅 [<b>${sk.id + 1}/${SKILLS.length}</b>]：<b>${sk.icon} ${sk.name}</b> · 弹速 <b>${speedMult}×</b>`;
+
+    const v = verdicts[sk.id];
+    document.getElementById('vOk').classList.toggle('picked', v === 'ok');
+    document.getElementById('vEdit').classList.toggle('picked', v === 'edit');
+    document.getElementById('vCut').classList.toggle('picked', v === 'cut');
+    document.getElementById('curVerdictText').textContent =
+      v === 'ok' ? '✅ 好看保留' : (v === 'edit' ? '🛠️ 需改特效' : (v === 'cut' ? '❌ 建议移除' : '未标记'));
+  }
+
+  function selectSkill(idx) { curSkillIdx = idx; renderSkillList(); updateInspector(); resetDemo(); }
+  function setVerdict(val) { const sk = SKILLS[curSkillIdx]; verdicts[sk.id] = (verdicts[sk.id] === val) ? null : val; renderSkillList(); updateInspector(); }
+
+  document.getElementById('vOk').onclick = () => setVerdict('ok');
+  document.getElementById('vEdit').onclick = () => setVerdict('edit');
+  document.getElementById('vCut').onclick = () => setVerdict('cut');
+  document.getElementById('btnReplay').onclick = () => resetDemo();
+  document.getElementById('btnSlow').onclick = (e) => { slowMode = !slowMode; e.target.classList.toggle('active', slowMode); };
+  document.getElementById('btnTour').onclick = (e) => { autoTour = !autoTour; stressMode = false; document.getElementById('btnStress').classList.remove('active'); e.target.classList.toggle('active', autoTour); updateInspector(); };
+  document.getElementById('btnStress').onclick = (e) => { stressMode = !stressMode; autoTour = false; document.getElementById('btnTour').classList.remove('active'); e.target.classList.toggle('active', stressMode); renderSkillList(); updateInspector(); resetDemo(); };
+  document.getElementById('btnCopyReport').onclick = () => {
+    const lines = [`# 术士大战 14 技能审片意见（16:9 多浮岛版 · 弹速 ${speedMult}×）`, ''];
+    for (const sk of SKILLS) {
+      const v = verdicts[sk.id];
+      const tag = v === 'ok' ? '✅ 保留' : (v === 'edit' ? '🛠️ 改特效' : (v === 'cut' ? '❌ 移除' : '⬜ 未标'));
+      lines.push(`- ${tag} | ${sk.id}. ${sk.name} (${sk.cost}费)`);
+    }
+    navigator.clipboard?.writeText(lines.join('\n')).catch(() => {});
+    const t = document.getElementById('toast'); t.style.display = 'block';
+    setTimeout(() => t.style.display = 'none', 1800);
+  };
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown') selectSkill((curSkillIdx + 1) % SKILLS.length);
+    else if (e.key === 'ArrowUp') selectSkill((curSkillIdx + SKILLS.length - 1) % SKILLS.length);
+    else if (e.key === ' ') { e.preventDefault(); resetDemo(); }
+  });
+
+  selectSkill(1); // 首屏直接看新版冰爆寒冰箭！
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

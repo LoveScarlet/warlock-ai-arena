@@ -1,0 +1,9 @@
+sweep A seeds=1-20 start 02:02:07
+base                                                total 160/320 = 0.500 | fm 86/160 [caldera=26/40; glacier=26/40; pillars=15/40; twin_bridge=19/40] sb 74/160 [caldera=17/40; glacier=21/40; pillars=15/40; twin_bridge=21/40]  (02:03:37)
+vw7        VW_LIN=0.7,VW_STAT=0.3                   total 163/320 = 0.509 | fm 84/160 [caldera=16/40; glacier=34/40; pillars=15/40; twin_bridge=19/40] sb 79/160 [caldera=20/40; glacier=21/40; pillars=13/40; twin_bridge=25/40]  (02:05:19)
+pref       PREF_MIN=7.5,PREF_MAX=12.0               total 127/320 = 0.397 | fm 62/160 [caldera=19/40; glacier=28/40; pillars=6/40; twin_bridge=9/40] sb 65/160 [caldera=15/40; glacier=21/40; pillars=9/40; twin_bridge=20/40]  (02:09:02)
+strafe8    STRAFE_W=8.0                             total 138/320 = 0.431 | fm 69/160 [caldera=26/40; glacier=22/40; pillars=9/40; twin_bridge=12/40] sb 69/160 [caldera=18/40; glacier=21/40; pillars=13/40; twin_bridge=17/40]  (02:12:42)
+dev6       DEV_W=6.0                                total 147/320 = 0.459 | fm 68/160 [caldera=28/40; glacier=19/40; pillars=13/40; twin_bridge=8/40] sb 79/160 [caldera=25/40; glacier=23/40; pillars=6/40; twin_bridge=25/40]  (02:15:49)
+center25   CENTER_W=2.5                             total 147/320 = 0.459 | fm 73/160 [caldera=22/40; glacier=27/40; pillars=12/40; twin_bridge=12/40] sb 74/160 [caldera=16/40; glacier=23/40; pillars=15/40; twin_bridge=20/40]  (02:18:41)
+frost      SK_A=FROSTBOLT                           total 121/320 = 0.378 | fm 55/160 [caldera=18/40; glacier=15/40; pillars=14/40; twin_bridge=8/40] sb 66/160 [caldera=21/40; glacier=18/40; pillars=17/40; twin_bridge=10/40]  (02:22:46)
+done 02:22:46

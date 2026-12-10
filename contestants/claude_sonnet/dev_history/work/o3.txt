@@ -1,0 +1,302 @@
+caldera seats=['F_AMB', 'sparring_frost_magma', 'sparring_shield_barrage', 'N_MMF'] builds=[[0, 17, 7, 15], [0, 1, 7, 12], [0, 11, 13, 15], [0, 8, 7, 1]]
+t   0 R 21.0 s0 (   9.9,   0.0) hp160.0 | s1 (   0.0,   9.9) hp160.0 | s2 (  -9.9,   0.0) hp160.0 | s3 (  -0.0,  -9.9) hp160.0
+   t0 s0 cast magma_orb
+   t0 s1 cast frostbolt
+   t0 s3 cast magma_orb
+   t1 s2 cast boomerang
+   t7 s0 cast fireball
+   t7 s1 cast magma_orb
+   t7 s3 cast frostbolt
+   t8 s2 cast fireball
+   t14 s0 cast arcane_lance
+   t14 s1 cast fireball
+   t14 s3 cast fireball
+   t16 HIT actor=1 target=3 frostbolt val=5.0 
+   t16 INTERRUPT actor=1 target=3 fireball val=0.0 
+t  20 R 21.0 s0 (   7.5,   1.5) hp160.0 | s1 (   3.2,   9.6) hp160.0 | s2 (  -7.3,   2.2) hp160.0 | s3 (  -1.6,  -6.2) hp155.0 kb5
+   t21 s0 cast boomerang
+   t21 s2 cast fire_barrage
+   t21 s3 cast fireball
+   t28 s3 cast meteor
+   t35 s2 cast boomerang
+t  40 R 21.0 s0 (   4.7,   3.6) hp160.0 | s1 (  -0.2,   7.2) hp160.0 | s2 (  -7.4,  -0.5) hp160.0 | s3 (  -2.7,  -4.6) hp155.0
+   t42 HIT actor=2 target=3 boomerang val=9.0 
+   t43 HIT actor=0 target=1 arcane_lance val=6.7 
+   t50 s1 cast frostbolt
+   t55 s0 cast boomerang
+   t57 s3 cast frostbolt
+t  60 R 21.0 s0 (   2.1,   1.3) hp160.0 | s1 (  -0.0,  10.0) hp153.3 | s2 (  -5.4,   0.2) hp160.0 | s3 (   0.9,  -7.8) hp146.0
+   t60 s2 cast fireball
+   t62 s0 cast fireball
+   t66 s1 cast fireball
+   t66 HIT actor=1 target=3 frostbolt val=5.0 
+   t69 s2 cast boomerang
+   t73 s3 cast fireball
+t  80 R 21.0 s0 (   2.8,   3.8) hp160.0 | s1 (  -2.5,   9.1) hp153.3 | s2 (  -5.3,  -2.4) hp160.0 | s3 (  -0.3,  -4.2) hp141.0
+   t90 s0 cast boomerang
+   t98 HIT actor=0 target=1 boomerang val=9.0 
+t 100 R 21.0 s0 (  -0.2,   3.6) hp160.0 | s1 (  -0.1,  12.0) hp144.3 kb15 | s2 (  -5.1,   0.4) hp160.0 | s3 (  -0.6,  -3.9) hp141.0
+   t100 s1 cast frostbolt
+   t104 s2 cast boomerang
+   t107 s3 cast frostbolt
+   t112 s2 cast fireball
+   t114 s0 cast fireball
+   t116 HIT actor=1 target=2 frostbolt val=5.0 
+   t119 s1 cast fireball
+t 120 R 21.0 s0 (   1.6,   1.4) hp160.0 | s1 (  -1.1,  16.0) hp144.3 | s2 (  -4.9,  -1.9) hp155.0 kb5 | s3 (  -0.8,  -4.4) hp141.0
+   t120 s3 cast magma_orb
+   t121 s0 cast magma_orb
+   t122 HIT actor=0 target=3 fireball val=12.0 
+   t122 INTERRUPT actor=0 target=3 magma_orb val=0.0 
+   t127 s3 cast magma_orb
+   t128 s0 cast boomerang
+   t129 s2 cast fire_barrage
+   t134 s1 cast magma_orb
+   t134 s3 cast fireball
+   t134 HIT actor=0 target=2 boomerang val=4.5 
+   t134 INTERRUPT actor=0 target=2 fire_barrage val=0.0 
+   t135 s2 cast shield
+   t138 HIT actor=2 target=0 fire_barrage val=6.0 
+   t139 s2 cast boomerang
+t 140 R 21.0 s0 (   2.8,   0.3) hp154.0 kb10 | s1 (   0.5,  13.7) hp144.3 | s2 (  -4.6,  -1.0) hp150.5 kb4 | s3 (  -4.6, -12.7) hp129.0 kb3
+   t144 s0 cast arcane_lance
+   t150 s1 cast frostbolt
+   t157 s3 cast frostbolt
+t 160 R 21.0 s0 (   4.3,  -1.9) hp154.0 | s1 (   1.0,  10.2) hp144.3 | s2 (  -4.6,  -2.8) hp150.5 | s3 (  -3.5,  -9.7) hp129.0
+   t164 s2 cast fireball
+   t164 HIT actor=3 target=2 frostbolt val=5.0 
+   t164 INTERRUPT actor=3 target=2 fireball val=0.0 
+   t166 s0 cast fireball
+   t171 s1 cast fireball
+   t171 s2 cast fireball
+   t172 HIT actor=0 target=2 arcane_lance val=20.0 
+   t172 INTERRUPT actor=0 target=2 fireball val=0.0 
+   t178 s2 cast fireball
+t 180 R 20.6 s0 (   1.4,  -1.8) hp154.0 | s1 (   0.8,   8.2) hp144.3 | s2 (  -9.1,   5.4) hp125.5 kb11 | s3 (  -3.1,  -5.9) hp129.0
+   t180 s3 cast meteor
+   t185 s2 cast boomerang
+   t187 s3 cast fireball
+t 200 R 20.3 s0 (   1.1,  -3.2) hp154.0 | s1 (  -1.9,   7.8) hp144.3 | s2 (  -9.5,   9.5) hp125.5 | s3 (  -2.6,  -2.1) hp129.0
+   t200 s1 cast frostbolt
+   t207 s3 cast frostbolt
+   t218 s0 cast fireball
+   t219 s2 cast boomerang
+t 220 R 19.9 s0 (   2.4,  -1.1) hp154.0 | s1 (   1.5,   4.8) hp144.3 | s2 (  -6.0,   6.9) hp125.5 | s3 (  -2.5,  -0.4) hp129.0
+   t223 s1 cast teleport
+   t224 TELEPORT actor=1 target=1 teleport val=0.0 
+   t224 HIT actor=0 target=3 fireball val=12.0 
+   t224 PICKUP actor=1 target=-1 fireball val=15.7 rune
+   t230 s1 cast fireball
+   t230 s2 cast fireball
+   t236 HIT actor=2 target=3 fireball val=12.0 
+   t237 s1 cast frostbolt
+   t237 s2 cast fire_barrage
+   t239 s3 cast fireball
+t 240 R 19.6 s0 (   0.5,  -1.0) hp154.0 | s1 (   6.0,  -3.7) hp160.0 | s2 (  -4.8,   4.6) hp125.5 | s3 ( -12.8,  -0.4) hp105.0 kb19
+   t240 s0 cast boomerang
+   t244 s1 cast magma_orb
+   t247 s0 cast magma_orb
+   t247 s3 cast magma_orb
+   t247 HIT actor=0 target=1 boomerang val=9.0 
+   t247 INTERRUPT actor=0 target=1 magma_orb val=0.0 
+   t253 s2 cast boomerang
+   t257 s3 cast frostbolt
+t 260 R 19.2 s0 (  -2.3,  -2.8) hp154.0 | s1 (  10.4,  -7.5) hp151.0 kb4 | s2 (  -4.9,   1.7) hp125.5 | s3 ( -16.9,  -4.6) hp105.0
+   t262 s2 cast shield
+   t265 REFLECT actor=2 target=3 magma_orb val=1.2 bounced
+   t268 REFLECT actor=2 target=3 frostbolt val=1.2 bounced
+   t270 s0 cast fireball
+   t275 s1 cast magma_orb
+   t277 s0 cast arcane_lance
+t 280 R 18.8 s0 (  -2.2,  -2.3) hp154.0 | s1 (   7.7,  -7.7) hp151.0 | s2 (  -2.7,   2.6) hp125.5 | s3 ( -15.7,  -4.4) hp105.0
+   t282 s1 cast fireball
+   t282 s2 cast fireball
+   t289 s1 cast frostbolt
+   t289 s2 cast boomerang
+   t291 s3 cast fireball
+   t293 HIT actor=0 target=2 arcane_lance val=20.0 
+t 300 R 18.5 s0 (  -3.3,  -0.2) hp154.0 | s1 (   6.0,  -4.8) hp151.0 | s2 (   0.5,   8.7) hp105.5 kb11 | s3 ( -12.9,  -5.1) hp105.0
+   t307 s3 cast frostbolt
+   t316 HIT actor=3 target=0 frostbolt val=5.0 
+t 320 R 18.1 s0 (  -1.3,   0.9) hp149.0 kb5 | s1 (   2.7,  -6.1) hp151.0 | s2 (   1.5,   9.2) hp105.5 | s3 (  -8.6,  -3.5) hp105.0
+   t322 s0 cast fireball
+   t330 HIT actor=0 target=2 fireball val=12.0 
+   t332 s3 cast meteor
+   t334 s1 cast fireball
+   t334 s2 cast fireball
+t 340 R 17.8 s0 (   0.2,   2.2) hp149.0 | s1 (   5.0,  -4.1) hp151.0 | s2 (   4.2,  14.7) hp 93.5 kb8 | s3 (  -4.5,  -1.6) hp105.0
+   t341 s1 cast frostbolt
+   t343 s3 cast fireball
+   t343 HIT actor=1 target=0 fireball val=12.0 
+   t352 s0 cast boomerang
+   t353 s2 cast shield
+   t356 REFLECT actor=2 target=1 frostbolt val=1.2 bounced
+   t357 s3 cast frostbolt
+t 360 R 17.4 s0 (  -4.0,   8.9) hp137.0 kb3 | s1 (   2.0,  -6.9) hp151.0 | s2 (   4.7,  13.7) hp 93.5 | s3 (  -2.6,  -1.7) hp105.0
+   t367 s0 cast magma_orb
+   t367 s3 cast magma_orb
+   t368 s2 cast fire_barrage
+   t374 s0 cast fireball
+t 380 R 17.0 s0 (  -3.0,   6.3) hp137.0 | s1 (   4.0,  -2.9) hp151.0 | s2 (   3.2,   9.3) hp 93.5 | s3 (  -1.2,  -3.2) hp105.0
+   t382 HIT actor=0 target=2 fireball val=12.0 
+   t386 s0 cast boomerang
+   t386 s1 cast fireball
+   t386 s2 cast fireball
+   t393 s1 cast frostbolt
+   t395 s3 cast fireball
+t 400 R 16.7 s0 (  -1.9,   2.4) hp137.0 | s1 (   6.3,  -3.0) hp151.0 | s2 (  10.9,  10.6) hp 81.5 kb3 | s3 (   0.3,  -1.9) hp105.0
+   t400 s1 cast magma_orb
+   t402 s2 cast boomerang
+   t402 HIT actor=3 target=1 fireball val=12.0 
+   t402 INTERRUPT actor=3 target=1 magma_orb val=0.0 
+   t407 s0 cast arcane_lance
+   t407 s3 cast frostbolt
+   t416 HIT actor=0 target=3 arcane_lance val=20.0 
+t 420 R 16.3 s0 (  -0.9,   1.0) hp137.0 | s1 (  13.9,  -3.7) hp139.0 kb3 | s2 (   9.3,   9.3) hp 81.5 | s3 (  -0.4,  -4.6) hp 85.0 kb17
+   t426 s0 cast fireball
+   t432 s1 cast magma_orb
+   t436 s2 cast boomerang
+   t439 s1 cast fireball
+t 440 R 16.0 s0 (  -0.8,  -0.3) hp137.0 | s1 (  11.3,  -2.2) hp139.0 | s2 (   8.6,   5.3) hp 81.5 | s3 (   1.3,  -8.1) hp 85.0
+   t443 s2 cast fireball
+   t446 s1 cast frostbolt
+   t447 s3 cast fireball
+   t457 s3 cast frostbolt
+t 460 R 15.6 s0 (   0.9,  -0.6) hp137.0 | s1 (   8.7,  -4.0) hp139.0 | s2 (   7.1,   3.9) hp 81.5 | s3 (   0.2,  -4.6) hp 85.0
+   t476 s2 cast fire_barrage
+   t478 s0 cast fireball
+t 480 R 15.2 s0 (  -0.9,   0.2) hp137.0 | s1 (   6.1,  -3.6) hp139.0 | s2 (   2.6,   5.2) hp 81.5 | s3 (  -0.4,  -0.4) hp 85.0
+   t481 HIT actor=0 target=3 fireball val=12.0 
+   t483 HIT actor=2 target=0 fire_barrage val=6.0 
+   t487 s0 cast magma_orb
+   t487 s3 cast magma_orb
+   t487 HIT actor=2 target=0 fire_barrage val=3.0 
+   t487 INTERRUPT actor=2 target=0 magma_orb val=0.0 
+   t491 s1 cast fireball
+   t494 s0 cast magma_orb
+   t494 s3 cast meteor
+   t495 s2 cast fireball
+   t498 s1 cast frostbolt
+   t498 HIT actor=1 target=3 fireball val=12.0 
+t 500 R 14.9 s0 (  -4.5,  -3.5) hp128.0 kb3 | s1 (   1.9,  -3.1) hp139.0 | s2 (  -2.0,   4.5) hp 81.5 | s3 (  11.1,  -2.9) hp 61.0 kb23
+   t501 s0 cast boomerang
+   t501 s3 cast fireball
+   t504 s2 cast shield
+   t506 REFLECT actor=2 target=0 magma_orb val=1.2 bounced
+   t507 HIT actor=0 target=1 boomerang val=4.5 
+   t508 s3 cast frostbolt
+   t513 s1 cast teleport
+   t514 TELEPORT actor=1 target=1 teleport val=0.0 
+t 520 R 14.5 s0 (  -2.8,  -1.6) hp128.0 | s1 (   6.9,  -0.1) hp134.5 | s2 (  -5.7,   3.9) hp 81.5 | s3 (  17.3,  -2.5) hp 40.6 LAVA
+   t524 HIT actor=3 target=0 frostbolt val=5.0 
+   t528 PICKUP actor=2 target=-1 fireball val=30.0 rune
+   t530 s0 cast fireball
+   t537 s0 cast arcane_lance
+   t537 s2 cast fireball
+t 540 R 14.2 s0 (  -4.3,  -3.3) hp123.0 | s1 (   5.3,  -0.2) hp134.5 | s2 (  -4.6,   3.4) hp111.5 | s3 (  13.0,  -2.4) hp 22.6
+   t543 s1 cast fireball
+   t544 s2 cast boomerang
+   t550 s1 cast frostbolt
+   t550 HIT actor=1 target=3 fireball val=12.0 
+   t550 HIT actor=2 target=0 boomerang val=4.5 
+   t553 s3 cast fireball
+   t556 s2 cast fire_barrage
+   t557 s1 cast magma_orb
+t 560 R 13.8 s0 (  -3.7,  -4.3) hp118.5 kb3 | s1 (   4.6,  -1.0) hp134.5 | s2 (  -4.1,   2.0) hp111.5 | s3 (  17.4,  -4.0) hp  2.2 LAVA kb8
+   t560 s3 cast frostbolt
+   t561 KILL_LAVA actor=1 target=3 - val=0.0 
+   t563 HIT actor=2 target=0 fire_barrage val=6.0 
+   t578 s2 cast boomerang
+t 580 R 13.4 s0 (  -2.0,  -6.7) hp112.5 | s1 (   2.6,  -2.3) hp134.5 | s2 (  -2.3,   2.1) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t582 s0 cast fireball
+   t589 s2 cast fireball
+   t595 s1 cast fireball
+   t597 HIT actor=2 target=0 fireball val=12.0 
+t 600 R 13.1 s0 (  -1.6,  -6.5) hp100.5 kb19 | s1 (   2.9,  -0.8) hp134.5 | s2 (   0.5,   3.5) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t602 s1 cast frostbolt
+   t612 s2 cast boomerang
+   t613 s0 cast boomerang
+t 620 R 12.7 s0 (  -3.2, -11.1) hp100.5 | s1 (   0.7,  -2.5) hp134.5 | s2 (   1.8,   1.8) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t620 s0 cast magma_orb
+   t634 s0 cast fireball
+t 640 R 12.4 s0 (  -2.1,  -8.0) hp100.5 | s1 (  -2.6,   0.3) hp134.5 | s2 (   3.1,  -0.1) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t641 s2 cast fireball
+   t647 s0 cast boomerang
+   t647 s1 cast fireball
+   t648 s2 cast boomerang
+   t654 s1 cast frostbolt
+   t655 HIT actor=1 target=0 fireball val=12.0 
+t 660 R 12.0 s0 (  -1.2,  -9.5) hp 88.5 kb14 | s1 (  -1.6,   2.7) hp134.5 | s2 (   2.4,   2.1) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t664 s2 cast fire_barrage
+   t677 s1 cast magma_orb
+   t679 s0 cast arcane_lance
+t 680 R 11.6 s0 (  -1.0, -11.7) hp 69.3 LAVA | s1 (  -1.7,   0.1) hp134.5 | s2 (   1.0,   0.2) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t682 s2 cast boomerang
+   t686 s0 cast boomerang
+   t693 s2 cast fireball
+   t694 s0 cast fireball
+   t694 s2 cast shield
+   t696 HIT actor=2 target=1 fireball val=12.0 
+   t699 s1 cast fireball
+t 700 R 11.3 s0 (  -2.3,  -9.0) hp 68.1 | s1 (  -1.8,  -4.1) hp122.5 kb16 | s2 (   0.1,  -0.2) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t700 HIT actor=0 target=1 fireball val=12.0 
+   t700 INTERRUPT actor=0 target=1 fireball val=0.0 
+   t706 s1 cast fireball
+   t712 HIT actor=1 target=0 fireball val=12.0 
+   t713 s1 cast frostbolt
+   t716 s2 cast boomerang
+t 720 R 10.9 s0 (  -0.9, -11.6) hp 53.7 LAVA kb10 | s1 (  -1.9,   0.2) hp110.5 | s2 (   0.0,  -0.2) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+t 740 R 10.6 s0 (  -0.4, -11.4) hp 29.7 LAVA | s1 (  -0.1,   1.2) hp110.5 | s2 (  -0.1,  -1.4) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t740 s0 cast magma_orb
+   t745 s2 cast fireball
+   t747 s0 cast fireball
+   t752 s2 cast boomerang
+   t758 s1 cast fireball
+t 760 R 10.2 s0 (   0.4,  -7.9) hp 21.3 | s1 (   1.2,   0.7) hp110.5 | s2 (  -0.2,  -1.0) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t765 s1 cast frostbolt
+   t771 HIT actor=1 target=0 frostbolt val=5.0 
+   t772 s1 cast teleport
+   t772 s2 cast fire_barrage
+   t773 TELEPORT actor=1 target=1 teleport val=0.0 
+   t773 PICKUP actor=1 target=-1 fireball val=30.0 rune
+   t779 HIT actor=2 target=0 fire_barrage val=6.0 
+t 780 R  9.8 s0 (   0.8,  -7.2) hp 10.3 kb14 | s1 (   3.4,  -4.8) hp140.5 | s2 (  -0.2,  -0.5) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t785 s1 cast magma_orb
+   t786 s2 cast boomerang
+   t792 s1 cast fireball
+   t792 KILL_LAVA actor=2 target=0 - val=0.0 
+   t797 s2 cast fireball
+   t799 s1 cast frostbolt
+t 800 R  9.5 s0 (   1.8, -11.4) hp  0.0 LAVA | s1 (   1.7,  -2.8) hp140.5 | s2 (   0.1,  -1.1) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t801 HIT actor=2 target=1 fireball val=12.0 
+   t801 INTERRUPT actor=2 target=1 frostbolt val=0.0 
+t 820 R  9.1 s0 (   1.8, -11.4) hp  0.0 LAVA | s1 (   5.0,  -9.0) hp115.3 LAVA kb2 | s2 (   0.5,  -1.0) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t820 s2 cast boomerang
+   t828 HIT actor=2 target=1 boomerang val=9.0 
+t 840 R  8.8 s0 (   1.8, -11.4) hp  0.0 LAVA | s1 (   7.1, -12.4) hp 83.5 LAVA kb4 | s2 (   1.1,  -2.3) hp111.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t842 s1 cast teleport
+   t843 TELEPORT actor=1 target=1 teleport val=0.0 
+   t849 s1 cast frostbolt
+   t849 s2 cast fireball
+   t854 HIT actor=1 target=2 frostbolt val=5.0 
+   t856 s1 cast fireball
+   t856 s2 cast boomerang
+t 860 R  8.4 s0 (   1.8, -11.4) hp  0.0 LAVA | s1 (   1.9,  -4.1) hp 79.9 | s2 (   0.1,   0.2) hp106.5 kb4 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+t 880 R  8.0 s0 (   1.8, -11.4) hp  0.0 LAVA | s1 (   0.8,  -1.1) hp 79.9 | s2 (  -0.3,   0.6) hp106.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t880 s2 cast fire_barrage
+   t882 HIT actor=2 target=1 fire_barrage val=6.0 
+   t887 HIT actor=2 target=1 fire_barrage val=3.0 
+   t890 s2 cast boomerang
+   t899 s1 cast frostbolt
+t 900 R  7.7 s0 (   1.8, -11.4) hp  0.0 LAVA | s1 (   1.6,  -6.1) hp 70.9 kb3 | s2 (   0.2,  -0.6) hp106.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t901 s2 cast fireball
+   t906 s1 cast magma_orb
+   t907 HIT actor=2 target=1 fireball val=6.0 
+   t907 INTERRUPT actor=2 target=1 magma_orb val=0.0 
+t 920 R  7.3 s0 (   1.8, -11.4) hp  0.0 LAVA | s1 (   3.4,  -8.0) hp 52.9 LAVA kb3 | s2 (   0.4,  -2.0) hp106.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t924 s2 cast boomerang
+   t930 HIT actor=2 target=1 boomerang val=9.0 
+t 940 R  7.0 s0 (   1.8, -11.4) hp  0.0 LAVA | s1 (   4.8, -11.4) hp 22.3 LAVA kb6 | s2 (   0.9,  -2.3) hp106.5 | s3 (  18.0,  -4.1) hp  0.0 LAVA
+   t953 s2 cast fireball
+   t958 KILL_LAVA actor=2 target=1 - val=0.0 
+   t958 END actor=2 target=-1 - val=1.0 last_alive

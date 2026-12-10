@@ -1,0 +1,5 @@
+# Python dependencies for HD-2D VFX compositor & voxel sprite tools
+# (Core game engine & match runner only require Python 3.10+ stdlib and g++ / w64devkit)
+pillow>=10.0.0
+numpy>=1.24.0
+scipy>=1.11.0

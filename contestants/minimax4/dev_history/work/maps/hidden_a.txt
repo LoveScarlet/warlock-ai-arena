@@ -1,0 +1,11 @@
+WARLOCK_MAP 1
+name hidden_a
+bounds 40
+ice_from 0.55
+wall  5.0  0.0 1.2
+wall -5.0  0.0 1.2
+wall  0.0  5.0 1.2
+wall  0.0 -5.0 1.2
+wall  9.0  9.0 1.5
+wall -9.0 -9.0 1.5
+ice  3.0  3.0 2.5

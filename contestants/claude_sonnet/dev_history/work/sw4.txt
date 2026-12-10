@@ -1,0 +1,6 @@
+workers=6
+N_AMB          total W22 L10 | vs frost_magma: W11 L5 cald:1-3 glac:3-1 pill:4-0 twin:3-1 f0 || vs shield_barrage: W11 L5 cald:3-1 glac:3-1 pill:2-2 twin:3-1 f0  (73s)
+N_ALB          total W15 L17 | vs frost_magma: W8 L8 cald:2-2 glac:4-0 pill:1-3 twin:1-3 f0 || vs shield_barrage: W7 L9 cald:1-3 glac:1-3 pill:2-2 twin:3-1 f0  (42s)
+N_AHW          total W6 L26 | vs frost_magma: W4 L12 cald:0-4 glac:2-2 pill:0-4 twin:2-2 f0 || vs shield_barrage: W2 L14 cald:1-3 glac:0-4 pill:0-4 twin:1-3 f0  (44s)
+N_HMF          total W16 L16 | vs frost_magma: W8 L8 cald:1-3 glac:3-1 pill:1-3 twin:3-1 f0 || vs shield_barrage: W8 L8 cald:3-1 glac:2-2 pill:0-4 twin:3-1 f0  (75s)
+DONE

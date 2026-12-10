@@ -1,0 +1,1269 @@
+{
+  "total_matches": 15840,
+  "ranked": [
+    "gpt_astra",
+    "gemini_neon",
+    "claude_opus",
+    "gemini_hydrogen",
+    "claude_sonnet",
+    "deepseek",
+    "gpt_sol",
+    "kimi_3_1",
+    "glm_5_4",
+    "minimax4",
+    "step5",
+    "doubao"
+  ],
+  "stats": {
+    "claude_opus": {
+      "w": 1740,
+      "l": 900,
+      "d": 0,
+      "g": 2640,
+      "pw": 1180,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 560,
+      "hd": 0,
+      "hg": 880,
+      "sk": 1081,
+      "lk": 621,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          317,
+          123,
+          0
+        ],
+        "glacier": [
+          272,
+          168,
+          0
+        ],
+        "pillars": [
+          316,
+          124,
+          0
+        ],
+        "twin_bridge": [
+          275,
+          165,
+          0
+        ],
+        "frost_citadel": [
+          264,
+          176,
+          0
+        ],
+        "shattered_cross": [
+          296,
+          144,
+          0
+        ]
+      }
+    },
+    "claude_sonnet": {
+      "w": 1583,
+      "l": 1056,
+      "d": 1,
+      "g": 2640,
+      "pw": 1081,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 502,
+      "hd": 1,
+      "hg": 880,
+      "sk": 443,
+      "lk": 1127,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          265,
+          175,
+          0
+        ],
+        "glacier": [
+          284,
+          156,
+          0
+        ],
+        "pillars": [
+          272,
+          168,
+          0
+        ],
+        "twin_bridge": [
+          260,
+          180,
+          0
+        ],
+        "frost_citadel": [
+          296,
+          144,
+          0
+        ],
+        "shattered_cross": [
+          206,
+          233,
+          1
+        ]
+      }
+    },
+    "deepseek": {
+      "w": 1462,
+      "l": 1178,
+      "d": 0,
+      "g": 2640,
+      "pw": 996,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 466,
+      "hd": 0,
+      "hg": 880,
+      "sk": 394,
+      "lk": 1038,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          267,
+          173,
+          0
+        ],
+        "glacier": [
+          274,
+          166,
+          0
+        ],
+        "pillars": [
+          257,
+          183,
+          0
+        ],
+        "twin_bridge": [
+          198,
+          242,
+          0
+        ],
+        "frost_citadel": [
+          253,
+          187,
+          0
+        ],
+        "shattered_cross": [
+          213,
+          227,
+          0
+        ]
+      }
+    },
+    "doubao": {
+      "w": 273,
+      "l": 2367,
+      "d": 0,
+      "g": 2640,
+      "pw": 162,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 111,
+      "hd": 0,
+      "hg": 880,
+      "sk": 42,
+      "lk": 166,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          22,
+          418,
+          0
+        ],
+        "glacier": [
+          13,
+          427,
+          0
+        ],
+        "pillars": [
+          53,
+          387,
+          0
+        ],
+        "twin_bridge": [
+          74,
+          366,
+          0
+        ],
+        "frost_citadel": [
+          66,
+          374,
+          0
+        ],
+        "shattered_cross": [
+          45,
+          395,
+          0
+        ]
+      }
+    },
+    "gemini_hydrogen": {
+      "w": 1642,
+      "l": 996,
+      "d": 2,
+      "g": 2640,
+      "pw": 1104,
+      "pd": 1,
+      "pg": 1760,
+      "hw": 538,
+      "hd": 1,
+      "hg": 880,
+      "sk": 454,
+      "lk": 1128,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          269,
+          171,
+          0
+        ],
+        "glacier": [
+          245,
+          195,
+          0
+        ],
+        "pillars": [
+          277,
+          163,
+          0
+        ],
+        "twin_bridge": [
+          313,
+          126,
+          1
+        ],
+        "frost_citadel": [
+          289,
+          150,
+          1
+        ],
+        "shattered_cross": [
+          249,
+          191,
+          0
+        ]
+      }
+    },
+    "gemini_neon": {
+      "w": 2071,
+      "l": 568,
+      "d": 1,
+      "g": 2640,
+      "pw": 1385,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 686,
+      "hd": 1,
+      "hg": 880,
+      "sk": 1390,
+      "lk": 622,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          359,
+          81,
+          0
+        ],
+        "glacier": [
+          344,
+          96,
+          0
+        ],
+        "pillars": [
+          356,
+          84,
+          0
+        ],
+        "twin_bridge": [
+          326,
+          114,
+          0
+        ],
+        "frost_citadel": [
+          320,
+          120,
+          0
+        ],
+        "shattered_cross": [
+          366,
+          73,
+          1
+        ]
+      }
+    },
+    "glm_5_4": {
+      "w": 1012,
+      "l": 1626,
+      "d": 2,
+      "g": 2640,
+      "pw": 633,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 379,
+      "hd": 2,
+      "hg": 880,
+      "sk": 582,
+      "lk": 378,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          151,
+          289,
+          0
+        ],
+        "glacier": [
+          161,
+          279,
+          0
+        ],
+        "pillars": [
+          114,
+          326,
+          0
+        ],
+        "twin_bridge": [
+          207,
+          233,
+          0
+        ],
+        "frost_citadel": [
+          77,
+          362,
+          1
+        ],
+        "shattered_cross": [
+          302,
+          137,
+          1
+        ]
+      }
+    },
+    "gpt_astra": {
+      "w": 2224,
+      "l": 416,
+      "d": 0,
+      "g": 2640,
+      "pw": 1451,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 773,
+      "hd": 0,
+      "hg": 880,
+      "sk": 1117,
+      "lk": 1076,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          379,
+          61,
+          0
+        ],
+        "glacier": [
+          366,
+          74,
+          0
+        ],
+        "pillars": [
+          367,
+          73,
+          0
+        ],
+        "twin_bridge": [
+          339,
+          101,
+          0
+        ],
+        "frost_citadel": [
+          401,
+          39,
+          0
+        ],
+        "shattered_cross": [
+          372,
+          68,
+          0
+        ]
+      }
+    },
+    "gpt_sol": {
+      "w": 1386,
+      "l": 1253,
+      "d": 1,
+      "g": 2640,
+      "pw": 936,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 450,
+      "hd": 1,
+      "hg": 880,
+      "sk": 368,
+      "lk": 997,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          178,
+          262,
+          0
+        ],
+        "glacier": [
+          246,
+          194,
+          0
+        ],
+        "pillars": [
+          197,
+          243,
+          0
+        ],
+        "twin_bridge": [
+          315,
+          125,
+          0
+        ],
+        "frost_citadel": [
+          231,
+          209,
+          0
+        ],
+        "shattered_cross": [
+          219,
+          220,
+          1
+        ]
+      }
+    },
+    "kimi_3_1": {
+      "w": 1033,
+      "l": 1606,
+      "d": 1,
+      "g": 2640,
+      "pw": 633,
+      "pd": 1,
+      "pg": 1760,
+      "hw": 400,
+      "hd": 0,
+      "hg": 880,
+      "sk": 549,
+      "lk": 467,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          133,
+          307,
+          0
+        ],
+        "glacier": [
+          186,
+          254,
+          0
+        ],
+        "pillars": [
+          154,
+          286,
+          0
+        ],
+        "twin_bridge": [
+          160,
+          279,
+          1
+        ],
+        "frost_citadel": [
+          185,
+          255,
+          0
+        ],
+        "shattered_cross": [
+          215,
+          225,
+          0
+        ]
+      }
+    },
+    "minimax4": {
+      "w": 1004,
+      "l": 1636,
+      "d": 0,
+      "g": 2640,
+      "pw": 671,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 333,
+      "hd": 0,
+      "hg": 880,
+      "sk": 572,
+      "lk": 386,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          192,
+          248,
+          0
+        ],
+        "glacier": [
+          196,
+          244,
+          0
+        ],
+        "pillars": [
+          172,
+          268,
+          0
+        ],
+        "twin_bridge": [
+          111,
+          329,
+          0
+        ],
+        "frost_citadel": [
+          188,
+          252,
+          0
+        ],
+        "shattered_cross": [
+          145,
+          295,
+          0
+        ]
+      }
+    },
+    "step5": {
+      "w": 406,
+      "l": 2234,
+      "d": 0,
+      "g": 2640,
+      "pw": 327,
+      "pd": 0,
+      "pg": 1760,
+      "hw": 79,
+      "hd": 0,
+      "hg": 880,
+      "sk": 111,
+      "lk": 278,
+      "to": 0,
+      "bad": 0,
+      "faults": 0,
+      "by_map": {
+        "caldera": [
+          108,
+          332,
+          0
+        ],
+        "glacier": [
+          53,
+          387,
+          0
+        ],
+        "pillars": [
+          105,
+          335,
+          0
+        ],
+        "twin_bridge": [
+          61,
+          379,
+          0
+        ],
+        "frost_citadel": [
+          69,
+          371,
+          0
+        ],
+        "shattered_cross": [
+          10,
+          430,
+          0
+        ]
+      }
+    }
+  },
+  "h2h": {
+    "claude_opus_vs_claude_sonnet": [
+      177,
+      63,
+      0
+    ],
+    "claude_sonnet_vs_claude_opus": [
+      63,
+      177,
+      0
+    ],
+    "claude_opus_vs_deepseek": [
+      158,
+      82,
+      0
+    ],
+    "deepseek_vs_claude_opus": [
+      82,
+      158,
+      0
+    ],
+    "claude_opus_vs_doubao": [
+      228,
+      12,
+      0
+    ],
+    "doubao_vs_claude_opus": [
+      12,
+      228,
+      0
+    ],
+    "claude_opus_vs_gemini_hydrogen": [
+      102,
+      138,
+      0
+    ],
+    "gemini_hydrogen_vs_claude_opus": [
+      138,
+      102,
+      0
+    ],
+    "claude_opus_vs_gemini_neon": [
+      20,
+      220,
+      0
+    ],
+    "gemini_neon_vs_claude_opus": [
+      220,
+      20,
+      0
+    ],
+    "claude_opus_vs_glm_5_4": [
+      180,
+      60,
+      0
+    ],
+    "glm_5_4_vs_claude_opus": [
+      60,
+      180,
+      0
+    ],
+    "claude_opus_vs_gpt_sol": [
+      169,
+      71,
+      0
+    ],
+    "gpt_sol_vs_claude_opus": [
+      71,
+      169,
+      0
+    ],
+    "claude_opus_vs_kimi_3_1": [
+      195,
+      45,
+      0
+    ],
+    "kimi_3_1_vs_claude_opus": [
+      45,
+      195,
+      0
+    ],
+    "claude_opus_vs_minimax4": [
+      222,
+      18,
+      0
+    ],
+    "minimax4_vs_claude_opus": [
+      18,
+      222,
+      0
+    ],
+    "claude_opus_vs_step5": [
+      226,
+      14,
+      0
+    ],
+    "step5_vs_claude_opus": [
+      14,
+      226,
+      0
+    ],
+    "claude_sonnet_vs_deepseek": [
+      130,
+      110,
+      0
+    ],
+    "deepseek_vs_claude_sonnet": [
+      110,
+      130,
+      0
+    ],
+    "claude_sonnet_vs_doubao": [
+      234,
+      6,
+      0
+    ],
+    "doubao_vs_claude_sonnet": [
+      6,
+      234,
+      0
+    ],
+    "claude_sonnet_vs_gemini_hydrogen": [
+      139,
+      101,
+      0
+    ],
+    "gemini_hydrogen_vs_claude_sonnet": [
+      101,
+      139,
+      0
+    ],
+    "claude_sonnet_vs_gemini_neon": [
+      109,
+      131,
+      0
+    ],
+    "gemini_neon_vs_claude_sonnet": [
+      131,
+      109,
+      0
+    ],
+    "claude_sonnet_vs_glm_5_4": [
+      174,
+      66,
+      0
+    ],
+    "glm_5_4_vs_claude_sonnet": [
+      66,
+      174,
+      0
+    ],
+    "claude_sonnet_vs_gpt_sol": [
+      120,
+      119,
+      1
+    ],
+    "gpt_sol_vs_claude_sonnet": [
+      119,
+      120,
+      1
+    ],
+    "claude_sonnet_vs_kimi_3_1": [
+      162,
+      78,
+      0
+    ],
+    "kimi_3_1_vs_claude_sonnet": [
+      78,
+      162,
+      0
+    ],
+    "claude_sonnet_vs_minimax4": [
+      151,
+      89,
+      0
+    ],
+    "minimax4_vs_claude_sonnet": [
+      89,
+      151,
+      0
+    ],
+    "claude_sonnet_vs_step5": [
+      226,
+      14,
+      0
+    ],
+    "step5_vs_claude_sonnet": [
+      14,
+      226,
+      0
+    ],
+    "deepseek_vs_doubao": [
+      221,
+      19,
+      0
+    ],
+    "doubao_vs_deepseek": [
+      19,
+      221,
+      0
+    ],
+    "deepseek_vs_gemini_hydrogen": [
+      117,
+      123,
+      0
+    ],
+    "gemini_hydrogen_vs_deepseek": [
+      123,
+      117,
+      0
+    ],
+    "deepseek_vs_gemini_neon": [
+      32,
+      208,
+      0
+    ],
+    "gemini_neon_vs_deepseek": [
+      208,
+      32,
+      0
+    ],
+    "deepseek_vs_glm_5_4": [
+      174,
+      66,
+      0
+    ],
+    "glm_5_4_vs_deepseek": [
+      66,
+      174,
+      0
+    ],
+    "deepseek_vs_gpt_sol": [
+      107,
+      133,
+      0
+    ],
+    "gpt_sol_vs_deepseek": [
+      133,
+      107,
+      0
+    ],
+    "deepseek_vs_kimi_3_1": [
+      184,
+      56,
+      0
+    ],
+    "kimi_3_1_vs_deepseek": [
+      56,
+      184,
+      0
+    ],
+    "deepseek_vs_minimax4": [
+      178,
+      62,
+      0
+    ],
+    "minimax4_vs_deepseek": [
+      62,
+      178,
+      0
+    ],
+    "deepseek_vs_step5": [
+      225,
+      15,
+      0
+    ],
+    "step5_vs_deepseek": [
+      15,
+      225,
+      0
+    ],
+    "doubao_vs_gemini_hydrogen": [
+      2,
+      238,
+      0
+    ],
+    "gemini_hydrogen_vs_doubao": [
+      238,
+      2,
+      0
+    ],
+    "doubao_vs_gemini_neon": [
+      0,
+      240,
+      0
+    ],
+    "gemini_neon_vs_doubao": [
+      240,
+      0,
+      0
+    ],
+    "doubao_vs_glm_5_4": [
+      23,
+      217,
+      0
+    ],
+    "glm_5_4_vs_doubao": [
+      217,
+      23,
+      0
+    ],
+    "doubao_vs_gpt_sol": [
+      4,
+      236,
+      0
+    ],
+    "gpt_sol_vs_doubao": [
+      236,
+      4,
+      0
+    ],
+    "doubao_vs_kimi_3_1": [
+      29,
+      211,
+      0
+    ],
+    "kimi_3_1_vs_doubao": [
+      211,
+      29,
+      0
+    ],
+    "doubao_vs_minimax4": [
+      44,
+      196,
+      0
+    ],
+    "minimax4_vs_doubao": [
+      196,
+      44,
+      0
+    ],
+    "doubao_vs_step5": [
+      134,
+      106,
+      0
+    ],
+    "step5_vs_doubao": [
+      106,
+      134,
+      0
+    ],
+    "gemini_hydrogen_vs_gemini_neon": [
+      83,
+      157,
+      0
+    ],
+    "gemini_neon_vs_gemini_hydrogen": [
+      157,
+      83,
+      0
+    ],
+    "gemini_hydrogen_vs_glm_5_4": [
+      176,
+      63,
+      1
+    ],
+    "glm_5_4_vs_gemini_hydrogen": [
+      63,
+      176,
+      1
+    ],
+    "gemini_hydrogen_vs_gpt_sol": [
+      164,
+      76,
+      0
+    ],
+    "gpt_sol_vs_gemini_hydrogen": [
+      76,
+      164,
+      0
+    ],
+    "gemini_hydrogen_vs_kimi_3_1": [
+      170,
+      69,
+      1
+    ],
+    "kimi_3_1_vs_gemini_hydrogen": [
+      69,
+      170,
+      1
+    ],
+    "gemini_hydrogen_vs_minimax4": [
+      189,
+      51,
+      0
+    ],
+    "minimax4_vs_gemini_hydrogen": [
+      51,
+      189,
+      0
+    ],
+    "gemini_hydrogen_vs_step5": [
+      232,
+      8,
+      0
+    ],
+    "step5_vs_gemini_hydrogen": [
+      8,
+      232,
+      0
+    ],
+    "gemini_neon_vs_glm_5_4": [
+      202,
+      37,
+      1
+    ],
+    "glm_5_4_vs_gemini_neon": [
+      37,
+      202,
+      1
+    ],
+    "gemini_neon_vs_gpt_sol": [
+      151,
+      89,
+      0
+    ],
+    "gpt_sol_vs_gemini_neon": [
+      89,
+      151,
+      0
+    ],
+    "gemini_neon_vs_kimi_3_1": [
+      223,
+      17,
+      0
+    ],
+    "kimi_3_1_vs_gemini_neon": [
+      17,
+      223,
+      0
+    ],
+    "gemini_neon_vs_minimax4": [
+      214,
+      26,
+      0
+    ],
+    "minimax4_vs_gemini_neon": [
+      26,
+      214,
+      0
+    ],
+    "gemini_neon_vs_step5": [
+      237,
+      3,
+      0
+    ],
+    "step5_vs_gemini_neon": [
+      3,
+      237,
+      0
+    ],
+    "glm_5_4_vs_gpt_sol": [
+      105,
+      135,
+      0
+    ],
+    "gpt_sol_vs_glm_5_4": [
+      135,
+      105,
+      0
+    ],
+    "glm_5_4_vs_kimi_3_1": [
+      97,
+      143,
+      0
+    ],
+    "kimi_3_1_vs_glm_5_4": [
+      143,
+      97,
+      0
+    ],
+    "glm_5_4_vs_minimax4": [
+      113,
+      127,
+      0
+    ],
+    "minimax4_vs_glm_5_4": [
+      127,
+      113,
+      0
+    ],
+    "glm_5_4_vs_step5": [
+      180,
+      60,
+      0
+    ],
+    "step5_vs_glm_5_4": [
+      60,
+      180,
+      0
+    ],
+    "gpt_sol_vs_kimi_3_1": [
+      134,
+      106,
+      0
+    ],
+    "kimi_3_1_vs_gpt_sol": [
+      106,
+      134,
+      0
+    ],
+    "gpt_sol_vs_minimax4": [
+      124,
+      116,
+      0
+    ],
+    "minimax4_vs_gpt_sol": [
+      116,
+      124,
+      0
+    ],
+    "gpt_sol_vs_step5": [
+      202,
+      38,
+      0
+    ],
+    "step5_vs_gpt_sol": [
+      38,
+      202,
+      0
+    ],
+    "kimi_3_1_vs_minimax4": [
+      136,
+      104,
+      0
+    ],
+    "minimax4_vs_kimi_3_1": [
+      104,
+      136,
+      0
+    ],
+    "kimi_3_1_vs_step5": [
+      136,
+      104,
+      0
+    ],
+    "step5_vs_kimi_3_1": [
+      104,
+      136,
+      0
+    ],
+    "minimax4_vs_step5": [
+      201,
+      39,
+      0
+    ],
+    "step5_vs_minimax4": [
+      39,
+      201,
+      0
+    ],
+    "claude_opus_vs_gpt_astra": [
+      63,
+      177,
+      0
+    ],
+    "gpt_astra_vs_claude_opus": [
+      177,
+      63,
+      0
+    ],
+    "claude_sonnet_vs_gpt_astra": [
+      75,
+      165,
+      0
+    ],
+    "gpt_astra_vs_claude_sonnet": [
+      165,
+      75,
+      0
+    ],
+    "deepseek_vs_gpt_astra": [
+      32,
+      208,
+      0
+    ],
+    "gpt_astra_vs_deepseek": [
+      208,
+      32,
+      0
+    ],
+    "doubao_vs_gpt_astra": [
+      0,
+      240,
+      0
+    ],
+    "gpt_astra_vs_doubao": [
+      240,
+      0,
+      0
+    ],
+    "gemini_hydrogen_vs_gpt_astra": [
+      28,
+      212,
+      0
+    ],
+    "gpt_astra_vs_gemini_hydrogen": [
+      212,
+      28,
+      0
+    ],
+    "gemini_neon_vs_gpt_astra": [
+      88,
+      152,
+      0
+    ],
+    "gpt_astra_vs_gemini_neon": [
+      152,
+      88,
+      0
+    ],
+    "glm_5_4_vs_gpt_astra": [
+      8,
+      232,
+      0
+    ],
+    "gpt_astra_vs_glm_5_4": [
+      232,
+      8,
+      0
+    ],
+    "gpt_astra_vs_gpt_sol": [
+      173,
+      67,
+      0
+    ],
+    "gpt_sol_vs_gpt_astra": [
+      67,
+      173,
+      0
+    ],
+    "gpt_astra_vs_kimi_3_1": [
+      204,
+      36,
+      0
+    ],
+    "kimi_3_1_vs_gpt_astra": [
+      36,
+      204,
+      0
+    ],
+    "gpt_astra_vs_minimax4": [
+      226,
+      14,
+      0
+    ],
+    "minimax4_vs_gpt_astra": [
+      14,
+      226,
+      0
+    ],
+    "gpt_astra_vs_step5": [
+      235,
+      5,
+      0
+    ],
+    "step5_vs_gpt_astra": [
+      5,
+      235,
+      0
+    ]
+  }
+}

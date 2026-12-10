@@ -1,0 +1,18 @@
+WARLOCK_MAP 1
+name syn_labyrinth
+bounds 36
+# Dense asymmetric pillar corridors + ice patches
+wall -2.6 -2.6 0.95
+wall  2.6  2.6 0.95
+wall -2.6  2.6 0.95
+wall  2.6 -2.6 0.95
+wall -6.5 -1.5 0.90
+wall -6.5  1.5 0.90
+wall  6.5 -1.5 0.90
+wall  6.5  1.5 0.90
+wall -1.5 -6.5 0.90
+wall  1.5 -6.5 0.90
+wall -1.5  6.5 0.90
+wall  1.5  6.5 0.90
+ice -4.5  0.0 2.2
+ice  4.5  0.0 2.2

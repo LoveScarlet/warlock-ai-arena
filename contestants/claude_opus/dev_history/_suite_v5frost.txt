@@ -1,0 +1,26 @@
+compile rc=0
+
+== duel vs fm
+errors=0
+TOTAL build\v5frost.exe: wins 21/48 = 0.44  avg_rank 1.56
+TOTAL fm: wins 27/48 = 0.56  avg_rank 1.44
+  caldera      build\v5frost.exe: 9/12
+  caldera      fm: 3/12
+  glacier      build\v5frost.exe: 6/12
+  glacier      fm: 6/12
+  pillars      build\v5frost.exe: 3/12
+  pillars      fm: 9/12
+  twin_bridge  build\v5frost.exe: 3/12
+  twin_bridge  fm: 9/12
+== duel vs sb
+errors=0
+TOTAL build\v5frost.exe: wins 21/48 = 0.44  avg_rank 1.56
+TOTAL sb: wins 27/48 = 0.56  avg_rank 1.44
+  caldera      build\v5frost.exe: 7/12
+  caldera      sb: 5/12
+  glacier      build\v5frost.exe: 6/12
+  glacier      sb: 6/12
+  pillars      build\v5frost.exe: 4/12
+  pillars      sb: 8/12
+  twin_bridge  build\v5frost.exe: 4/12
+  twin_bridge  sb: 8/12
