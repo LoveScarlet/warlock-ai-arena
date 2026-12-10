@@ -1,6 +1,8 @@
 # Preserve exact byte-for-byte line endings for verified submissions and tournament archives
 # so SHA-256 verification (scripts/verify_release.py) passes identically on Windows/macOS/Linux.
 contestants/*/submission/* -text
+contestants/step5/workbuddy_v1/bot.cpp -text
+contestants/step5/workbuddy_v1/notes.md -text
 tournament/** -text
 *.png binary
 *.jpg binary
